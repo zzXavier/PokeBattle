@@ -1,0 +1,39 @@
+{
+  "id": 426,
+  "name": "Drifblim",
+  "name_ja": "フワライド",
+  "name_zh": "随风球",
+  "genus": "Blimp Pokémon",
+  "types": [
+    "Ghost",
+    "Flying"
+  ],
+  "abilities": [
+    "Aftermath",
+    "Unburden"
+  ],
+  "hidden_ability": "Flare Boost",
+  "height": 1.2,
+  "weight": 15.0,
+  "base_stats": {
+    "Hp": 150,
+    "Attack": 80,
+    "Defense": 44,
+    "Special Attack": 90,
+    "Special Defense": 54,
+    "Speed": 80
+  },
+  "base_experience": 174,
+  "flavor_text": "At dusk, swarms of them are carried aloft on winds. When noticed, they suddenly vanish.",
+  "flavor_text_ja": "人や　ポケモンを　乗せて　飛ぶが 風に　流されているだけなので どこへ　飛んでいくか　わからない。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/219/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/426.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/426.png",
+  "image_path": "pokemon_data\\images\\0426_drifblim.png"
+}

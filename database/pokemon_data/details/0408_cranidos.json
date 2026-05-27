@@ -1,0 +1,37 @@
+{
+  "id": 408,
+  "name": "Cranidos",
+  "name_ja": "ズガイドス",
+  "name_zh": "头盖龙",
+  "genus": "Head Butt Pokémon",
+  "types": [
+    "Rock"
+  ],
+  "abilities": [
+    "Mold Breaker"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 0.9,
+  "weight": 31.5,
+  "base_stats": {
+    "Hp": 67,
+    "Attack": 125,
+    "Defense": 40,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 58
+  },
+  "base_experience": 70,
+  "flavor_text": "It lived in jungles around 100 million years ago. Its skull is as hard as iron.",
+  "flavor_text_ja": "鉄球の　ような　化石から 復活した　古代の　ポケモン。 頭突きで　獲物を　しとめた。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/211/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/408.png",
+  "image_path": "pokemon_data\\images\\0408_cranidos.png"
+}

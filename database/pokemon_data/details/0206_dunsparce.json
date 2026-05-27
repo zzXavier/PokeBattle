@@ -1,0 +1,38 @@
+{
+  "id": 206,
+  "name": "Dunsparce",
+  "name_ja": "ノコッチ",
+  "name_zh": "土龙弟弟",
+  "genus": "Land Snake Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Serene Grace",
+    "Run Away"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 1.5,
+  "weight": 14.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 70,
+    "Defense": 70,
+    "Special Attack": 65,
+    "Special Defense": 65,
+    "Speed": 45
+  },
+  "base_experience": 145,
+  "flavor_text": "When spotted, this POKéMON escapes backward by furi­ ously boring into the ground with its tail.",
+  "flavor_text_ja": "だれかに　見られると 尻尾で　地面を　掘って 後ろ向きに　逃げ出すのだ。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "squiggle",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/103/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/206.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/206.png",
+  "image_path": "pokemon_data\\images\\0206_dunsparce.png"
+}

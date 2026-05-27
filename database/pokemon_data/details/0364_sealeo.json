@@ -1,0 +1,39 @@
+{
+  "id": 364,
+  "name": "Sealeo",
+  "name_ja": "トドグラー",
+  "name_zh": "海魔狮",
+  "genus": "Ball Roll Pokémon",
+  "types": [
+    "Ice",
+    "Water"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Ice Body"
+  ],
+  "hidden_ability": "Oblivious",
+  "height": 1.1,
+  "weight": 87.6,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 60,
+    "Defense": 70,
+    "Special Attack": 75,
+    "Special Defense": 70,
+    "Speed": 45
+  },
+  "base_experience": 144,
+  "flavor_text": "SEALEO has the habit of always juggling on the tip of its nose anything it sees for the first time. This POKéMON occasionally entertains itself by balancing and rolling a SPHEAL on its nose.",
+  "flavor_text_ja": "鼻の　神経が　敏感。 はじめて　目に　する　物は 鼻で　触って　覚えるのだ。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/187/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/364.png",
+  "image_path": "pokemon_data\\images\\0364_sealeo.png"
+}

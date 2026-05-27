@@ -1,0 +1,38 @@
+{
+  "id": 635,
+  "name": "Hydreigon",
+  "name_ja": "サザンドラ",
+  "name_zh": "三首恶龙",
+  "genus": "Brutal Pokémon",
+  "types": [
+    "Dark",
+    "Dragon"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.8,
+  "weight": 160.0,
+  "base_stats": {
+    "Hp": 92,
+    "Attack": 105,
+    "Defense": 90,
+    "Special Attack": 125,
+    "Special Defense": 90,
+    "Speed": 98
+  },
+  "base_experience": 270,
+  "flavor_text": "This brutal Pokémon travels the skies on its six wings. Anything that moves seems like a foe to it, triggering its attack.",
+  "flavor_text_ja": "両腕の　頭は　脳みそを　持たない。 ３つの　頭で　すべてを　食べつくし 破壊してしまう。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/323/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/635.png",
+  "image_path": "pokemon_data\\images\\0635_hydreigon.png"
+}

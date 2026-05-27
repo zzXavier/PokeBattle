@@ -1,0 +1,38 @@
+{
+  "id": 146,
+  "name": "Moltres",
+  "name_ja": "ファイヤー",
+  "name_zh": "火焰鸟",
+  "genus": "Flame Pokémon",
+  "types": [
+    "Fire",
+    "Flying"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Flame Body",
+  "height": 2.0,
+  "weight": 60.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 100,
+    "Defense": 90,
+    "Special Attack": 125,
+    "Special Defense": 85,
+    "Speed": 90
+  },
+  "base_experience": 261,
+  "flavor_text": "Known as the legendary bird of fire. Every flap of its wings creates a dazzling flash of flames.",
+  "flavor_text_ja": "昔から　火の鳥伝説として 知られる。羽ばたくたびに　羽が 明るく　燃え上がり　美しい。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "wings",
+  "habitat": "rare",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/75/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/146.png",
+  "image_path": "pokemon_data\\images\\0146_moltres.png"
+}

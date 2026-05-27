@@ -1,0 +1,39 @@
+{
+  "id": 434,
+  "name": "Stunky",
+  "name_ja": "スカンプー",
+  "name_zh": "臭鼬噗",
+  "genus": "Skunk Pokémon",
+  "types": [
+    "Poison",
+    "Dark"
+  ],
+  "abilities": [
+    "Stench",
+    "Aftermath"
+  ],
+  "hidden_ability": "Keen Eye",
+  "height": 0.4,
+  "weight": 19.2,
+  "base_stats": {
+    "Hp": 63,
+    "Attack": 63,
+    "Defense": 47,
+    "Special Attack": 41,
+    "Special Defense": 41,
+    "Speed": 74
+  },
+  "base_experience": 66,
+  "flavor_text": "It protects itself by spraying a noxious fluid from its rear. The stench lingers for 24 hours.",
+  "flavor_text_ja": "お尻から飛ばす　くさい　汁の においは　半径２キロに　広がり まわりの　ポケモンは　いなくなる。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/223/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/434.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/434.png",
+  "image_path": "pokemon_data\\images\\0434_stunky.png"
+}

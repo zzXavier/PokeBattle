@@ -1,0 +1,38 @@
+{
+  "id": 698,
+  "name": "Amaura",
+  "name_ja": "アマルス",
+  "name_zh": "冰雪龙",
+  "genus": "Tundra Pokémon",
+  "types": [
+    "Rock",
+    "Ice"
+  ],
+  "abilities": [
+    "Refrigerate"
+  ],
+  "hidden_ability": "Snow Warning",
+  "height": 1.3,
+  "weight": 25.2,
+  "base_stats": {
+    "Hp": 77,
+    "Attack": 59,
+    "Defense": 50,
+    "Special Attack": 67,
+    "Special Defense": 63,
+    "Speed": 46
+  },
+  "base_experience": 72,
+  "flavor_text": "This ancient Pokémon was restored from part of its body that had been frozen in ice for over 100 million years.",
+  "flavor_text_ja": "１億年前から　氷漬けに　なっていた 体の　一部から　復活した 古代の　ポケモン。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/358/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/698.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/698.png",
+  "image_path": "pokemon_data\\images\\0698_amaura.png"
+}

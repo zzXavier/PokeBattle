@@ -1,0 +1,39 @@
+{
+  "id": 660,
+  "name": "Diggersby",
+  "name_ja": "ホルード",
+  "name_zh": "掘地兔",
+  "genus": "Digging Pokémon",
+  "types": [
+    "Normal",
+    "Ground"
+  ],
+  "abilities": [
+    "Pickup",
+    "Cheek Pouch"
+  ],
+  "hidden_ability": "Huge Power",
+  "height": 1.0,
+  "weight": 42.4,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 56,
+    "Defense": 77,
+    "Special Attack": 50,
+    "Special Defense": 77,
+    "Speed": 78
+  },
+  "base_experience": 148,
+  "flavor_text": "With their powerful ears, they can heft boulders of a ton or more with ease. They can be a big help at construction sites.",
+  "flavor_text_ja": "大きな　耳は　１トンを　超える 岩を 楽に　持ち上げる　パワー。 工事現場で　大活躍する。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/340/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/660.png",
+  "image_path": "pokemon_data\\images\\0660_diggersby.png"
+}

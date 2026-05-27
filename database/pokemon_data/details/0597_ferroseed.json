@@ -1,0 +1,38 @@
+{
+  "id": 597,
+  "name": "Ferroseed",
+  "name_ja": "テッシード",
+  "name_zh": "种子铁球",
+  "genus": "Thorn Seed Pokémon",
+  "types": [
+    "Grass",
+    "Steel"
+  ],
+  "abilities": [
+    "Iron Barbs"
+  ],
+  "hidden_ability": "",
+  "height": 0.6,
+  "weight": 18.8,
+  "base_stats": {
+    "Hp": 44,
+    "Attack": 50,
+    "Defense": 91,
+    "Special Attack": 24,
+    "Special Defense": 86,
+    "Speed": 10
+  },
+  "base_experience": 61,
+  "flavor_text": "When threatened, it attacks by shooting a barrage of spikes, which gives it a chance to escape by rolling away.",
+  "flavor_text_ja": "危険を　察知すると　トゲを いっせいに　発射して　反撃。 その　すきに　転がって　逃げる。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/304/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/597.png",
+  "image_path": "pokemon_data\\images\\0597_ferroseed.png"
+}

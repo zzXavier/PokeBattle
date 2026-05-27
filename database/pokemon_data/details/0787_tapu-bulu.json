@@ -1,0 +1,38 @@
+{
+  "id": 787,
+  "name": "Tapu-bulu",
+  "name_ja": "カプ・ブルル",
+  "name_zh": "卡璞・哞哞",
+  "genus": "Land Spirit Pokémon",
+  "types": [
+    "Grass",
+    "Fairy"
+  ],
+  "abilities": [
+    "Grassy Surge"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 1.9,
+  "weight": 45.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 130,
+    "Defense": 115,
+    "Special Attack": 85,
+    "Special Defense": 95,
+    "Speed": 75
+  },
+  "base_experience": 257,
+  "flavor_text": "It pulls large trees up by the roots and swings them around. It causes vegetation to grow, and then it absorbs energy from the growth.",
+  "flavor_text_ja": "大木を　引き抜き　ブンブン 振り回す。　草木を　茂らせて そのエネルギーを　吸収する。",
+  "generation": "GEN VII",
+  "color": "red",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/411/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/787.png",
+  "image_path": "pokemon_data\\images\\0787_tapu-bulu.png"
+}

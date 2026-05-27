@@ -1,0 +1,38 @@
+{
+  "id": 793,
+  "name": "Nihilego",
+  "name_ja": "ウツロイド",
+  "name_zh": "虚吾伊德",
+  "genus": "Parasite Pokémon",
+  "types": [
+    "Rock",
+    "Poison"
+  ],
+  "abilities": [
+    "Beast Boost"
+  ],
+  "hidden_ability": "",
+  "height": 1.2,
+  "weight": 55.5,
+  "base_stats": {
+    "Hp": 109,
+    "Attack": 53,
+    "Defense": 47,
+    "Special Attack": 127,
+    "Special Defense": 131,
+    "Speed": 103
+  },
+  "base_experience": 257,
+  "flavor_text": "One of several mysterious Ultra Beasts. People on the street report observing those infested by it suddenly becoming violent.",
+  "flavor_text_ja": "謎に　包まれた　ＵＢの　一種。 街ゆく　人が　寄生され 暴れだす　姿が　目撃された。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/414/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/793.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/793.png",
+  "image_path": "pokemon_data\\images\\0793_nihilego.png"
+}

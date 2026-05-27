@@ -1,0 +1,39 @@
+{
+  "id": 16,
+  "name": "Pidgey",
+  "name_ja": "ポッポ",
+  "name_zh": "波波",
+  "genus": "Tiny Bird Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+  ],
+  "hidden_ability": "Big Pecks",
+  "height": 0.3,
+  "weight": 1.8,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 45,
+    "Defense": 40,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 56
+  },
+  "base_experience": 50,
+  "flavor_text": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+  "flavor_text_ja": "森や　林に　多く　分布。 地上でも　激しく　はばたいて 砂を　かけたりする。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/6/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png",
+  "image_path": "pokemon_data\\images\\0016_pidgey.png"
+}

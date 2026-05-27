@@ -1,0 +1,38 @@
+{
+  "id": 242,
+  "name": "Blissey",
+  "name_ja": "ハピナス",
+  "name_zh": "幸福蛋",
+  "genus": "Happiness Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Natural Cure",
+    "Serene Grace"
+  ],
+  "hidden_ability": "Healer",
+  "height": 1.5,
+  "weight": 46.8,
+  "base_stats": {
+    "Hp": 255,
+    "Attack": 10,
+    "Defense": 10,
+    "Special Attack": 75,
+    "Special Defense": 135,
+    "Speed": 55
+  },
+  "base_experience": 608,
+  "flavor_text": "Anyone who takes even one bite of BLISSEY's egg be­ comes unfailingly caring and pleas­ ant to everyone.",
+  "flavor_text_ja": "ハピナスの　産む　タマゴには 幸せが　つまっていて　ひとくち 食べると　だれでも　笑顔になれる。",
+  "generation": "GEN II",
+  "color": "pink",
+  "shape": "humanoid",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/51/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/242.png",
+  "image_path": "pokemon_data\\images\\0242_blissey.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 176,
+  "name": "Togetic",
+  "name_ja": "トゲチック",
+  "name_zh": "波克基古",
+  "genus": "Happiness Pokémon",
+  "types": [
+    "Fairy",
+    "Flying"
+  ],
+  "abilities": [
+    "Hustle",
+    "Serene Grace"
+  ],
+  "hidden_ability": "Super Luck",
+  "height": 0.6,
+  "weight": 3.2,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 40,
+    "Defense": 85,
+    "Special Attack": 80,
+    "Special Defense": 105,
+    "Speed": 40
+  },
+  "base_experience": 142,
+  "flavor_text": "They say that it will appear before kindhearted, car­ ing people and shower them with happiness.",
+  "flavor_text_ja": "優しい人の　そばに　いないと 元気が　出なくなってしまう。 羽を動かさずに　空に浮かべる。",
+  "generation": "GEN II",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/87/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/176.png",
+  "image_path": "pokemon_data\\images\\0176_togetic.png"
+}

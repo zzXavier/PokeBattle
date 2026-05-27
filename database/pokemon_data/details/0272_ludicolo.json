@@ -1,0 +1,39 @@
+{
+  "id": 272,
+  "name": "Ludicolo",
+  "name_ja": "ルンパッパ",
+  "name_zh": "乐天河童",
+  "genus": "Carefree Pokémon",
+  "types": [
+    "Water",
+    "Grass"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Rain Dish"
+  ],
+  "hidden_ability": "Own Tempo",
+  "height": 1.5,
+  "weight": 55.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 70,
+    "Defense": 70,
+    "Special Attack": 90,
+    "Special Defense": 100,
+    "Speed": 70
+  },
+  "base_experience": 216,
+  "flavor_text": "LUDICOLO begins dancing as soon as it hears cheerful, festive music. This POKéMON is said to appear when it hears the singing of children on hiking outings.",
+  "flavor_text_ja": "陽気な　音楽を　聴くと 体中に　力が　みなぎり 踊らずには　いられなくなるのだ。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/136/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/272.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/272.png",
+  "image_path": "pokemon_data\\images\\0272_ludicolo.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 566,
+  "name": "Archen",
+  "name_ja": "アーケン",
+  "name_zh": "始祖小鸟",
+  "genus": "First Bird Pokémon",
+  "types": [
+    "Rock",
+    "Flying"
+  ],
+  "abilities": [
+    "Defeatist"
+  ],
+  "hidden_ability": "",
+  "height": 0.5,
+  "weight": 9.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 112,
+    "Defense": 45,
+    "Special Attack": 74,
+    "Special Defense": 45,
+    "Speed": 70
+  },
+  "base_experience": 71,
+  "flavor_text": "Said to be an ancestor of bird Pokémon, they were unable to fly and moved about by hopping from one branch to another.",
+  "flavor_text_ja": "化石から　復活した　ポケモン。 あらゆる　とりポケモンの　祖先と 考えられている。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/289/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/566.png",
+  "image_path": "pokemon_data\\images\\0566_archen.png"
+}

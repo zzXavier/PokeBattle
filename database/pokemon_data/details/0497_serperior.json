@@ -1,0 +1,37 @@
+{
+  "id": 497,
+  "name": "Serperior",
+  "name_ja": "ジャローダ",
+  "name_zh": "君主蛇",
+  "genus": "Regal Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Contrary",
+  "height": 3.3,
+  "weight": 63.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 75,
+    "Defense": 95,
+    "Special Attack": 75,
+    "Special Defense": 95,
+    "Speed": 113
+  },
+  "base_experience": 238,
+  "flavor_text": "It can stop its opponents’ movements with just a glare. It takes in solar energy and boosts it internally.",
+  "flavor_text_ja": "ジャローダの　気高い　瞳で 射すくめられても　平気な　強い 相手にだけ　本気を　出す。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/256/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/497.png",
+  "image_path": "pokemon_data\\images\\0497_serperior.png"
+}

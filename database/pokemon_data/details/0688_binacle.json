@@ -1,0 +1,39 @@
+{
+  "id": 688,
+  "name": "Binacle",
+  "name_ja": "カメテテ",
+  "name_zh": "龟脚脚",
+  "genus": "Two-Handed Pokémon",
+  "types": [
+    "Rock",
+    "Water"
+  ],
+  "abilities": [
+    "Tough Claws",
+    "Sniper"
+  ],
+  "hidden_ability": "Pickpocket",
+  "height": 0.5,
+  "weight": 31.0,
+  "base_stats": {
+    "Hp": 42,
+    "Attack": 52,
+    "Defense": 67,
+    "Special Attack": 39,
+    "Special Defense": 56,
+    "Speed": 50
+  },
+  "base_experience": 61,
+  "flavor_text": "Two Binacle live together on one rock. When they fight, one of them will move to a different rock.",
+  "flavor_text_ja": "２匹の　カメテテが　ひとつの　岩で 暮らす。ケンカすると　どちらかが 他の　岩に　移る。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "heads",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/353/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/688.png",
+  "image_path": "pokemon_data\\images\\0688_binacle.png"
+}

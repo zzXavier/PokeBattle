@@ -1,0 +1,38 @@
+{
+  "id": 389,
+  "name": "Torterra",
+  "name_ja": "ドダイトス",
+  "name_zh": "土台龟",
+  "genus": "Continent Pokémon",
+  "types": [
+    "Grass",
+    "Ground"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Shell Armor",
+  "height": 2.2,
+  "weight": 310.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 109,
+    "Defense": 105,
+    "Special Attack": 75,
+    "Special Defense": 85,
+    "Speed": 56
+  },
+  "base_experience": 236,
+  "flavor_text": "Small Pokémon occasionally gather on its unmoving back to begin building their nests.",
+  "flavor_text_ja": "大昔の　人々は　大地の　下には 巨大な　ドダイトスが　いると 空想していた。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/203/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/389.png",
+  "image_path": "pokemon_data\\images\\0389_torterra.png"
+}

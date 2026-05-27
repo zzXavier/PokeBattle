@@ -1,0 +1,38 @@
+{
+  "id": 678,
+  "name": "Meowstic-male",
+  "name_ja": "ニャオニクス",
+  "name_zh": "超能妙喵",
+  "genus": "Constraint Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Infiltrator"
+  ],
+  "hidden_ability": "Prankster",
+  "height": 0.6,
+  "weight": 8.5,
+  "base_stats": {
+    "Hp": 74,
+    "Attack": 48,
+    "Defense": 76,
+    "Special Attack": 83,
+    "Special Defense": 81,
+    "Speed": 104
+  },
+  "base_experience": 163,
+  "flavor_text": "When in danger, it raises its ears and releases enough psychic power to grind a 10-ton truck into dust.",
+  "flavor_text_ja": "危険が　迫ると　耳を　持ち上げ １０トン　トラックを　ひねりつぶす サイコパワーを　解放する。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/348/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/678.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/678.png",
+  "image_path": "pokemon_data\\images\\0678_meowstic-male.png"
+}

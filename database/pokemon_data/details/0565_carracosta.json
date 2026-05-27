@@ -1,0 +1,39 @@
+{
+  "id": 565,
+  "name": "Carracosta",
+  "name_ja": "アバゴーラ",
+  "name_zh": "肋骨海龟",
+  "genus": "Prototurtle Pokémon",
+  "types": [
+    "Water",
+    "Rock"
+  ],
+  "abilities": [
+    "Solid Rock",
+    "Sturdy"
+  ],
+  "hidden_ability": "Swift Swim",
+  "height": 1.2,
+  "weight": 81.0,
+  "base_stats": {
+    "Hp": 74,
+    "Attack": 108,
+    "Defense": 133,
+    "Special Attack": 83,
+    "Special Defense": 65,
+    "Speed": 32
+  },
+  "base_experience": 173,
+  "flavor_text": "They can live both in the ocean and on land. A slap from one of them is enough to open a hole in the bottom of a tanker.",
+  "flavor_text_ja": "海と　陸地で　生活する。 張り手で　タンカーの　船底に 穴を　開ける　パワーの　持ち主。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/288/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/565.png",
+  "image_path": "pokemon_data\\images\\0565_carracosta.png"
+}

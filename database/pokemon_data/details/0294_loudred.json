@@ -1,0 +1,37 @@
+{
+  "id": 294,
+  "name": "Loudred",
+  "name_ja": "ドゴーム",
+  "name_zh": "吼爆弹",
+  "genus": "Big Voice Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Soundproof"
+  ],
+  "hidden_ability": "Scrappy",
+  "height": 1.0,
+  "weight": 40.5,
+  "base_stats": {
+    "Hp": 84,
+    "Attack": 71,
+    "Defense": 43,
+    "Special Attack": 71,
+    "Special Defense": 43,
+    "Speed": 48
+  },
+  "base_experience": 126,
+  "flavor_text": "LOUDRED’s bellowing can completely decimate a wood-frame house. It uses its voice to punish its foes. This POKéMON’s round ears serve as loudspeakers.",
+  "flavor_text_ja": "思い切り　吸いこんだ　空気を 発達した　腹筋を　使って 吐き出すことで　大声を　出す。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/145/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/294.png",
+  "image_path": "pokemon_data\\images\\0294_loudred.png"
+}

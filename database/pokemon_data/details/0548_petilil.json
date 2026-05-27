@@ -1,0 +1,38 @@
+{
+  "id": 548,
+  "name": "Petilil",
+  "name_ja": "チュリネ",
+  "name_zh": "百合根娃娃",
+  "genus": "Bulb Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Leaf Guard",
+  "height": 0.5,
+  "weight": 6.6,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 35,
+    "Defense": 50,
+    "Special Attack": 70,
+    "Special Defense": 50,
+    "Speed": 30
+  },
+  "base_experience": 56,
+  "flavor_text": "The leaves on its head are very bitter. Eating one of these leaves is known to refresh a tired body.",
+  "flavor_text_ja": "頭の　葉っぱを　かじると とても　苦いが　疲れた　体を 元気にする　効果が　あるのだ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/279/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/548.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/548.png",
+  "image_path": "pokemon_data\\images\\0548_petilil.png"
+}

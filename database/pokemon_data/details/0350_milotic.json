@@ -1,0 +1,38 @@
+{
+  "id": 350,
+  "name": "Milotic",
+  "name_ja": "ミロカロス",
+  "name_zh": "美纳斯",
+  "genus": "Tender Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Marvel Scale",
+    "Competitive"
+  ],
+  "hidden_ability": "Cute Charm",
+  "height": 6.2,
+  "weight": 162.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 60,
+    "Defense": 79,
+    "Special Attack": 100,
+    "Special Defense": 125,
+    "Speed": 81
+  },
+  "base_experience": 189,
+  "flavor_text": "Its lovely scales are described as rainbow colored. They change color depending on the viewing angle.",
+  "flavor_text_ja": "ミロカロスの　美しい　姿を 見た者は　争いの　気持ちを 忘れてしまうと　言われている。",
+  "generation": "GEN III",
+  "color": "pink",
+  "shape": "squiggle",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/178/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/350.png",
+  "image_path": "pokemon_data\\images\\0350_milotic.png"
+}

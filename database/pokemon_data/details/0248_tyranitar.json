@@ -1,0 +1,38 @@
+{
+  "id": 248,
+  "name": "Tyranitar",
+  "name_ja": "バンギラス",
+  "name_zh": "班基拉斯",
+  "genus": "Armor Pokémon",
+  "types": [
+    "Rock",
+    "Dark"
+  ],
+  "abilities": [
+    "Sand Stream"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 2.0,
+  "weight": 202.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 134,
+    "Defense": 110,
+    "Special Attack": 95,
+    "Special Defense": 100,
+    "Speed": 61
+  },
+  "base_experience": 270,
+  "flavor_text": "Its body can't be harmed by any sort of attack, so it is very eager to make challenges against enemies.",
+  "flavor_text_ja": "片腕を　動かしただけで 山を崩し　地響きを　起こす とてつもない　パワーを　秘める。",
+  "generation": "GEN II",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/126/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/248.png",
+  "image_path": "pokemon_data\\images\\0248_tyranitar.png"
+}

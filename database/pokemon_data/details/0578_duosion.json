@@ -1,0 +1,38 @@
+{
+  "id": 578,
+  "name": "Duosion",
+  "name_ja": "ダブラン",
+  "name_zh": "双卵细胞球",
+  "genus": "Mitosis Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Overcoat",
+    "Magic Guard"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 0.6,
+  "weight": 8.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 40,
+    "Defense": 50,
+    "Special Attack": 125,
+    "Special Defense": 60,
+    "Speed": 30
+  },
+  "base_experience": 130,
+  "flavor_text": "Since they have two divided brains, at times they suddenly try to take two different actions at once.",
+  "flavor_text_ja": "２つに　分裂した　脳みそを 持っているため　いきなり　違う 行動を　とることが　あるのだ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/294/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/578.png",
+  "image_path": "pokemon_data\\images\\0578_duosion.png"
+}

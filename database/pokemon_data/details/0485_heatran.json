@@ -1,0 +1,38 @@
+{
+  "id": 485,
+  "name": "Heatran",
+  "name_ja": "ヒードラン",
+  "name_zh": "席多蓝恩",
+  "genus": "Lava Dome Pokémon",
+  "types": [
+    "Fire",
+    "Steel"
+  ],
+  "abilities": [
+    "Flash Fire"
+  ],
+  "hidden_ability": "Flame Body",
+  "height": 1.7,
+  "weight": 430.0,
+  "base_stats": {
+    "Hp": 91,
+    "Attack": 90,
+    "Defense": 106,
+    "Special Attack": 130,
+    "Special Defense": 106,
+    "Speed": 77
+  },
+  "base_experience": 270,
+  "flavor_text": "It dwells in volcanic caves. It digs in with its cross-shaped feet to crawl on ceilings and walls.",
+  "flavor_text_ja": "火山の　洞穴に　生息。 十字の　ツメを　食いこませて 壁や　天井を　はい回る。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/246/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/485.png",
+  "image_path": "pokemon_data\\images\\0485_heatran.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 785,
+  "name": "Tapu-koko",
+  "name_ja": "カプ・コケコ",
+  "name_zh": "卡璞・鸣鸣",
+  "genus": "Land Spirit Pokémon",
+  "types": [
+    "Electric",
+    "Fairy"
+  ],
+  "abilities": [
+    "Electric Surge"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 1.8,
+  "weight": 20.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 115,
+    "Defense": 85,
+    "Special Attack": 95,
+    "Special Defense": 75,
+    "Speed": 130
+  },
+  "base_experience": 257,
+  "flavor_text": "This guardian deity of Melemele is brimming with curiosity. It summons thunderclouds and stores their lightning inside its body.",
+  "flavor_text_ja": "好奇心旺盛な　メレメレの 守り神。　雷雲を　呼び 雷を　身体に　溜め込む。",
+  "generation": "GEN VII",
+  "color": "yellow",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/409/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/785.png",
+  "image_path": "pokemon_data\\images\\0785_tapu-koko.png"
+}

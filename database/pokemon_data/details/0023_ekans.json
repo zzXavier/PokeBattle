@@ -1,0 +1,38 @@
+{
+  "id": 23,
+  "name": "Ekans",
+  "name_ja": "アーボ",
+  "name_zh": "阿柏蛇",
+  "genus": "Snake Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Shed Skin"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 2.0,
+  "weight": 6.9,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 60,
+    "Defense": 44,
+    "Special Attack": 40,
+    "Special Defense": 54,
+    "Speed": 55
+  },
+  "base_experience": 58,
+  "flavor_text": "Moves silently and stealthily. Eats the eggs of birds, such as PIDGEY and SPEAROW, whole.",
+  "flavor_text_ja": "育つほどに　どんどん　長くなる。 そして　夜中は　木の枝に グルグルと　絡まって　休む。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "squiggle",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/9/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/23.png",
+  "image_path": "pokemon_data\\images\\0023_ekans.png"
+}

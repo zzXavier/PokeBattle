@@ -1,0 +1,38 @@
+{
+  "id": 663,
+  "name": "Talonflame",
+  "name_ja": "ファイアロー",
+  "name_zh": "烈箭鹰",
+  "genus": "Scorching Pokémon",
+  "types": [
+    "Fire",
+    "Flying"
+  ],
+  "abilities": [
+    "Flame Body"
+  ],
+  "hidden_ability": "Gale Wings",
+  "height": 1.2,
+  "weight": 24.5,
+  "base_stats": {
+    "Hp": 78,
+    "Attack": 81,
+    "Defense": 71,
+    "Special Attack": 74,
+    "Special Defense": 69,
+    "Speed": 126
+  },
+  "base_experience": 175,
+  "flavor_text": "In the fever of an exciting battle, it showers embers from the gaps between its feathers and takes to the air.",
+  "flavor_text_ja": "激しい　戦いで　興奮すると 全身の　羽毛の　すきまから 火の粉を　噴き出して　飛行する。",
+  "generation": "GEN VI",
+  "color": "red",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/341/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/663.png",
+  "image_path": "pokemon_data\\images\\0663_talonflame.png"
+}

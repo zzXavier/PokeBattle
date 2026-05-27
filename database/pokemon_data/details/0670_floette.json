@@ -1,0 +1,37 @@
+{
+  "id": 670,
+  "name": "Floette",
+  "name_ja": "フラエッテ",
+  "name_zh": "花叶蒂",
+  "genus": "Single Bloom Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Flower Veil"
+  ],
+  "hidden_ability": "Symbiosis",
+  "height": 0.2,
+  "weight": 0.9,
+  "base_stats": {
+    "Hp": 54,
+    "Attack": 45,
+    "Defense": 47,
+    "Special Attack": 75,
+    "Special Defense": 98,
+    "Speed": 52
+  },
+  "base_experience": 130,
+  "flavor_text": "It flutters around fields of flowers and cares for flowers that are starting to wilt. It draws out the hidden power of flowers to battle.",
+  "flavor_text_ja": "花畑を　飛び回り　枯れかけた　花を 世話する。花の　秘められた　力を 引き出して　戦う。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/344/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/670.png",
+  "image_path": "pokemon_data\\images\\0670_floette.png"
+}

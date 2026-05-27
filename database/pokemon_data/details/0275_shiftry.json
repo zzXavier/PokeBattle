@@ -1,0 +1,39 @@
+{
+  "id": 275,
+  "name": "Shiftry",
+  "name_ja": "ダーテング",
+  "name_zh": "狡猾天狗",
+  "genus": "Wicked Pokémon",
+  "types": [
+    "Grass",
+    "Dark"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Wind Rider"
+  ],
+  "hidden_ability": "Pickpocket",
+  "height": 1.3,
+  "weight": 59.6,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 100,
+    "Defense": 60,
+    "Special Attack": 90,
+    "Special Defense": 60,
+    "Speed": 80
+  },
+  "base_experience": 216,
+  "flavor_text": "It lives quietly in the deep forest. It is said to create chilly winter winds with the fans it holds.",
+  "flavor_text_ja": "森の　神様と　恐れられていた ポケモン。相手の　考えを　読み 先回りする　能力を　持つ。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/137/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/275.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/275.png",
+  "image_path": "pokemon_data\\images\\0275_shiftry.png"
+}

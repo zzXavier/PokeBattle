@@ -1,0 +1,38 @@
+{
+  "id": 102,
+  "name": "Exeggcute",
+  "name_ja": "タマタマ",
+  "name_zh": "蛋蛋",
+  "genus": "Egg Pokémon",
+  "types": [
+    "Grass",
+    "Psychic"
+  ],
+  "abilities": [
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Harvest",
+  "height": 0.4,
+  "weight": 2.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 40,
+    "Defense": 80,
+    "Special Attack": 60,
+    "Special Defense": 45,
+    "Speed": 40
+  },
+  "base_experience": 65,
+  "flavor_text": "Often mistaken for eggs. When disturbed, they quickly gather and attack in swarms.",
+  "flavor_text_ja": "テレパシーで　会話をしているため タマタマを　引き離そうとしても すぐに　集まって　６匹になる。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "heads",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/45/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/102.png",
+  "image_path": "pokemon_data\\images\\0102_exeggcute.png"
+}

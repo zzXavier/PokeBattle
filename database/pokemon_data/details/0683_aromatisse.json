@@ -1,0 +1,37 @@
+{
+  "id": 683,
+  "name": "Aromatisse",
+  "name_ja": "フレフワン",
+  "name_zh": "芳香精",
+  "genus": "Fragrance Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Healer"
+  ],
+  "hidden_ability": "Aroma Veil",
+  "height": 0.8,
+  "weight": 15.5,
+  "base_stats": {
+    "Hp": 101,
+    "Attack": 72,
+    "Defense": 72,
+    "Special Attack": 99,
+    "Special Defense": 89,
+    "Speed": 29
+  },
+  "base_experience": 162,
+  "flavor_text": "It devises various scents, pleasant and unpleasant, and emits scents that its enemies dislike in order to gain an edge in battle.",
+  "flavor_text_ja": "さまざまな　においを　作り出す。 相手の　嫌がる　においを　出して 戦いを　有利に　進めるのだ。",
+  "generation": "GEN VI",
+  "color": "pink",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/350/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/683.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/683.png",
+  "image_path": "pokemon_data\\images\\0683_aromatisse.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 614,
+  "name": "Beartic",
+  "name_ja": "ツンベアー",
+  "name_zh": "冻原熊",
+  "genus": "Freezing Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Snow Cloak",
+    "Slush Rush"
+  ],
+  "hidden_ability": "Swift Swim",
+  "height": 2.6,
+  "weight": 260.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 130,
+    "Defense": 80,
+    "Special Attack": 70,
+    "Special Defense": 80,
+    "Speed": 50
+  },
+  "base_experience": 177,
+  "flavor_text": "It can make its breath freeze at will. Very able in the water, it swims around in northern seas and catches prey.",
+  "flavor_text_ja": "北の　冷たい　海を　好む。 口から　吐きだした　息を凍らせ 海の上に　道をつくり　歩く。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/310/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/614.png",
+  "image_path": "pokemon_data\\images\\0614_beartic.png"
+}

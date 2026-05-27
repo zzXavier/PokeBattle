@@ -1,0 +1,38 @@
+{
+  "id": 792,
+  "name": "Lunala",
+  "name_ja": "ルナアーラ",
+  "name_zh": "露奈雅拉",
+  "genus": "Moone Pokémon",
+  "types": [
+    "Psychic",
+    "Ghost"
+  ],
+  "abilities": [
+    "Shadow Shield"
+  ],
+  "hidden_ability": "",
+  "height": 4.0,
+  "weight": 120.0,
+  "base_stats": {
+    "Hp": 137,
+    "Attack": 113,
+    "Defense": 89,
+    "Special Attack": 137,
+    "Special Defense": 107,
+    "Speed": 97
+  },
+  "base_experience": 306,
+  "flavor_text": "It is said to be a female evolution of Cosmog. When its third eye activates, away it flies to another world.",
+  "flavor_text_ja": "コスモッグが　進化した　♀だと いわれる。　第３の　眼が　浮かぶとき 別世界へと　飛び去っていく。",
+  "generation": "GEN VII",
+  "color": "purple",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/413/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/792.png",
+  "image_path": "pokemon_data\\images\\0792_lunala.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 510,
+  "name": "Liepard",
+  "name_ja": "レパルダス",
+  "name_zh": "酷豹",
+  "genus": "Cruel Pokémon",
+  "types": [
+    "Dark"
+  ],
+  "abilities": [
+    "Limber",
+    "Unburden"
+  ],
+  "hidden_ability": "Prankster",
+  "height": 1.1,
+  "weight": 37.5,
+  "base_stats": {
+    "Hp": 64,
+    "Attack": 88,
+    "Defense": 50,
+    "Special Attack": 88,
+    "Special Defense": 50,
+    "Speed": 106
+  },
+  "base_experience": 156,
+  "flavor_text": "These Pokémon vanish and appear unexpectedly. Many Trainers are drawn to their beautiful form and fur.",
+  "flavor_text_ja": "美しい　スタイルは　全身の 発達した　筋肉の　おかげ。 音もたてずに　夜を　駆けぬける。",
+  "generation": "GEN V",
+  "color": "purple",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/261/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/510.png",
+  "image_path": "pokemon_data\\images\\0510_liepard.png"
+}

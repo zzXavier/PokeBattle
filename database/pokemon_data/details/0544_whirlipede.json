@@ -1,0 +1,39 @@
+{
+  "id": 544,
+  "name": "Whirlipede",
+  "name_ja": "ホイーガ",
+  "name_zh": "车轮球",
+  "genus": "Curlipede Pokémon",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Swarm"
+  ],
+  "hidden_ability": "Speed Boost",
+  "height": 1.2,
+  "weight": 58.5,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 55,
+    "Defense": 99,
+    "Special Attack": 40,
+    "Special Defense": 79,
+    "Speed": 47
+  },
+  "base_experience": 126,
+  "flavor_text": "Protected by a hard shell, it spins its body like a wheel and crashes furiously into its enemies.",
+  "flavor_text_ja": "硬い　殻に　守られている。 タイヤのように　回転して 敵に　激しく　体当たりする。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/277/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/544.png",
+  "image_path": "pokemon_data\\images\\0544_whirlipede.png"
+}

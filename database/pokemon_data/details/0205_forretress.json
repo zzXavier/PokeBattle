@@ -1,0 +1,38 @@
+{
+  "id": 205,
+  "name": "Forretress",
+  "name_ja": "フォレトス",
+  "name_zh": "佛烈托斯",
+  "genus": "Bagworm Pokémon",
+  "types": [
+    "Bug",
+    "Steel"
+  ],
+  "abilities": [
+    "Sturdy"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 1.2,
+  "weight": 125.8,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 90,
+    "Defense": 140,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 40
+  },
+  "base_experience": 163,
+  "flavor_text": "Its entire body is shielded by a steel-hard shell. What lurks inside the armor is a total mystery.",
+  "flavor_text_ja": "鋼鉄の　殻で　守られている。 すきまから　目玉が　のぞいているが 中身の　正体は　ナゾのまま。",
+  "generation": "GEN II",
+  "color": "purple",
+  "shape": "ball",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/102/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/205.png",
+  "image_path": "pokemon_data\\images\\0205_forretress.png"
+}

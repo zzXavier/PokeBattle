@@ -1,0 +1,38 @@
+{
+  "id": 626,
+  "name": "Bouffalant",
+  "name_ja": "バッフロン",
+  "name_zh": "爆炸头水牛",
+  "genus": "Bash Buffalo Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Reckless",
+    "Sap Sipper"
+  ],
+  "hidden_ability": "Soundproof",
+  "height": 1.6,
+  "weight": 94.6,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 110,
+    "Defense": 95,
+    "Special Attack": 40,
+    "Special Defense": 95,
+    "Speed": 55
+  },
+  "base_experience": 172,
+  "flavor_text": "Their fluffy fur absorbs damage, even if they strike foes with a fierce headbutt.",
+  "flavor_text_ja": "見境なく　突進して　頭突きを 食らわせる。走っている　列車を 脱線させる　破壊力。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/318/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/626.png",
+  "image_path": "pokemon_data\\images\\0626_bouffalant.png"
+}

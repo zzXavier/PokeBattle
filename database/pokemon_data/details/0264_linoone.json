@@ -1,0 +1,38 @@
+{
+  "id": 264,
+  "name": "Linoone",
+  "name_ja": "マッスグマ",
+  "name_zh": "直冲熊",
+  "genus": "Rushing Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Pickup",
+    "Gluttony"
+  ],
+  "hidden_ability": "Quick Feet",
+  "height": 0.5,
+  "weight": 32.5,
+  "base_stats": {
+    "Hp": 78,
+    "Attack": 70,
+    "Defense": 61,
+    "Special Attack": 50,
+    "Special Defense": 61,
+    "Speed": 100
+  },
+  "base_experience": 147,
+  "flavor_text": "LINOONE always runs full speed and only in straight lines. If facing an obstacle, it makes a right-angle turn to evade it. This POKéMON is very challenged by gently curving roads.",
+  "flavor_text_ja": "まっすぐ　走る　スピードは 時速１００キロを　軽く　超える。 曲がった　道は　とても　苦手。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/134/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/264.png",
+  "image_path": "pokemon_data\\images\\0264_linoone.png"
+}

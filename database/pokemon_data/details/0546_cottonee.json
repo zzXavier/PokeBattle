@@ -1,0 +1,39 @@
+{
+  "id": 546,
+  "name": "Cottonee",
+  "name_ja": "モンメン",
+  "name_zh": "木棉球",
+  "genus": "Cotton Puff Pokémon",
+  "types": [
+    "Grass",
+    "Fairy"
+  ],
+  "abilities": [
+    "Prankster",
+    "Infiltrator"
+  ],
+  "hidden_ability": "Chlorophyll",
+  "height": 0.3,
+  "weight": 0.6,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 27,
+    "Defense": 60,
+    "Special Attack": 37,
+    "Special Defense": 50,
+    "Speed": 66
+  },
+  "base_experience": 56,
+  "flavor_text": "When attacked, it escapes by shooting cotton from its body. The cotton serves as a decoy to distract the attacker.",
+  "flavor_text_ja": "襲われると　体から　綿を　飛ばす。 敵が　綿を　モンメンと 間違えている　すきに　逃げるのだ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/278/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/546.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/546.png",
+  "image_path": "pokemon_data\\images\\0546_cottonee.png"
+}

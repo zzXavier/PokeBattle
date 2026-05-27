@@ -1,0 +1,39 @@
+{
+  "id": 765,
+  "name": "Oranguru",
+  "name_ja": "ヤレユータン",
+  "name_zh": "智挥猩",
+  "genus": "Sage Pokémon",
+  "types": [
+    "Normal",
+    "Psychic"
+  ],
+  "abilities": [
+    "Inner Focus",
+    "Telepathy"
+  ],
+  "hidden_ability": "Symbiosis",
+  "height": 1.5,
+  "weight": 76.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 60,
+    "Defense": 80,
+    "Special Attack": 90,
+    "Special Defense": 110,
+    "Speed": 60
+  },
+  "base_experience": 172,
+  "flavor_text": "Known for its extreme intelligence, this Pokémon will look down on inexperienced Trainers, so it’s best suited to veteran Trainers.",
+  "flavor_text_ja": "非常に　賢いことで　知られる。 未熟な　トレーナーは　見下す ベテラン向けの　ポケモンだぞ。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/394/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/765.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/765.png",
+  "image_path": "pokemon_data\\images\\0765_oranguru.png"
+}

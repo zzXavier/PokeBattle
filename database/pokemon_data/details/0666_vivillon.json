@@ -1,0 +1,39 @@
+{
+  "id": 666,
+  "name": "Vivillon",
+  "name_ja": "ビビヨン",
+  "name_zh": "彩粉蝶",
+  "genus": "Scale Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Shield Dust",
+    "Compound Eyes"
+  ],
+  "hidden_ability": "Friend Guard",
+  "height": 1.2,
+  "weight": 17.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 52,
+    "Defense": 50,
+    "Special Attack": 90,
+    "Special Defense": 50,
+    "Speed": 89
+  },
+  "base_experience": 185,
+  "flavor_text": "Vivillon with many different patterns are found all over the world. These patterns are affected by the climate of their habitat.",
+  "flavor_text_ja": "世界には　さまざまな　羽模様の ビビヨンがいる。住んでいる　土地の 気候が　影響しているようだ。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "bug-wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/342/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/666.png",
+  "image_path": "pokemon_data\\images\\0666_vivillon.png"
+}

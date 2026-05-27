@@ -1,0 +1,37 @@
+{
+  "id": 753,
+  "name": "Fomantis",
+  "name_ja": "カリキリ",
+  "name_zh": "伪螳草",
+  "genus": "Sickle Grass Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Leaf Guard"
+  ],
+  "hidden_ability": "Contrary",
+  "height": 0.3,
+  "weight": 1.5,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 55,
+    "Defense": 35,
+    "Special Attack": 50,
+    "Special Defense": 35,
+    "Speed": 35
+  },
+  "base_experience": 50,
+  "flavor_text": "During the day, it sleeps and soaks up light. When night falls, it walks around looking for a safer place to sleep.",
+  "flavor_text_ja": "昼間は　光を浴びて　眠り 夜に　なると　より　安全な 寝床を　探し　歩き出す。",
+  "generation": "GEN VII",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/388/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/753.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/753.png",
+  "image_path": "pokemon_data\\images\\0753_fomantis.png"
+}

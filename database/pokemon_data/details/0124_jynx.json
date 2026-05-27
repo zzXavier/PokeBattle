@@ -1,0 +1,39 @@
+{
+  "id": 124,
+  "name": "Jynx",
+  "name_ja": "ルージュラ",
+  "name_zh": "迷唇姐",
+  "genus": "Human Shape Pokémon",
+  "types": [
+    "Ice",
+    "Psychic"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Forewarn"
+  ],
+  "hidden_ability": "Dry Skin",
+  "height": 1.4,
+  "weight": 40.6,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 50,
+    "Defense": 35,
+    "Special Attack": 115,
+    "Special Defense": 95,
+    "Speed": 95
+  },
+  "base_experience": 159,
+  "flavor_text": "It seductively wiggles its hips as it walks. It can cause people to dance in unison with it.",
+  "flavor_text_ja": "腰を　振るように　歩いている。 油断をすると　思わず　釣られて 踊ってしまうという。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "humanoid",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/59/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/124.png",
+  "image_path": "pokemon_data\\images\\0124_jynx.png"
+}

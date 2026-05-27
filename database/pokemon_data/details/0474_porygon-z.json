@@ -1,0 +1,38 @@
+{
+  "id": 474,
+  "name": "Porygon-z",
+  "name_ja": "ポリゴンＺ",
+  "name_zh": "多边兽乙型",
+  "genus": "Virtual Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Adaptability",
+    "Download"
+  ],
+  "hidden_ability": "Analytic",
+  "height": 0.9,
+  "weight": 34.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 80,
+    "Defense": 70,
+    "Special Attack": 135,
+    "Special Defense": 75,
+    "Speed": 90
+  },
+  "base_experience": 241,
+  "flavor_text": "Additional software was installed to make it a better Pokémon. It began acting oddly, however.",
+  "flavor_text_ja": "より　優れた　ポケモンに　するため プログラムを　追加したが　なぜか おかしな　行動を　はじめた。",
+  "generation": "GEN IV",
+  "color": "red",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/68/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/474.png",
+  "image_path": "pokemon_data\\images\\0474_porygon-z.png"
+}

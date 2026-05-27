@@ -1,0 +1,38 @@
+{
+  "id": 290,
+  "name": "Nincada",
+  "name_ja": "ツチニン",
+  "name_zh": "土居忍士",
+  "genus": "Trainee Pokémon",
+  "types": [
+    "Bug",
+    "Ground"
+  ],
+  "abilities": [
+    "Compound Eyes"
+  ],
+  "hidden_ability": "Run Away",
+  "height": 0.5,
+  "weight": 5.5,
+  "base_stats": {
+    "Hp": 31,
+    "Attack": 45,
+    "Defense": 90,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 40
+  },
+  "base_experience": 53,
+  "flavor_text": "NINCADA lives underground for many years in complete darkness. This POKéMON absorbs nutrients from the roots of trees. It stays motionless as it waits for evolution.",
+  "flavor_text_ja": "長い　あいだ　地中で　暮らして いたため　目は　ほとんど　見えない。 触覚で　様子を　探る。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "armor",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/144/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/290.png",
+  "image_path": "pokemon_data\\images\\0290_nincada.png"
+}

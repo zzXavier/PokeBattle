@@ -1,0 +1,39 @@
+{
+  "id": 742,
+  "name": "Cutiefly",
+  "name_ja": "アブリー",
+  "name_zh": "萌虻",
+  "genus": "Bee Fly Pokémon",
+  "types": [
+    "Bug",
+    "Fairy"
+  ],
+  "abilities": [
+    "Honey Gather",
+    "Shield Dust"
+  ],
+  "hidden_ability": "Sweet Veil",
+  "height": 0.1,
+  "weight": 0.2,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 45,
+    "Defense": 40,
+    "Special Attack": 55,
+    "Special Defense": 40,
+    "Speed": 84
+  },
+  "base_experience": 61,
+  "flavor_text": "It feeds on the nectar and pollen of flowers. Because it’s able to sense auras, it can identify which flowers are about to bloom.",
+  "flavor_text_ja": "花のミツや　花粉が　餌。 オーラを　感じる　力を　持ち 咲きそうな　花を　見分けている。",
+  "generation": "GEN VII",
+  "color": "yellow",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/382/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/742.png",
+  "image_path": "pokemon_data\\images\\0742_cutiefly.png"
+}

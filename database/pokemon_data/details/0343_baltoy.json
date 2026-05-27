@@ -1,0 +1,38 @@
+{
+  "id": 343,
+  "name": "Baltoy",
+  "name_ja": "ヤジロン",
+  "name_zh": "天秤偶",
+  "genus": "Clay Doll Pokémon",
+  "types": [
+    "Ground",
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.5,
+  "weight": 21.5,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 40,
+    "Defense": 55,
+    "Special Attack": 40,
+    "Special Defense": 70,
+    "Speed": 55
+  },
+  "base_experience": 60,
+  "flavor_text": "BALTOY moves while spinning around on its one foot. Primitive wall paintings depicting this POKéMON living among people were discovered in some ancient ruins.",
+  "flavor_text_ja": "一本足で　回転しながら　移動する。 逆さまに　なって 回転する　ヤジロンも　見かける。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "arms",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/175/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/343.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/343.png",
+  "image_path": "pokemon_data\\images\\0343_baltoy.png"
+}

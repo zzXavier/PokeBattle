@@ -1,0 +1,37 @@
+{
+  "id": 654,
+  "name": "Braixen",
+  "name_ja": "テールナー",
+  "name_zh": "长尾火狐",
+  "genus": "Fox Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Magician",
+  "height": 1.0,
+  "weight": 14.5,
+  "base_stats": {
+    "Hp": 59,
+    "Attack": 59,
+    "Defense": 58,
+    "Special Attack": 90,
+    "Special Defense": 70,
+    "Speed": 73
+  },
+  "base_experience": 143,
+  "flavor_text": "It has a twig stuck in its tail. With friction from its tail fur, it sets the twig on fire and launches into battle.",
+  "flavor_text_ja": "木の枝を　尻尾に　挿している。 尻尾の　毛の　摩擦熱で 枝に　火をつけて　戦う。",
+  "generation": "GEN VI",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/338/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/654.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/654.png",
+  "image_path": "pokemon_data\\images\\0654_braixen.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 533,
+  "name": "Gurdurr",
+  "name_ja": "ドテッコツ",
+  "name_zh": "铁骨土人",
+  "genus": "Muscular Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Guts",
+    "Sheer Force"
+  ],
+  "hidden_ability": "Iron Fist",
+  "height": 1.2,
+  "weight": 40.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 105,
+    "Defense": 85,
+    "Special Attack": 40,
+    "Special Defense": 50,
+    "Speed": 40
+  },
+  "base_experience": 142,
+  "flavor_text": "This Pokémon is so muscular and strongly built that even a group of wrestlers could not make it budge an inch.",
+  "flavor_text_ja": "鍛えあげた　筋肉の　持ち主。 鉄骨を　たくみに　操って 一軒家を　解体してくれる。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/272/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/533.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/533.png",
+  "image_path": "pokemon_data\\images\\0533_gurdurr.png"
+}

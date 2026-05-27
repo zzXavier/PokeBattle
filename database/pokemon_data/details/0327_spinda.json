@@ -1,0 +1,38 @@
+{
+  "id": 327,
+  "name": "Spinda",
+  "name_ja": "パッチール",
+  "name_zh": "晃晃斑",
+  "genus": "Spot Panda Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Own Tempo",
+    "Tangled Feet"
+  ],
+  "hidden_ability": "Contrary",
+  "height": 1.1,
+  "weight": 5.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 60,
+    "Defense": 60,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 60
+  },
+  "base_experience": 126,
+  "flavor_text": "No two Spinda have the same pattern of spots. Its tottering step fouls the aim of foes.",
+  "flavor_text_ja": "同じ　ブチ模様の　パッチールは いない。フラフラした　足取りで 相手の　ねらいを　外す。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/165/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/327.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/327.png",
+  "image_path": "pokemon_data\\images\\0327_spinda.png"
+}

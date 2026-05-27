@@ -1,0 +1,38 @@
+{
+  "id": 422,
+  "name": "Shellos",
+  "name_ja": "カラナクシ",
+  "name_zh": "无壳海兔",
+  "genus": "Sea Slug Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Sticky Hold",
+    "Storm Drain"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 0.3,
+  "weight": 6.3,
+  "base_stats": {
+    "Hp": 76,
+    "Attack": 48,
+    "Defense": 48,
+    "Special Attack": 57,
+    "Special Defense": 62,
+    "Speed": 34
+  },
+  "base_experience": 65,
+  "flavor_text": "Its colors and shapes differ from region to region. In the Sinnoh region, two types are confirmed.",
+  "flavor_text_ja": "やわらかい　体を　強く押すと 紫色の　ナゾの　液体が にじみ出るので　要注意。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/218/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/422.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/422.png",
+  "image_path": "pokemon_data\\images\\0422_shellos.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 93,
+  "name": "Haunter",
+  "name_ja": "ゴースト",
+  "name_zh": "鬼斯通",
+  "genus": "Gas Pokémon",
+  "types": [
+    "Ghost",
+    "Poison"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.6,
+  "weight": 0.1,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 50,
+    "Defense": 45,
+    "Special Attack": 115,
+    "Special Defense": 55,
+    "Speed": 95
+  },
+  "base_experience": 142,
+  "flavor_text": "Because of its ability to slip through block walls, it is said to be from an­ other dimension.",
+  "flavor_text_ja": "暗闇で　だれもいないのに 見られているような　気がしたら そこに　ゴーストが　いるのだ。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "arms",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/40/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png",
+  "image_path": "pokemon_data\\images\\0093_haunter.png"
+}

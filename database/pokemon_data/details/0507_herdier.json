@@ -1,0 +1,38 @@
+{
+  "id": 507,
+  "name": "Herdier",
+  "name_ja": "ハーデリア",
+  "name_zh": "哈约克",
+  "genus": "Loyal Dog Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Sand Rush"
+  ],
+  "hidden_ability": "Scrappy",
+  "height": 0.9,
+  "weight": 14.7,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 80,
+    "Defense": 65,
+    "Special Attack": 35,
+    "Special Defense": 65,
+    "Speed": 60
+  },
+  "base_experience": 130,
+  "flavor_text": "It has black, cape-like fur that is very hard and decreases the amount of damage it receives.",
+  "flavor_text_ja": "トレーナーを　助けながら 他の　ポケモンの　世話もする とても　忠実な　ポケモン。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/260/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/507.png",
+  "image_path": "pokemon_data\\images\\0507_herdier.png"
+}

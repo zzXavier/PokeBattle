@@ -1,0 +1,39 @@
+{
+  "id": 303,
+  "name": "Mawile",
+  "name_ja": "クチート",
+  "name_zh": "大嘴娃",
+  "genus": "Deceiver Pokémon",
+  "types": [
+    "Steel",
+    "Fairy"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Intimidate"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 0.6,
+  "weight": 11.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 85,
+    "Defense": 85,
+    "Special Attack": 55,
+    "Special Defense": 55,
+    "Speed": 50
+  },
+  "base_experience": 133,
+  "flavor_text": "MAWHILE’s huge jaws are actually steel horns that have been transformed. Its docile-looking face serves to lull its foe into letting down its guard. When the foe least expects it, MAWHILE chomps it with its gaping jaws.",
+  "flavor_text_ja": "おとなしい　顔で　相手を　油断 させてから　おおあごで　がぶり。 かみつくと　絶対に　放さない。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "humanoid",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/150/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/303.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/303.png",
+  "image_path": "pokemon_data\\images\\0303_mawile.png"
+}

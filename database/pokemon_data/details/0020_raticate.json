@@ -1,0 +1,38 @@
+{
+  "id": 20,
+  "name": "Raticate",
+  "name_ja": "ラッタ",
+  "name_zh": "拉达",
+  "genus": "Mouse Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Run Away",
+    "Guts"
+  ],
+  "hidden_ability": "Hustle",
+  "height": 0.7,
+  "weight": 18.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 81,
+    "Defense": 60,
+    "Special Attack": 50,
+    "Special Defense": 70,
+    "Speed": 97
+  },
+  "base_experience": 145,
+  "flavor_text": "It uses its whis­ kers to maintain its balance. It apparently slows down if they are cut off.",
+  "flavor_text_ja": "伸び続ける　前歯を　削るため 硬い　ものを　かじる　習性。 ブロック塀も　かじって　壊す。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/7/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/20.png",
+  "image_path": "pokemon_data\\images\\0020_raticate.png"
+}

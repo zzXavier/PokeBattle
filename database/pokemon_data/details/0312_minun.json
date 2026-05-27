@@ -1,0 +1,37 @@
+{
+  "id": 312,
+  "name": "Minun",
+  "name_ja": "マイナン",
+  "name_zh": "負电拍拍",
+  "genus": "Cheering Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Minus"
+  ],
+  "hidden_ability": "Volt Absorb",
+  "height": 0.4,
+  "weight": 4.2,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 40,
+    "Defense": 50,
+    "Special Attack": 75,
+    "Special Defense": 85,
+    "Speed": 95
+  },
+  "base_experience": 142,
+  "flavor_text": "MINUN is more concerned about cheering on its partners than its own safety. It shorts out the electricity in its body to create brilliant showers of sparks to cheer on its teammates.",
+  "flavor_text_ja": "マイナンと　プラスルの　電気は 血液の　流れを　良くして こりを　ほぐす　効果が　ある。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/155/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/312.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/312.png",
+  "image_path": "pokemon_data\\images\\0312_minun.png"
+}

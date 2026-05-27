@@ -1,0 +1,38 @@
+{
+  "id": 791,
+  "name": "Solgaleo",
+  "name_ja": "ソルガレオ",
+  "name_zh": "索尔迦雷欧",
+  "genus": "Sunne Pokémon",
+  "types": [
+    "Psychic",
+    "Steel"
+  ],
+  "abilities": [
+    "Full Metal Body"
+  ],
+  "hidden_ability": "",
+  "height": 3.4,
+  "weight": 230.0,
+  "base_stats": {
+    "Hp": 137,
+    "Attack": 137,
+    "Defense": 107,
+    "Special Attack": 113,
+    "Special Defense": 89,
+    "Speed": 97
+  },
+  "base_experience": 306,
+  "flavor_text": "It is said to live in another world. The intense light it radiates from the surface of its body can make the darkest of nights light up like midday.",
+  "flavor_text_ja": "別世界に　棲むと　いわれる。 全身から　激しい光を　放ち 闇夜も　真昼のように　照らすのだ。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/413/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/791.png",
+  "image_path": "pokemon_data\\images\\0791_solgaleo.png"
+}

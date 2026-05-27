@@ -1,0 +1,38 @@
+{
+  "id": 538,
+  "name": "Throh",
+  "name_ja": "ナゲキ",
+  "name_zh": "投摔鬼",
+  "genus": "Judo Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Guts",
+    "Inner Focus"
+  ],
+  "hidden_ability": "Mold Breaker",
+  "height": 1.3,
+  "weight": 55.5,
+  "base_stats": {
+    "Hp": 120,
+    "Attack": 100,
+    "Defense": 85,
+    "Special Attack": 30,
+    "Special Defense": 85,
+    "Speed": 45
+  },
+  "base_experience": 163,
+  "flavor_text": "When it tightens its belt, it becomes stronger. Wild Throh use vines to weave their own belts.",
+  "flavor_text_ja": "帯を　締めると　パワーアップする。 野生の　ナゲキは　つる草を　編んで 自分の　帯を　作る。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/274/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/538.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/538.png",
+  "image_path": "pokemon_data\\images\\0538_throh.png"
+}

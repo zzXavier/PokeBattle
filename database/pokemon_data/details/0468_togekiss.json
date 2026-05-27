@@ -1,0 +1,39 @@
+{
+  "id": 468,
+  "name": "Togekiss",
+  "name_ja": "トゲキッス",
+  "name_zh": "波克基斯",
+  "genus": "Jubilee Pokémon",
+  "types": [
+    "Fairy",
+    "Flying"
+  ],
+  "abilities": [
+    "Hustle",
+    "Serene Grace"
+  ],
+  "hidden_ability": "Super Luck",
+  "height": 1.5,
+  "weight": 38.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 50,
+    "Defense": 95,
+    "Special Attack": 120,
+    "Special Defense": 115,
+    "Speed": 80
+  },
+  "base_experience": 245,
+  "flavor_text": "It will never appear where there is strife. Its sightings have become rare recently.",
+  "flavor_text_ja": "争いのない　平和な　土地に トゲキッスは　訪れ　さまざまな　恵みを 分け与えると　言われる。",
+  "generation": "GEN IV",
+  "color": "white",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/87/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/468.png",
+  "image_path": "pokemon_data\\images\\0468_togekiss.png"
+}

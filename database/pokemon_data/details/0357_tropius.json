@@ -1,0 +1,39 @@
+{
+  "id": 357,
+  "name": "Tropius",
+  "name_ja": "トロピウス",
+  "name_zh": "热带龙",
+  "genus": "Fruit Pokémon",
+  "types": [
+    "Grass",
+    "Flying"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Solar Power"
+  ],
+  "hidden_ability": "Harvest",
+  "height": 2.0,
+  "weight": 100.0,
+  "base_stats": {
+    "Hp": 99,
+    "Attack": 68,
+    "Defense": 83,
+    "Special Attack": 72,
+    "Special Defense": 87,
+    "Speed": 51
+  },
+  "base_experience": 161,
+  "flavor_text": "The bunches of fruit around TROPIUS’s neck are very popular with children. This POKéMON loves fruit, and eats it continuously. Apparently, its love for fruit resulted in its own outgrowth of fruit.",
+  "flavor_text_ja": "大きな　葉っぱで　空を飛んで 子供たちに　大人気の　首に できる　甘い　くだものを　配る。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/183/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/357.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/357.png",
+  "image_path": "pokemon_data\\images\\0357_tropius.png"
+}

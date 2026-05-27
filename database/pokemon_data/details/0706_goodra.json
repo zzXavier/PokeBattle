@@ -1,0 +1,38 @@
+{
+  "id": 706,
+  "name": "Goodra",
+  "name_ja": "ヌメルゴン",
+  "name_zh": "黏美龙",
+  "genus": "Dragon Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Sap Sipper",
+    "Hydration"
+  ],
+  "hidden_ability": "Gooey",
+  "height": 2.0,
+  "weight": 150.5,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 100,
+    "Defense": 70,
+    "Special Attack": 110,
+    "Special Defense": 150,
+    "Speed": 80
+  },
+  "base_experience": 270,
+  "flavor_text": "This very friendly Dragon-type Pokémon will hug its beloved Trainer, leaving that Trainer covered in sticky slime.",
+  "flavor_text_ja": "人懐っこい　ドラゴンポケモン。 大好きな　トレーナーに　抱き着いて 粘液で　ヌルヌルにしてしまう。",
+  "generation": "GEN VI",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/362/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/706.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/706.png",
+  "image_path": "pokemon_data\\images\\0706_goodra.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 779,
+  "name": "Bruxish",
+  "name_ja": "ハギギシリ",
+  "name_zh": "磨牙彩皮鱼",
+  "genus": "Gnash Teeth Pokémon",
+  "types": [
+    "Water",
+    "Psychic"
+  ],
+  "abilities": [
+    "Dazzling",
+    "Strong Jaw"
+  ],
+  "hidden_ability": "Wonder Skin",
+  "height": 0.9,
+  "weight": 19.0,
+  "base_stats": {
+    "Hp": 68,
+    "Attack": 105,
+    "Defense": 70,
+    "Special Attack": 70,
+    "Special Defense": 70,
+    "Speed": 92
+  },
+  "base_experience": 166,
+  "flavor_text": "When it unleashes its psychic power from the protuberance on its head, the grating sound of grinding teeth echoes through the area.",
+  "flavor_text_ja": "頭の　突起から　サイコパワーを 放つとき　とても　耳障りな 歯ぎしりの　音が　あたりに　響く。",
+  "generation": "GEN VII",
+  "color": "pink",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/405/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/779.png",
+  "image_path": "pokemon_data\\images\\0779_bruxish.png"
+}

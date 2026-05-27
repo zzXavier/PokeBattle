@@ -1,0 +1,38 @@
+{
+  "id": 730,
+  "name": "Primarina",
+  "name_ja": "アシレーヌ",
+  "name_zh": "西狮海壬",
+  "genus": "Soloist Pokémon",
+  "types": [
+    "Water",
+    "Fairy"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Liquid Voice",
+  "height": 1.8,
+  "weight": 44.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 74,
+    "Defense": 74,
+    "Special Attack": 126,
+    "Special Defense": 116,
+    "Speed": 60
+  },
+  "base_experience": 239,
+  "flavor_text": "It controls its water balloons with song. The melody is learned from others of its kind and is passed down from one generation to the next.",
+  "flavor_text_ja": "水のバルーンを　歌で　操る。 そのメロディは　仲間に　学び 代々　群れに　引き継がれていく。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/376/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/730.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/730.png",
+  "image_path": "pokemon_data\\images\\0730_primarina.png"
+}

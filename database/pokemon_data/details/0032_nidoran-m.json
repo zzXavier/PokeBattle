@@ -1,0 +1,38 @@
+{
+  "id": 32,
+  "name": "Nidoran-m",
+  "name_ja": "ニドラン♂",
+  "name_zh": "尼多朗",
+  "genus": "Poison Pin Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Rivalry"
+  ],
+  "hidden_ability": "Hustle",
+  "height": 0.5,
+  "weight": 9.0,
+  "base_stats": {
+    "Hp": 46,
+    "Attack": 57,
+    "Defense": 40,
+    "Special Attack": 40,
+    "Special Defense": 40,
+    "Speed": 50
+  },
+  "base_experience": 55,
+  "flavor_text": "Stiffens its ears to sense danger. The larger its horns, the more powerful its secreted venom.",
+  "flavor_text_ja": "草むらの　上に　耳だけ　出して まわりの　気配を　探る。 猛毒の　ツノで　身を　守る。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/13/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/32.png",
+  "image_path": "pokemon_data\\images\\0032_nidoran-m.png"
+}

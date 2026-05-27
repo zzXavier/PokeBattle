@@ -1,0 +1,39 @@
+{
+  "id": 589,
+  "name": "Escavalier",
+  "name_ja": "シュバルゴ",
+  "name_zh": "骑士蜗牛",
+  "genus": "Cavalry Pokémon",
+  "types": [
+    "Bug",
+    "Steel"
+  ],
+  "abilities": [
+    "Swarm",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 1.0,
+  "weight": 33.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 135,
+    "Defense": 105,
+    "Special Attack": 60,
+    "Special Defense": 105,
+    "Speed": 20
+  },
+  "base_experience": 173,
+  "flavor_text": "They fly around at high speed, striking with their pointed spears. Even when in trouble, they face opponents bravely.",
+  "flavor_text_ja": "チョボマキから　奪った　殻で 体を　覆い　ガードしながら ２本の　ヤリで　突いてくる。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/299/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/589.png",
+  "image_path": "pokemon_data\\images\\0589_escavalier.png"
+}

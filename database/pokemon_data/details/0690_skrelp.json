@@ -1,0 +1,39 @@
+{
+  "id": 690,
+  "name": "Skrelp",
+  "name_ja": "クズモー",
+  "name_zh": "垃垃藻",
+  "genus": "Mock Kelp Pokémon",
+  "types": [
+    "Poison",
+    "Water"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Poison Touch"
+  ],
+  "hidden_ability": "Adaptability",
+  "height": 0.5,
+  "weight": 7.3,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 60,
+    "Defense": 60,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 30
+  },
+  "base_experience": 64,
+  "flavor_text": "Camouflaged as rotten kelp, they spray liquid poison on prey that approaches unawares and then finish it off.",
+  "flavor_text_ja": "腐った　海藻に　擬態する。 気づかずに　近寄ってきた　獲物に 毒液を　浴びせて　しとめる。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/354/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/690.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/690.png",
+  "image_path": "pokemon_data\\images\\0690_skrelp.png"
+}

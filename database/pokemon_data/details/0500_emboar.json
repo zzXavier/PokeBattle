@@ -1,0 +1,38 @@
+{
+  "id": 500,
+  "name": "Emboar",
+  "name_ja": "エンブオー",
+  "name_zh": "炎武王",
+  "genus": "Mega Fire Pig Pokémon",
+  "types": [
+    "Fire",
+    "Fighting"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Reckless",
+  "height": 1.6,
+  "weight": 150.0,
+  "base_stats": {
+    "Hp": 110,
+    "Attack": 123,
+    "Defense": 65,
+    "Special Attack": 100,
+    "Special Defense": 65,
+    "Speed": 65
+  },
+  "base_experience": 238,
+  "flavor_text": "It can throw a fire punch by setting its fists on fire with its fiery chin. It cares deeply about its friends.",
+  "flavor_text_ja": "アゴの　炎で　こぶしを　燃やして 炎の　パンチを　繰り出す。 とても　仲間思いの　ポケモン。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/257/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/500.png",
+  "image_path": "pokemon_data\\images\\0500_emboar.png"
+}

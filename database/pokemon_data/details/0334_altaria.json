@@ -1,0 +1,38 @@
+{
+  "id": 334,
+  "name": "Altaria",
+  "name_ja": "チルタリス",
+  "name_zh": "七夕青鸟",
+  "genus": "Humming Pokémon",
+  "types": [
+    "Dragon",
+    "Flying"
+  ],
+  "abilities": [
+    "Natural Cure"
+  ],
+  "hidden_ability": "Cloud Nine",
+  "height": 1.1,
+  "weight": 20.6,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 70,
+    "Defense": 90,
+    "Special Attack": 70,
+    "Special Defense": 105,
+    "Speed": 80
+  },
+  "base_experience": 172,
+  "flavor_text": "ALTARIA dances and wheels through the sky among billowing, cotton-like clouds. By singing melodies in its crystal-clear voice, this POKéMON makes its listeners experience dreamy wonderment.",
+  "flavor_text_ja": "大空を　ゆったりと　飛ぶ。 チルタリスの　美しい　ハミングを 聴くと　うっとり　夢心地だ。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/168/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/334.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/334.png",
+  "image_path": "pokemon_data\\images\\0334_altaria.png"
+}

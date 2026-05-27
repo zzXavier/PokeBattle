@@ -1,0 +1,39 @@
+{
+  "id": 622,
+  "name": "Golett",
+  "name_ja": "ゴビット",
+  "name_zh": "泥偶小人",
+  "genus": "Automaton Pokémon",
+  "types": [
+    "Ground",
+    "Ghost"
+  ],
+  "abilities": [
+    "Iron Fist",
+    "Klutz"
+  ],
+  "hidden_ability": "No Guard",
+  "height": 1.0,
+  "weight": 92.0,
+  "base_stats": {
+    "Hp": 59,
+    "Attack": 74,
+    "Defense": 50,
+    "Special Attack": 35,
+    "Special Defense": 50,
+    "Speed": 35
+  },
+  "base_experience": 61,
+  "flavor_text": "The energy that burns inside it enables it to move, but no one has yet been able to identify this energy.",
+  "flavor_text_ja": "体内で　燃える　エネルギーに　よって 活動しているが　どんな エネルギーなのかは　不明である。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/316/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/622.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/622.png",
+  "image_path": "pokemon_data\\images\\0622_golett.png"
+}

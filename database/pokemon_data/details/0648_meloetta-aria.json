@@ -1,0 +1,38 @@
+{
+  "id": 648,
+  "name": "Meloetta-aria",
+  "name_ja": "メロエッタ",
+  "name_zh": "美洛耶塔",
+  "genus": "Melody Pokémon",
+  "types": [
+    "Normal",
+    "Psychic"
+  ],
+  "abilities": [
+    "Serene Grace"
+  ],
+  "hidden_ability": "",
+  "height": 0.6,
+  "weight": 6.5,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 77,
+    "Defense": 77,
+    "Special Attack": 128,
+    "Special Defense": 128,
+    "Speed": 90
+  },
+  "base_experience": 270,
+  "flavor_text": "Its melodies are sung with a special vocalization method that can control the feelings of those who hear it.",
+  "flavor_text_ja": "メロエッタの　奏でる　旋律は まわりの　ポケモンを　喜ばせたり 悲しませるほどの　パワーがある。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/335/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/648.png",
+  "image_path": "pokemon_data\\images\\0648_meloetta-aria.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 91,
+  "name": "Cloyster",
+  "name_ja": "パルシェン",
+  "name_zh": "刺甲贝",
+  "genus": "Bivalve Pokémon",
+  "types": [
+    "Water",
+    "Ice"
+  ],
+  "abilities": [
+    "Shell Armor",
+    "Skill Link"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 1.5,
+  "weight": 132.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 95,
+    "Defense": 180,
+    "Special Attack": 85,
+    "Special Defense": 45,
+    "Speed": 70
+  },
+  "base_experience": 184,
+  "flavor_text": "When attacked, it launches its horns in quick volleys. Its innards have never been seen.",
+  "flavor_text_ja": "潮の　流れが　激しい　海に 生息している　パルシェンの 殻の　トゲは　大きく　鋭い。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "ball",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/39/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/91.png",
+  "image_path": "pokemon_data\\images\\0091_cloyster.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 339,
+  "name": "Barboach",
+  "name_ja": "ドジョッチ",
+  "name_zh": "泥泥鳅",
+  "genus": "Whiskers Pokémon",
+  "types": [
+    "Water",
+    "Ground"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Anticipation"
+  ],
+  "hidden_ability": "Hydration",
+  "height": 0.4,
+  "weight": 1.9,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 48,
+    "Defense": 43,
+    "Special Attack": 46,
+    "Special Defense": 41,
+    "Speed": 60
+  },
+  "base_experience": 58,
+  "flavor_text": "BARBOACH’s sensitive whiskers serve as a superb radar system. This POKéMON hides in mud, leaving only its two whiskers exposed while it waits for prey to come along.",
+  "flavor_text_ja": "全身が　ヌルヌルの　体液で 覆われているため　捕まっても ぬるりと　抜け出すことが　できる。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "fish",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/173/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/339.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/339.png",
+  "image_path": "pokemon_data\\images\\0339_barboach.png"
+}

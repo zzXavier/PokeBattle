@@ -1,0 +1,38 @@
+{
+  "id": 59,
+  "name": "Arcanine",
+  "name_ja": "ウインディ",
+  "name_zh": "风速狗",
+  "genus": "Legendary Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Flash Fire"
+  ],
+  "hidden_ability": "Justified",
+  "height": 1.9,
+  "weight": 155.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 110,
+    "Defense": 80,
+    "Special Attack": 100,
+    "Special Defense": 80,
+    "Speed": 95
+  },
+  "base_experience": 194,
+  "flavor_text": "A POKéMON that has been admired since the past for its beauty. It runs agilely as if on wings.",
+  "flavor_text_ja": "昔から　多くの　人を 虜にした　美しい　ポケモン。 飛ぶように　軽やかに　走る。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/25/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+  "image_path": "pokemon_data\\images\\0059_arcanine.png"
+}

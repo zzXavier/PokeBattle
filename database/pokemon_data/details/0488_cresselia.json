@@ -1,0 +1,37 @@
+{
+  "id": 488,
+  "name": "Cresselia",
+  "name_ja": "クレセリア",
+  "name_zh": "克雷色利亚",
+  "genus": "Lunar Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.5,
+  "weight": 85.6,
+  "base_stats": {
+    "Hp": 120,
+    "Attack": 70,
+    "Defense": 110,
+    "Special Attack": 75,
+    "Special Defense": 120,
+    "Speed": 85
+  },
+  "base_experience": 270,
+  "flavor_text": "Shiny particles are released from its wings like a veil. It is said to represent the crescent moon.",
+  "flavor_text_ja": "飛行するときは　ベールのような 羽から　光る　粒子を　出す。 三日月の化身と　呼ばれている。",
+  "generation": "GEN IV",
+  "color": "yellow",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/249/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/488.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/488.png",
+  "image_path": "pokemon_data\\images\\0488_cresselia.png"
+}

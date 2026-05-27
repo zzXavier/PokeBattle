@@ -1,0 +1,39 @@
+{
+  "id": 441,
+  "name": "Chatot",
+  "name_ja": "ペラップ",
+  "name_zh": "聒噪鸟",
+  "genus": "Music Note Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+  ],
+  "hidden_ability": "Big Pecks",
+  "height": 0.5,
+  "weight": 1.9,
+  "base_stats": {
+    "Hp": 76,
+    "Attack": 65,
+    "Defense": 45,
+    "Special Attack": 92,
+    "Special Defense": 42,
+    "Speed": 91
+  },
+  "base_experience": 144,
+  "flavor_text": "It can learn and speak human words. If they gather, they all learn the same saying.",
+  "flavor_text_ja": "相手と　同じ　鳴き声を　出す　ことで 仲間と　思いこませて 襲われないように　しているのだ。",
+  "generation": "GEN IV",
+  "color": "black",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/228/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/441.png",
+  "image_path": "pokemon_data\\images\\0441_chatot.png"
+}

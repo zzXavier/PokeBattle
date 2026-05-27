@@ -1,0 +1,39 @@
+{
+  "id": 715,
+  "name": "Noivern",
+  "name_ja": "オンバーン",
+  "name_zh": "音波龙",
+  "genus": "Sound Wave Pokémon",
+  "types": [
+    "Flying",
+    "Dragon"
+  ],
+  "abilities": [
+    "Frisk",
+    "Infiltrator"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 1.5,
+  "weight": 85.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 70,
+    "Defense": 80,
+    "Special Attack": 97,
+    "Special Defense": 80,
+    "Speed": 123
+  },
+  "base_experience": 187,
+  "flavor_text": "They fly around on moonless nights and attack careless prey. Nothing can beat them in a battle in the dark.",
+  "flavor_text_ja": "月明かりすら　ない　闇夜を　飛び 油断している　獲物を　襲う。 暗闇の　戦いでは　無敵だ。",
+  "generation": "GEN VI",
+  "color": "purple",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/367/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/715.png",
+  "image_path": "pokemon_data\\images\\0715_noivern.png"
+}

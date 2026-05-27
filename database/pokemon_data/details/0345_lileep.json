@@ -1,0 +1,38 @@
+{
+  "id": 345,
+  "name": "Lileep",
+  "name_ja": "リリーラ",
+  "name_zh": "触手百合",
+  "genus": "Sea Lily Pokémon",
+  "types": [
+    "Rock",
+    "Grass"
+  ],
+  "abilities": [
+    "Suction Cups"
+  ],
+  "hidden_ability": "Storm Drain",
+  "height": 1.0,
+  "weight": 23.8,
+  "base_stats": {
+    "Hp": 66,
+    "Attack": 41,
+    "Defense": 77,
+    "Special Attack": 61,
+    "Special Defense": 87,
+    "Speed": 23
+  },
+  "base_experience": 71,
+  "flavor_text": "LILEEP became extinct approximately a hundred million years ago. This ancient POKéMON attaches itself to a rock on the seafloor and catches approaching prey using tentacles  shaped like flower petals.",
+  "flavor_text_ja": "触手を　花びらに　見せかけて 近寄ってきた　獲物を　捕らえる。 １億年前に　絶滅した。",
+  "generation": "GEN III",
+  "color": "purple",
+  "shape": "blob",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/176/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/345.png",
+  "image_path": "pokemon_data\\images\\0345_lileep.png"
+}

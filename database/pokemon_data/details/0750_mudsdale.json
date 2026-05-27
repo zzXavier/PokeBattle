@@ -1,0 +1,38 @@
+{
+  "id": 750,
+  "name": "Mudsdale",
+  "name_ja": "バンバドロ",
+  "name_zh": "重泥挽马",
+  "genus": "Draft Horse Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Own Tempo",
+    "Stamina"
+  ],
+  "hidden_ability": "Inner Focus",
+  "height": 2.5,
+  "weight": 920.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 125,
+    "Defense": 100,
+    "Special Attack": 55,
+    "Special Defense": 85,
+    "Speed": 35
+  },
+  "base_experience": 175,
+  "flavor_text": "It spits a mud that provides resistance to both wind and rain, so the walls of old houses were often coated with it.",
+  "flavor_text_ja": "口から　吐く　泥は　固まると 雨風にも　強いので　昔の 家の　壁には　よく塗られている。",
+  "generation": "GEN VII",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/386/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/750.png",
+  "image_path": "pokemon_data\\images\\0750_mudsdale.png"
+}

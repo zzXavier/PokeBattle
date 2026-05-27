@@ -1,0 +1,39 @@
+{
+  "id": 400,
+  "name": "Bibarel",
+  "name_ja": "ビーダル",
+  "name_zh": "大尾狸",
+  "genus": "Beaver Pokémon",
+  "types": [
+    "Normal",
+    "Water"
+  ],
+  "abilities": [
+    "Simple",
+    "Unaware"
+  ],
+  "hidden_ability": "Moody",
+  "height": 1.0,
+  "weight": 31.5,
+  "base_stats": {
+    "Hp": 79,
+    "Attack": 85,
+    "Defense": 60,
+    "Special Attack": 55,
+    "Special Defense": 60,
+    "Speed": 71
+  },
+  "base_experience": 144,
+  "flavor_text": "It makes its nest by damming streams with bark and mud. It is known as an industrious worker.",
+  "flavor_text_ja": "鋭い　前歯で　削り取った 木の枝や　根っこを　積み上げて 水辺に　せっせと　巣を　作る。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/207/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/400.png",
+  "image_path": "pokemon_data\\images\\0400_bibarel.png"
+}

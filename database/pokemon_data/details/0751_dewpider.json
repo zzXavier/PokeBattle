@@ -1,0 +1,38 @@
+{
+  "id": 751,
+  "name": "Dewpider",
+  "name_ja": "シズクモ",
+  "name_zh": "滴蛛",
+  "genus": "Water Bubble Pokémon",
+  "types": [
+    "Water",
+    "Bug"
+  ],
+  "abilities": [
+    "Water Bubble"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 0.3,
+  "weight": 4.0,
+  "base_stats": {
+    "Hp": 38,
+    "Attack": 40,
+    "Defense": 52,
+    "Special Attack": 40,
+    "Special Defense": 72,
+    "Speed": 27
+  },
+  "base_experience": 54,
+  "flavor_text": "It crawls onto the land in search of food. Its water bubble allows it to breathe and protects its soft head.",
+  "flavor_text_ja": "餌を　求め　地上に　あがる。 水泡を　被るのは　呼吸と 柔らかい　頭を　守るため。",
+  "generation": "GEN VII",
+  "color": "green",
+  "shape": "legs",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/387/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/751.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/751.png",
+  "image_path": "pokemon_data\\images\\0751_dewpider.png"
+}

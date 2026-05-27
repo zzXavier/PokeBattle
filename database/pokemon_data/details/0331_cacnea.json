@@ -1,0 +1,37 @@
+{
+  "id": 331,
+  "name": "Cacnea",
+  "name_ja": "サボネア",
+  "name_zh": "刺球仙人掌",
+  "genus": "Cactus Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Sand Veil"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 0.4,
+  "weight": 51.3,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 85,
+    "Defense": 40,
+    "Special Attack": 85,
+    "Special Defense": 40,
+    "Speed": 35
+  },
+  "base_experience": 67,
+  "flavor_text": "CACNEA lives in arid locations such as deserts. It releases a strong aroma from its flower to attract prey. When prey comes near, this POKéMON shoots sharp thorns from its body to bring the victim down.",
+  "flavor_text_ja": "雨が　少ない　乾燥した 地域に　生息。１年に　１回 黄色の　花を　咲かせる。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/167/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/331.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/331.png",
+  "image_path": "pokemon_data\\images\\0331_cacnea.png"
+}

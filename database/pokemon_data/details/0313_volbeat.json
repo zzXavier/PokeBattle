@@ -1,0 +1,38 @@
+{
+  "id": 313,
+  "name": "Volbeat",
+  "name_ja": "バルビート",
+  "name_zh": "电萤虫",
+  "genus": "Firefly Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Illuminate",
+    "Swarm"
+  ],
+  "hidden_ability": "Prankster",
+  "height": 0.7,
+  "weight": 17.7,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 73,
+    "Defense": 75,
+    "Special Attack": 47,
+    "Special Defense": 85,
+    "Speed": 85
+  },
+  "base_experience": 151,
+  "flavor_text": "With the arrival of night, VOLBEAT emits light from its tail. It communicates with others by adjusting the intensity and flashing of its light. This POKéMON is attracted by the sweet aroma of ILLUMISE.",
+  "flavor_text_ja": "夜になると　お尻を　光らせ 仲間と　会話する。イルミーゼの 出す　甘い　香りが　大好き。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/156/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/313.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/313.png",
+  "image_path": "pokemon_data\\images\\0313_volbeat.png"
+}

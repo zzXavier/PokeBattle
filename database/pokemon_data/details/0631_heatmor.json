@@ -1,0 +1,38 @@
+{
+  "id": 631,
+  "name": "Heatmor",
+  "name_ja": "クイタラン",
+  "name_zh": "熔蚁兽",
+  "genus": "Anteater Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Gluttony",
+    "Flash Fire"
+  ],
+  "hidden_ability": "White Smoke",
+  "height": 1.4,
+  "weight": 58.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 97,
+    "Defense": 66,
+    "Special Attack": 105,
+    "Special Defense": 66,
+    "Speed": 65
+  },
+  "base_experience": 169,
+  "flavor_text": "It breathes through a hole in its tail while it burns with an internal fire. Durant is its prey.",
+  "flavor_text_ja": "高温で　燃える　炎の　舌で アイアントの　鋼の　体を　溶かして 中身を　いただくのだ。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/321/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/631.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/631.png",
+  "image_path": "pokemon_data\\images\\0631_heatmor.png"
+}

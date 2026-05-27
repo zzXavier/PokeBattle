@@ -1,0 +1,38 @@
+{
+  "id": 50,
+  "name": "Diglett",
+  "name_ja": "ディグダ",
+  "name_zh": "地鼠",
+  "genus": "Mole Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Sand Veil",
+    "Arena Trap"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 0.2,
+  "weight": 0.8,
+  "base_stats": {
+    "Hp": 10,
+    "Attack": 55,
+    "Defense": 25,
+    "Special Attack": 35,
+    "Special Defense": 45,
+    "Speed": 95
+  },
+  "base_experience": 53,
+  "flavor_text": "Lives about one yard underground where it feeds on plant roots. It sometimes appears above ground.",
+  "flavor_text_ja": "地下１メートルくらいを　掘りすすみ 木の根っこなどを　かじって　生きる。 たまに　地上に　顔を出す。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "blob",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/21/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/50.png",
+  "image_path": "pokemon_data\\images\\0050_diglett.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 210,
+  "name": "Granbull",
+  "name_ja": "グランブル",
+  "name_zh": "布鲁皇",
+  "genus": "Fairy Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Quick Feet"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 1.4,
+  "weight": 48.7,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 120,
+    "Defense": 75,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 45
+  },
+  "base_experience": 158,
+  "flavor_text": "It is actually timid and easily spooked. If at­ tacked, it flails about to fend off its attacker.",
+  "flavor_text_ja": "顔に　似合わず　臆病。 しかし　ひとたび　怒りはじめると 大きな　キバで　反撃する。",
+  "generation": "GEN II",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/105/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/210.png",
+  "image_path": "pokemon_data\\images\\0210_granbull.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 44,
+  "name": "Gloom",
+  "name_ja": "クサイハナ",
+  "name_zh": "臭臭花",
+  "genus": "Weed Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Stench",
+  "height": 0.8,
+  "weight": 8.6,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 65,
+    "Defense": 70,
+    "Special Attack": 85,
+    "Special Defense": 75,
+    "Speed": 40
+  },
+  "base_experience": 138,
+  "flavor_text": "The fluid that oozes from its mouth isn't drool. It is a nectar that is used to attract prey.",
+  "flavor_text_ja": "猛烈な　クサさ！　それなのに １０００人に　１人ぐらい これを　好んで　かぐ　人がいる。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/18/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/44.png",
+  "image_path": "pokemon_data\\images\\0044_gloom.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 436,
+  "name": "Bronzor",
+  "name_ja": "ドーミラー",
+  "name_zh": "铜镜怪",
+  "genus": "Bronze Pokémon",
+  "types": [
+    "Steel",
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate",
+    "Heatproof"
+  ],
+  "hidden_ability": "Heavy Metal",
+  "height": 0.5,
+  "weight": 60.5,
+  "base_stats": {
+    "Hp": 57,
+    "Attack": 24,
+    "Defense": 86,
+    "Special Attack": 24,
+    "Special Defense": 86,
+    "Speed": 23
+  },
+  "base_experience": 60,
+  "flavor_text": "Implements shaped like it were discovered in ancient tombs. It is unknown if they are related.",
+  "flavor_text_ja": "ドーミラーの　背中の　模様には 神秘的な　力が　宿ると 昔の　人たちは　信じていた。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/224/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/436.png",
+  "image_path": "pokemon_data\\images\\0436_bronzor.png"
+}

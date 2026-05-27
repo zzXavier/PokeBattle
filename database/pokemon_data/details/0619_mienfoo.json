@@ -1,0 +1,38 @@
+{
+  "id": 619,
+  "name": "Mienfoo",
+  "name_ja": "コジョフー",
+  "name_zh": "功夫鼬",
+  "genus": "Martial Arts Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Inner Focus",
+    "Regenerator"
+  ],
+  "hidden_ability": "Reckless",
+  "height": 0.9,
+  "weight": 20.0,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 85,
+    "Defense": 50,
+    "Special Attack": 55,
+    "Special Defense": 50,
+    "Speed": 65
+  },
+  "base_experience": 70,
+  "flavor_text": "In fights, they dominate with onslaughts of flowing, continuous attacks. With their sharp claws, they cut enemies.",
+  "flavor_text_ja": "技を繰り出す　スピードが　自慢。 たとえ　パワーは　低くても 手数の　多さで　カバーする。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/314/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/619.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/619.png",
+  "image_path": "pokemon_data\\images\\0619_mienfoo.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 382,
+  "name": "Kyogre",
+  "name_ja": "カイオーガ",
+  "name_zh": "盖欧卡",
+  "genus": "Sea Basin Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Drizzle"
+  ],
+  "hidden_ability": "",
+  "height": 4.5,
+  "weight": 352.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 100,
+    "Defense": 90,
+    "Special Attack": 150,
+    "Special Defense": 140,
+    "Speed": 90
+  },
+  "base_experience": 302,
+  "flavor_text": "KYOGRE has the power to create massive rain clouds that cover the entire sky and bring about torrential downpours. This POKéMON saved people who were suffering from droughts.",
+  "flavor_text_ja": "大雨と　大津波で　海を　広げた 神話の　ポケモン。 グラードンと　激しく　戦った。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/198/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/382.png",
+  "image_path": "pokemon_data\\images\\0382_kyogre.png"
+}

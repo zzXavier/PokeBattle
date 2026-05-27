@@ -1,0 +1,38 @@
+{
+  "id": 296,
+  "name": "Makuhita",
+  "name_ja": "マクノシタ",
+  "name_zh": "幕下力士",
+  "genus": "Guts Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Guts"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 1.0,
+  "weight": 86.4,
+  "base_stats": {
+    "Hp": 72,
+    "Attack": 60,
+    "Defense": 30,
+    "Special Attack": 20,
+    "Special Defense": 30,
+    "Speed": 25
+  },
+  "base_experience": 47,
+  "flavor_text": "MAKUHITA is tenacious - it will keep getting up and attacking its foe however many times it is knocked down. Every time it gets back up, this POKéMON stores more energy in its body for evolving.",
+  "flavor_text_ja": "大木に　何度も　体当たりして 強靭な　体と　くじけない　心を 鍛え上げるのだ。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/146/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/296.png",
+  "image_path": "pokemon_data\\images\\0296_makuhita.png"
+}

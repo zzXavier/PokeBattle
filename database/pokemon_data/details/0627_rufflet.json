@@ -1,0 +1,39 @@
+{
+  "id": 627,
+  "name": "Rufflet",
+  "name_ja": "ワシボン",
+  "name_zh": "毛头小鹰",
+  "genus": "Eaglet Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Sheer Force"
+  ],
+  "hidden_ability": "Hustle",
+  "height": 0.5,
+  "weight": 10.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 83,
+    "Defense": 50,
+    "Special Attack": 37,
+    "Special Defense": 50,
+    "Speed": 60
+  },
+  "base_experience": 70,
+  "flavor_text": "They crush berries with their talons. They bravely stand up to any opponent, no matter how strong it is.",
+  "flavor_text_ja": "脚力で　木の実を　砕く。 どんなに　強い　相手でも 勇敢に　立ち向かう　習性。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/319/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/627.png",
+  "image_path": "pokemon_data\\images\\0627_rufflet.png"
+}

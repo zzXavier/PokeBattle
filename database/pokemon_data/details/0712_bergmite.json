@@ -1,0 +1,38 @@
+{
+  "id": 712,
+  "name": "Bergmite",
+  "name_ja": "カチコール",
+  "name_zh": "冰宝",
+  "genus": "Ice Chunk Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Own Tempo",
+    "Ice Body"
+  ],
+  "hidden_ability": "Sturdy",
+  "height": 1.0,
+  "weight": 99.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 69,
+    "Defense": 85,
+    "Special Attack": 32,
+    "Special Defense": 35,
+    "Speed": 28
+  },
+  "base_experience": 61,
+  "flavor_text": "It blocks opponents’ attacks with the ice that shields its body. It uses cold air to repair any cracks with new ice.",
+  "flavor_text_ja": "体を　覆う　氷が 敵の　攻撃を　防ぐ。割られても 冷気で　すぐに　氷を　張る。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/366/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/712.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/712.png",
+  "image_path": "pokemon_data\\images\\0712_bergmite.png"
+}

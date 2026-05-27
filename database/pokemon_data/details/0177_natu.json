@@ -1,0 +1,39 @@
+{
+  "id": 177,
+  "name": "Natu",
+  "name_ja": "ネイティ",
+  "name_zh": "天然雀",
+  "genus": "Tiny Bird Pokémon",
+  "types": [
+    "Psychic",
+    "Flying"
+  ],
+  "abilities": [
+    "Synchronize",
+    "Early Bird"
+  ],
+  "hidden_ability": "Magic Bounce",
+  "height": 0.2,
+  "weight": 2.0,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 50,
+    "Defense": 45,
+    "Special Attack": 70,
+    "Special Defense": 45,
+    "Speed": 70
+  },
+  "base_experience": 64,
+  "flavor_text": "Because its wings aren't yet fully grown, it has to hop to get around. It is always star­ ing at something.",
+  "flavor_text_ja": "羽が　育ちきって　おらず 飛び跳ねるようにして　移動する。 いつも　なにかを　見つめている。",
+  "generation": "GEN II",
+  "color": "green",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/88/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/177.png",
+  "image_path": "pokemon_data\\images\\0177_natu.png"
+}

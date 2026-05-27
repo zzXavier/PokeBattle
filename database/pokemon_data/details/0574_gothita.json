@@ -1,0 +1,38 @@
+{
+  "id": 574,
+  "name": "Gothita",
+  "name_ja": "ゴチム",
+  "name_zh": "哥德宝宝",
+  "genus": "Fixation Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Frisk",
+    "Competitive"
+  ],
+  "hidden_ability": "Shadow Tag",
+  "height": 0.4,
+  "weight": 5.8,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 30,
+    "Defense": 50,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 45
+  },
+  "base_experience": 58,
+  "flavor_text": "Their ribbonlike feelers increase their psychic power. They are always staring at something.",
+  "flavor_text_ja": "リボンのような　触角で サイコパワーを　増幅させる。 なにかを　じっと　見つめている。",
+  "generation": "GEN V",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/293/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/574.png",
+  "image_path": "pokemon_data\\images\\0574_gothita.png"
+}

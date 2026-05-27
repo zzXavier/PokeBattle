@@ -1,0 +1,39 @@
+{
+  "id": 82,
+  "name": "Magneton",
+  "name_ja": "レアコイル",
+  "name_zh": "三合一磁怪",
+  "genus": "Magnet Pokémon",
+  "types": [
+    "Electric",
+    "Steel"
+  ],
+  "abilities": [
+    "Magnet Pull",
+    "Sturdy"
+  ],
+  "hidden_ability": "Analytic",
+  "height": 1.0,
+  "weight": 60.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 60,
+    "Defense": 95,
+    "Special Attack": 120,
+    "Special Defense": 70,
+    "Speed": 70
+  },
+  "base_experience": 163,
+  "flavor_text": "Formed by several MAGNEMITEs linked together. They frequently appear when sunspots flare up.",
+  "flavor_text_ja": "複数の　コイルが　連結して 強力な　磁力線と 高電圧を　放射する。",
+  "generation": "GEN I",
+  "color": "gray",
+  "shape": "heads",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/34/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/82.png",
+  "image_path": "pokemon_data\\images\\0082_magneton.png"
+}

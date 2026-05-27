@@ -1,0 +1,39 @@
+{
+  "id": 39,
+  "name": "Jigglypuff",
+  "name_ja": "プリン",
+  "name_zh": "胖丁",
+  "genus": "Balloon Pokémon",
+  "types": [
+    "Normal",
+    "Fairy"
+  ],
+  "abilities": [
+    "Cute Charm",
+    "Competitive"
+  ],
+  "hidden_ability": "Friend Guard",
+  "height": 0.5,
+  "weight": 5.5,
+  "base_stats": {
+    "Hp": 115,
+    "Attack": 45,
+    "Defense": 20,
+    "Special Attack": 45,
+    "Special Defense": 25,
+    "Speed": 20
+  },
+  "base_experience": 95,
+  "flavor_text": "When its huge eyes light up, it sings a mysteriously soothing melody that lulls its enemies to sleep.",
+  "flavor_text_ja": "まるくて　大きい　瞳で　誘いこみ 心地よい　歌を　歌い 相手を　眠らせる。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "humanoid",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/16/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png",
+  "image_path": "pokemon_data\\images\\0039_jigglypuff.png"
+}

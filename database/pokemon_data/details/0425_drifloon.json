@@ -1,0 +1,39 @@
+{
+  "id": 425,
+  "name": "Drifloon",
+  "name_ja": "フワンテ",
+  "name_zh": "飘飘球",
+  "genus": "Balloon Pokémon",
+  "types": [
+    "Ghost",
+    "Flying"
+  ],
+  "abilities": [
+    "Aftermath",
+    "Unburden"
+  ],
+  "hidden_ability": "Flare Boost",
+  "height": 0.4,
+  "weight": 1.2,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 50,
+    "Defense": 34,
+    "Special Attack": 60,
+    "Special Defense": 44,
+    "Speed": 70
+  },
+  "base_experience": 70,
+  "flavor_text": "A Pokémon formed by the spirits of people and Pokémon. It loves damp, humid seasons.",
+  "flavor_text_ja": "人や　ポケモンの　魂が 固まって　生まれた　ポケモン。 ジメジメした　季節が　大好き。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/219/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/425.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/425.png",
+  "image_path": "pokemon_data\\images\\0425_drifloon.png"
+}

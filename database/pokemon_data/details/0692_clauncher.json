@@ -1,0 +1,37 @@
+{
+  "id": 692,
+  "name": "Clauncher",
+  "name_ja": "ウデッポウ",
+  "name_zh": "铁臂枪虾",
+  "genus": "Water Gun Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Mega Launcher"
+  ],
+  "hidden_ability": "",
+  "height": 0.5,
+  "weight": 8.3,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 53,
+    "Defense": 62,
+    "Special Attack": 58,
+    "Special Defense": 63,
+    "Speed": 44
+  },
+  "base_experience": 66,
+  "flavor_text": "They knock down flying prey by firing compressed water from their massive claws like shooting a pistol.",
+  "flavor_text_ja": "大きな　ハサミから　圧縮した　水を ピストルのように　撃ち出し 飛んでいる　獲物を　撃ち落とす。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/355/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/692.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/692.png",
+  "image_path": "pokemon_data\\images\\0692_clauncher.png"
+}

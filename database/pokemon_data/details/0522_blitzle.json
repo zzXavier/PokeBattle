@@ -1,0 +1,38 @@
+{
+  "id": 522,
+  "name": "Blitzle",
+  "name_ja": "シママ",
+  "name_zh": "斑斑马",
+  "genus": "Electrified Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Lightning Rod",
+    "Motor Drive"
+  ],
+  "hidden_ability": "Sap Sipper",
+  "height": 0.8,
+  "weight": 29.8,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 60,
+    "Defense": 32,
+    "Special Attack": 50,
+    "Special Defense": 32,
+    "Speed": 76
+  },
+  "base_experience": 59,
+  "flavor_text": "When thunderclouds cover the sky, it will appear. It can catch lightning with its mane and store the electricity.",
+  "flavor_text_ja": "雷雲で　空が　覆われると 現れる。たてがみで　雷を キャッチして　電気を　ためる。",
+  "generation": "GEN V",
+  "color": "black",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/267/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/522.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/522.png",
+  "image_path": "pokemon_data\\images\\0522_blitzle.png"
+}

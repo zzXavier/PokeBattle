@@ -1,0 +1,39 @@
+{
+  "id": 559,
+  "name": "Scraggy",
+  "name_ja": "ズルッグ",
+  "name_zh": "滑滑小子",
+  "genus": "Shedding Pokémon",
+  "types": [
+    "Dark",
+    "Fighting"
+  ],
+  "abilities": [
+    "Shed Skin",
+    "Moxie"
+  ],
+  "hidden_ability": "Intimidate",
+  "height": 0.6,
+  "weight": 11.8,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 75,
+    "Defense": 70,
+    "Special Attack": 35,
+    "Special Defense": 70,
+    "Speed": 48
+  },
+  "base_experience": 70,
+  "flavor_text": "Its skin has a rubbery elasticity, so it can reduce damage by defensively pulling its skin up to its neck.",
+  "flavor_text_ja": "皮を　首まで　引き上げて 防御の　姿勢。ゴムのような　弾力で ダメージを　減らす。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/285/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/559.png",
+  "image_path": "pokemon_data\\images\\0559_scraggy.png"
+}

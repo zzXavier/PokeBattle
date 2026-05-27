@@ -1,0 +1,37 @@
+{
+  "id": 402,
+  "name": "Kricketune",
+  "name_ja": "コロトック",
+  "name_zh": "音箱蟀",
+  "genus": "Cricket Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Swarm"
+  ],
+  "hidden_ability": "Technician",
+  "height": 1.0,
+  "weight": 25.5,
+  "base_stats": {
+    "Hp": 77,
+    "Attack": 85,
+    "Defense": 51,
+    "Special Attack": 55,
+    "Special Defense": 51,
+    "Speed": 65
+  },
+  "base_experience": 134,
+  "flavor_text": "It crosses its knifelike arms in front of its chest when it cries. It can compose melodies ad lib.",
+  "flavor_text_ja": "鳴くときは　ナイフのような　腕を 胸の　前で　交差させる。 即興で　メロディを　作る。",
+  "generation": "GEN IV",
+  "color": "red",
+  "shape": "bug-wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/208/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/402.png",
+  "image_path": "pokemon_data\\images\\0402_kricketune.png"
+}

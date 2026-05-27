@@ -1,0 +1,38 @@
+{
+  "id": 569,
+  "name": "Garbodor",
+  "name_ja": "ダストダス",
+  "name_zh": "灰尘山",
+  "genus": "Trash Heap Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Stench",
+    "Weak Armor"
+  ],
+  "hidden_ability": "Aftermath",
+  "height": 1.9,
+  "weight": 107.3,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 95,
+    "Defense": 82,
+    "Special Attack": 60,
+    "Special Defense": 82,
+    "Speed": 75
+  },
+  "base_experience": 166,
+  "flavor_text": "It clenches opponents with its left arm and finishes them off with foul-smelling poison gas belched from its mouth.",
+  "flavor_text_ja": "左腕で　相手を　絞めつけて 口から　吐き出す　悪臭の　毒ガスで とどめを　刺すのだ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/290/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/569.png",
+  "image_path": "pokemon_data\\images\\0569_garbodor.png"
+}

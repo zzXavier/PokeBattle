@@ -1,0 +1,39 @@
+{
+  "id": 193,
+  "name": "Yanma",
+  "name_ja": "ヤンヤンマ",
+  "name_zh": "蜻蜻蜓",
+  "genus": "Clear Wing Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Speed Boost",
+    "Compound Eyes"
+  ],
+  "hidden_ability": "Frisk",
+  "height": 1.2,
+  "weight": 38.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 65,
+    "Defense": 45,
+    "Special Attack": 75,
+    "Special Defense": 45,
+    "Speed": 95
+  },
+  "base_experience": 78,
+  "flavor_text": "If it flaps its wings really fast, it can generate shock waves that will shatter win­ dows in the area.",
+  "flavor_text_ja": "顔を　動かさずに　３６０度 すべてを　見渡す　目を　持つので 真後ろの　獲物も　見逃さない。",
+  "generation": "GEN II",
+  "color": "red",
+  "shape": "bug-wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/95/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/193.png",
+  "image_path": "pokemon_data\\images\\0193_yanma.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 656,
+  "name": "Froakie",
+  "name_ja": "ケロマツ",
+  "name_zh": "呱呱泡蛙",
+  "genus": "Bubble Frog Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Protean",
+  "height": 0.3,
+  "weight": 7.0,
+  "base_stats": {
+    "Hp": 41,
+    "Attack": 56,
+    "Defense": 40,
+    "Special Attack": 62,
+    "Special Defense": 44,
+    "Speed": 71
+  },
+  "base_experience": 63,
+  "flavor_text": "It secretes flexible bubbles from its chest and back. The bubbles reduce the damage it would otherwise take when attacked.",
+  "flavor_text_ja": "胸と　背中から　泡を　出す。 弾力のある　泡で　攻撃を　受け止めて ダメージを　減らす。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/339/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/656.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/656.png",
+  "image_path": "pokemon_data\\images\\0656_froakie.png"
+}

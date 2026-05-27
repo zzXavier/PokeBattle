@@ -1,0 +1,39 @@
+{
+  "id": 139,
+  "name": "Omastar",
+  "name_ja": "オムスター",
+  "name_zh": "多刺菊石兽",
+  "genus": "Spiral Pokémon",
+  "types": [
+    "Rock",
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 1.0,
+  "weight": 35.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 60,
+    "Defense": 125,
+    "Special Attack": 115,
+    "Special Defense": 70,
+    "Speed": 55
+  },
+  "base_experience": 173,
+  "flavor_text": "A prehistoric POKéMON that died out when its heavy shell made it impossible to catch prey.",
+  "flavor_text_ja": "触手が　手足のように 発達している。しがみつくと 同時に　かみついてくる。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "tentacles",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/69/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/139.png",
+  "image_path": "pokemon_data\\images\\0139_omastar.png"
+}

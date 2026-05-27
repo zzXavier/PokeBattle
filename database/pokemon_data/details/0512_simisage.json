@@ -1,0 +1,37 @@
+{
+  "id": 512,
+  "name": "Simisage",
+  "name_ja": "ヤナッキー",
+  "name_zh": "花椰猿",
+  "genus": "Thorn Monkey Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Gluttony"
+  ],
+  "hidden_ability": "Overgrow",
+  "height": 1.1,
+  "weight": 30.5,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 98,
+    "Defense": 63,
+    "Special Attack": 98,
+    "Special Defense": 63,
+    "Speed": 101
+  },
+  "base_experience": 174,
+  "flavor_text": "Ill tempered, it fights by swinging its barbed tail around wildly. The leaf growing on its head is very bitter.",
+  "flavor_text_ja": "トゲの　たくさん　ついた　尻尾を 相手に　たたきつけて　攻撃。 気性の　激しい　ポケモン。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/262/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/512.png",
+  "image_path": "pokemon_data\\images\\0512_simisage.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 478,
+  "name": "Froslass",
+  "name_ja": "ユキメノコ",
+  "name_zh": "雪妖女",
+  "genus": "Snow Land Pokémon",
+  "types": [
+    "Ice",
+    "Ghost"
+  ],
+  "abilities": [
+    "Snow Cloak"
+  ],
+  "hidden_ability": "Cursed Body",
+  "height": 1.3,
+  "weight": 26.6,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 80,
+    "Defense": 70,
+    "Special Attack": 80,
+    "Special Defense": 70,
+    "Speed": 110
+  },
+  "base_experience": 168,
+  "flavor_text": "It freezes foes with an icy breath nearly -60 degrees F. What seems to be its body is actually hollow.",
+  "flavor_text_ja": "マイナス５０度の　冷気を　吐いて 相手を　凍らせる。胴体に　見える 部分は　じつは　空洞。",
+  "generation": "GEN IV",
+  "color": "white",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/186/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/478.png",
+  "image_path": "pokemon_data\\images\\0478_froslass.png"
+}

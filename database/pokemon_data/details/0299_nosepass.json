@@ -1,0 +1,38 @@
+{
+  "id": 299,
+  "name": "Nosepass",
+  "name_ja": "ノズパス",
+  "name_zh": "朝北鼻",
+  "genus": "Compass Pokémon",
+  "types": [
+    "Rock"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Magnet Pull"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 1.0,
+  "weight": 97.0,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 45,
+    "Defense": 135,
+    "Special Attack": 45,
+    "Special Defense": 90,
+    "Speed": 30
+  },
+  "base_experience": 75,
+  "flavor_text": "NOSEPASS’s magnetic nose is always pointed to the north. If two of these POKéMON meet, they cannot turn their faces to each other when they are close because their magnetic noses repel one another.",
+  "flavor_text_ja": "いつも　北を　向いている 磁石の　鼻で　まわりの　鉄を 引き寄せて　守りを　固めるのだ。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/147/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/299.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/299.png",
+  "image_path": "pokemon_data\\images\\0299_nosepass.png"
+}

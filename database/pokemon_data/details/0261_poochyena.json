@@ -1,0 +1,38 @@
+{
+  "id": 261,
+  "name": "Poochyena",
+  "name_ja": "ポチエナ",
+  "name_zh": "土狼犬",
+  "genus": "Bite Pokémon",
+  "types": [
+    "Dark"
+  ],
+  "abilities": [
+    "Run Away",
+    "Quick Feet"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 0.5,
+  "weight": 13.6,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 55,
+    "Defense": 35,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 35
+  },
+  "base_experience": 56,
+  "flavor_text": "At first sight, POOCHYENA takes a bite at anything that moves. This POKéMON chases after prey until the victim becomes exhausted. However, it may turn tail if the prey strikes back.",
+  "flavor_text_ja": "しつこい　性格の　ポケモン。 目をつけた　獲物が　ヘトヘトに 疲れるまで　追いかけ回す。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/133/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/261.png",
+  "image_path": "pokemon_data\\images\\0261_poochyena.png"
+}

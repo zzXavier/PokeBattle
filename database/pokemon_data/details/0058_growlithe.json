@@ -1,0 +1,38 @@
+{
+  "id": 58,
+  "name": "Growlithe",
+  "name_ja": "ガーディ",
+  "name_zh": "卡蒂狗",
+  "genus": "Puppy Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Flash Fire"
+  ],
+  "hidden_ability": "Justified",
+  "height": 0.7,
+  "weight": 19.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 70,
+    "Defense": 45,
+    "Special Attack": 70,
+    "Special Defense": 50,
+    "Speed": 60
+  },
+  "base_experience": 70,
+  "flavor_text": "Very protective of its territory. It will bark and bite to repel intruders from its space.",
+  "flavor_text_ja": "人懐こく　誠実な　性格。 敵には　ほえて　かみつき 追い払おうとする。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/25/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png",
+  "image_path": "pokemon_data\\images\\0058_growlithe.png"
+}

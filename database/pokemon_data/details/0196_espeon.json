@@ -1,0 +1,37 @@
+{
+  "id": 196,
+  "name": "Espeon",
+  "name_ja": "エーフィ",
+  "name_zh": "太阳伊布",
+  "genus": "Sun Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Synchronize"
+  ],
+  "hidden_ability": "Magic Bounce",
+  "height": 0.9,
+  "weight": 26.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 65,
+    "Defense": 60,
+    "Special Attack": 130,
+    "Special Defense": 95,
+    "Speed": 110
+  },
+  "base_experience": 184,
+  "flavor_text": "It uses the fine hair that covers its body to sense air currents and predict its ene­ my's actions.",
+  "flavor_text_ja": "相手の　動きを　予知するとき ふたまたに　なっている　尻尾の　先は 微妙に　揺れている。",
+  "generation": "GEN II",
+  "color": "purple",
+  "shape": "quadruped",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/67/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/196.png",
+  "image_path": "pokemon_data\\images\\0196_espeon.png"
+}

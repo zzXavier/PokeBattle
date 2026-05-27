@@ -1,0 +1,38 @@
+{
+  "id": 613,
+  "name": "Cubchoo",
+  "name_ja": "クマシュン",
+  "name_zh": "喷嚏熊",
+  "genus": "Chill Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Snow Cloak",
+    "Slush Rush"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 0.5,
+  "weight": 8.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 70,
+    "Defense": 40,
+    "Special Attack": 60,
+    "Special Defense": 40,
+    "Speed": 40
+  },
+  "base_experience": 61,
+  "flavor_text": "When it is not feeling well, its mucus gets watery and the power of its Ice-type moves decreases.",
+  "flavor_text_ja": "いつも　鼻水を　垂らしている。 鼻水を　すすって　技を　出す。 鼻水が　技の　素　なのだ。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/310/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/613.png",
+  "image_path": "pokemon_data\\images\\0613_cubchoo.png"
+}

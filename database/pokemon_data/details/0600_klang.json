@@ -1,0 +1,38 @@
+{
+  "id": 600,
+  "name": "Klang",
+  "name_ja": "ギギアル",
+  "name_zh": "齿轮组",
+  "genus": "Gear Pokémon",
+  "types": [
+    "Steel"
+  ],
+  "abilities": [
+    "Plus",
+    "Minus"
+  ],
+  "hidden_ability": "Clear Body",
+  "height": 0.6,
+  "weight": 51.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 80,
+    "Defense": 95,
+    "Special Attack": 70,
+    "Special Defense": 85,
+    "Speed": 50
+  },
+  "base_experience": 154,
+  "flavor_text": "By changing the direction in which it rotates, it communicates its feelings to others. When angry, it rotates faster.",
+  "flavor_text_ja": "回転方向を　変える　ことで 仲間に　気持ちを　伝えている。 怒るほど　回転が　速くなる。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "heads",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/305/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/600.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/600.png",
+  "image_path": "pokemon_data\\images\\0600_klang.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 220,
+  "name": "Swinub",
+  "name_ja": "ウリムー",
+  "name_zh": "小山猪",
+  "genus": "Pig Pokémon",
+  "types": [
+    "Ice",
+    "Ground"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Snow Cloak"
+  ],
+  "hidden_ability": "Thick Fat",
+  "height": 0.4,
+  "weight": 6.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 50,
+    "Defense": 40,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 50
+  },
+  "base_experience": 50,
+  "flavor_text": "It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs.",
+  "flavor_text_ja": "エサを　探すため　鼻を こすり合わせ　地面を　掘っている。 たまに　温泉を　掘り当てる。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/112/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/220.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/220.png",
+  "image_path": "pokemon_data\\images\\0220_swinub.png"
+}

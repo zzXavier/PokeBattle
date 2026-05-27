@@ -1,0 +1,37 @@
+{
+  "id": 481,
+  "name": "Mesprit",
+  "name_ja": "エムリット",
+  "name_zh": "艾姆利多",
+  "genus": "Emotion Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.3,
+  "weight": 0.3,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 105,
+    "Defense": 105,
+    "Special Attack": 105,
+    "Special Defense": 105,
+    "Speed": 80
+  },
+  "base_experience": 261,
+  "flavor_text": "Known as “The Being of Emotion.” It taught humans the nobility of sorrow, pain, and joy.",
+  "flavor_text_ja": "悲しみの　苦しさと　喜びの　尊さを 人々に　教えた。 感情の神と　呼ばれている。",
+  "generation": "GEN IV",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/242/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/481.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/481.png",
+  "image_path": "pokemon_data\\images\\0481_mesprit.png"
+}

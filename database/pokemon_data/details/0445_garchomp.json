@@ -1,0 +1,38 @@
+{
+  "id": 445,
+  "name": "Garchomp",
+  "name_ja": "ガブリアス",
+  "name_zh": "烈咬陆鲨",
+  "genus": "Mach Pokémon",
+  "types": [
+    "Dragon",
+    "Ground"
+  ],
+  "abilities": [
+    "Sand Veil"
+  ],
+  "hidden_ability": "Rough Skin",
+  "height": 1.9,
+  "weight": 95.0,
+  "base_stats": {
+    "Hp": 108,
+    "Attack": 130,
+    "Defense": 95,
+    "Special Attack": 80,
+    "Special Defense": 85,
+    "Speed": 102
+  },
+  "base_experience": 270,
+  "flavor_text": "When it folds up its body and extends its wings, it looks like a jet plane. It flies at sonic speed.",
+  "flavor_text_ja": "体を　折り畳み　翼を　伸ばすと まるで　ジェット機。 音速で　飛ぶことが　できる。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/230/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/445.png",
+  "image_path": "pokemon_data\\images\\0445_garchomp.png"
+}

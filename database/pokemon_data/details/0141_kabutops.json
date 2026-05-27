@@ -1,0 +1,39 @@
+{
+  "id": 141,
+  "name": "Kabutops",
+  "name_ja": "カブトプス",
+  "name_zh": "镰刀盔",
+  "genus": "Shellfish Pokémon",
+  "types": [
+    "Rock",
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Battle Armor"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 1.3,
+  "weight": 40.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 115,
+    "Defense": 105,
+    "Special Attack": 65,
+    "Special Defense": 70,
+    "Speed": 80
+  },
+  "base_experience": 173,
+  "flavor_text": "Its sleek shape is perfect for swim­ ming. It slashes prey with its claws and drains the body fluids.",
+  "flavor_text_ja": "水中を　移動するとき 手足を　小さく　折りたたみ 甲羅を　くねらせ　速く　泳ぐ。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/70/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/141.png",
+  "image_path": "pokemon_data\\images\\0141_kabutops.png"
+}

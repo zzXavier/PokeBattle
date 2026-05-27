@@ -1,0 +1,38 @@
+{
+  "id": 234,
+  "name": "Stantler",
+  "name_ja": "オドシシ",
+  "name_zh": "惊角鹿",
+  "genus": "Big Horn Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Frisk"
+  ],
+  "hidden_ability": "Sap Sipper",
+  "height": 1.4,
+  "weight": 71.2,
+  "base_stats": {
+    "Hp": 73,
+    "Attack": 95,
+    "Defense": 62,
+    "Special Attack": 85,
+    "Special Defense": 65,
+    "Speed": 85
+  },
+  "base_experience": 163,
+  "flavor_text": "The curved antlers subtly change the flow of air to create a strange space where real­ ity is distorted.",
+  "flavor_text_ja": "ツノを　見つめていると　輪っかの 中心に　吸いこまれそうな 不思議な　気分に　なってしまう。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/120/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/234.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/234.png",
+  "image_path": "pokemon_data\\images\\0234_stantler.png"
+}

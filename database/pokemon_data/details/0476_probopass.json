@@ -1,0 +1,39 @@
+{
+  "id": 476,
+  "name": "Probopass",
+  "name_ja": "ダイノーズ",
+  "name_zh": "大朝北鼻",
+  "genus": "Compass Pokémon",
+  "types": [
+    "Rock",
+    "Steel"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Magnet Pull"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 1.4,
+  "weight": 340.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 55,
+    "Defense": 145,
+    "Special Attack": 75,
+    "Special Defense": 150,
+    "Speed": 40
+  },
+  "base_experience": 184,
+  "flavor_text": "It freely controls three small units called Mini-Noses using magnetic force.",
+  "flavor_text_ja": "全身から　強い　磁力を　出している。 ３個の　チビノーズと　呼ばれる ユニットを　操る。",
+  "generation": "GEN IV",
+  "color": "gray",
+  "shape": "heads",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/147/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/476.png",
+  "image_path": "pokemon_data\\images\\0476_probopass.png"
+}

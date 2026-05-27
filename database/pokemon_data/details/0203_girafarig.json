@@ -1,0 +1,39 @@
+{
+  "id": 203,
+  "name": "Girafarig",
+  "name_ja": "キリンリキ",
+  "name_zh": "麒麟奇",
+  "genus": "Long Neck Pokémon",
+  "types": [
+    "Normal",
+    "Psychic"
+  ],
+  "abilities": [
+    "Inner Focus",
+    "Early Bird"
+  ],
+  "hidden_ability": "Sap Sipper",
+  "height": 1.5,
+  "weight": 41.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 80,
+    "Defense": 65,
+    "Special Attack": 90,
+    "Special Defense": 65,
+    "Speed": 85
+  },
+  "base_experience": 159,
+  "flavor_text": "Its tail has a small brain of its own. Beware! If you get close, it may react to your scent and bite.",
+  "flavor_text_ja": "眠っている　あいだ　尻尾の　頭が あたりを　見張っている。 尻尾は　眠らなくても　平気。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/101/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/203.png",
+  "image_path": "pokemon_data\\images\\0203_girafarig.png"
+}

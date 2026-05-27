@@ -1,0 +1,37 @@
+{
+  "id": 700,
+  "name": "Sylveon",
+  "name_ja": "ニンフィア",
+  "name_zh": "仙子伊布",
+  "genus": "Intertwining Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Cute Charm"
+  ],
+  "hidden_ability": "Pixilate",
+  "height": 1.0,
+  "weight": 23.5,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 65,
+    "Defense": 65,
+    "Special Attack": 110,
+    "Special Defense": 130,
+    "Speed": 60
+  },
+  "base_experience": 184,
+  "flavor_text": "It sends a soothing aura from its ribbonlike feelers to calm fights.",
+  "flavor_text_ja": "リボンのような　触覚から 気持ちを　和らげる　波動を　送りこみ 戦いを　やめさせる。",
+  "generation": "GEN VI",
+  "color": "pink",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/67/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/700.png",
+  "image_path": "pokemon_data\\images\\0700_sylveon.png"
+}

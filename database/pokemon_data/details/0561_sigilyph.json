@@ -1,0 +1,39 @@
+{
+  "id": 561,
+  "name": "Sigilyph",
+  "name_ja": "シンボラー",
+  "name_zh": "象征鸟",
+  "genus": "Avianoid Pokémon",
+  "types": [
+    "Psychic",
+    "Flying"
+  ],
+  "abilities": [
+    "Wonder Skin",
+    "Magic Guard"
+  ],
+  "hidden_ability": "Tinted Lens",
+  "height": 1.4,
+  "weight": 14.0,
+  "base_stats": {
+    "Hp": 72,
+    "Attack": 58,
+    "Defense": 80,
+    "Special Attack": 103,
+    "Special Defense": 80,
+    "Speed": 97
+  },
+  "base_experience": 172,
+  "flavor_text": "They never vary the route they fly, because their memories of guarding an ancient city remain steadfast.",
+  "flavor_text_ja": "古代都市の　守り神だった。 縄張りに　侵入した　敵を サイコパワーで　攻撃する。",
+  "generation": "GEN V",
+  "color": "black",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/286/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/561.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/561.png",
+  "image_path": "pokemon_data\\images\\0561_sigilyph.png"
+}

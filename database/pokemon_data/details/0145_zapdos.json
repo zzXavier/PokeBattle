@@ -1,0 +1,38 @@
+{
+  "id": 145,
+  "name": "Zapdos",
+  "name_ja": "サンダー",
+  "name_zh": "闪电鸟",
+  "genus": "Electric Pokémon",
+  "types": [
+    "Electric",
+    "Flying"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Static",
+  "height": 1.6,
+  "weight": 52.6,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 90,
+    "Defense": 85,
+    "Special Attack": 125,
+    "Special Defense": 90,
+    "Speed": 100
+  },
+  "base_experience": 261,
+  "flavor_text": "A legendary bird POKéMON that is said to appear from clouds while dropping enormous lightning bolts.",
+  "flavor_text_ja": "雲の　上から　巨大な　稲妻を 落としながら　現れる 伝説の　とりポケモンである。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "wings",
+  "habitat": "rare",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/74/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png",
+  "image_path": "pokemon_data\\images\\0145_zapdos.png"
+}

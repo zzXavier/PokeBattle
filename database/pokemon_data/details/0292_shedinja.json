@@ -1,0 +1,38 @@
+{
+  "id": 292,
+  "name": "Shedinja",
+  "name_ja": "ヌケニン",
+  "name_zh": "脱壳忍者",
+  "genus": "Shed Pokémon",
+  "types": [
+    "Bug",
+    "Ghost"
+  ],
+  "abilities": [
+    "Wonder Guard"
+  ],
+  "hidden_ability": "",
+  "height": 0.8,
+  "weight": 1.2,
+  "base_stats": {
+    "Hp": 1,
+    "Attack": 90,
+    "Defense": 45,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 40
+  },
+  "base_experience": 83,
+  "flavor_text": "SHEDINJA’s hard body doesn’t move - not even a twitch. In fact, its body appears to be merely a hollow shell. It is believed that this POKéMON will steal the spirit of anyone peering into its hollow body from its back.",
+  "flavor_text_ja": "抜け殻が　魂を　宿した。 背中の　すきまから　のぞきこむと 魂を　吸われてしまうらしい。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "blob",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/144/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/292.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/292.png",
+  "image_path": "pokemon_data\\images\\0292_shedinja.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 70,
+  "name": "Weepinbell",
+  "name_ja": "ウツドン",
+  "name_zh": "口呆花",
+  "genus": "Flycatcher Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Gluttony",
+  "height": 1.0,
+  "weight": 6.4,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 90,
+    "Defense": 50,
+    "Special Attack": 85,
+    "Special Defense": 45,
+    "Speed": 55
+  },
+  "base_experience": 137,
+  "flavor_text": "It spits out POISONPOWDER to immobilize the enemy and then finishes it with a spray of ACID.",
+  "flavor_text_ja": "葉っぱの　部分は　カッターになって 相手を　切り裂く。口からは なんでも　溶かす　液体を　吐く。",
+  "generation": "GEN I",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/29/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/70.png",
+  "image_path": "pokemon_data\\images\\0070_weepinbell.png"
+}

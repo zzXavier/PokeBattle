@@ -1,0 +1,38 @@
+{
+  "id": 119,
+  "name": "Seaking",
+  "name_ja": "アズマオウ",
+  "name_zh": "金鱼王",
+  "genus": "Goldfish Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Water Veil"
+  ],
+  "hidden_ability": "Lightning Rod",
+  "height": 1.3,
+  "weight": 39.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 92,
+    "Defense": 65,
+    "Special Attack": 65,
+    "Special Defense": 80,
+    "Speed": 68
+  },
+  "base_experience": 158,
+  "flavor_text": "In the autumn spawning season, they can be seen swimming powerfully up rivers and creeks.",
+  "flavor_text_ja": "秋が　くると　産卵のために 流れに　逆らって　力強く 川を　泳ぐ　姿が　みられる。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "fish",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/55/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/119.png",
+  "image_path": "pokemon_data\\images\\0119_seaking.png"
+}

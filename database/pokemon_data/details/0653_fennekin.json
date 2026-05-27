@@ -1,0 +1,37 @@
+{
+  "id": 653,
+  "name": "Fennekin",
+  "name_ja": "フォッコ",
+  "name_zh": "火狐狸",
+  "genus": "Fox Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Magician",
+  "height": 0.4,
+  "weight": 9.4,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 45,
+    "Defense": 40,
+    "Special Attack": 62,
+    "Special Defense": 60,
+    "Speed": 60
+  },
+  "base_experience": 61,
+  "flavor_text": "Eating a twig fills it with energy, and its roomy ears give vent to air hotter than 390 degrees Fahrenheit.",
+  "flavor_text_ja": "小枝を　食べると　元気になって 摂氏２００度を　超える　熱気を 大きな　耳から　噴き出す。",
+  "generation": "GEN VI",
+  "color": "red",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/338/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/653.png",
+  "image_path": "pokemon_data\\images\\0653_fennekin.png"
+}

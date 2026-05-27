@@ -1,0 +1,38 @@
+{
+  "id": 251,
+  "name": "Celebi",
+  "name_ja": "セレビィ",
+  "name_zh": "时拉比",
+  "genus": "Time Travel Pokémon",
+  "types": [
+    "Psychic",
+    "Grass"
+  ],
+  "abilities": [
+    "Natural Cure"
+  ],
+  "hidden_ability": "",
+  "height": 0.6,
+  "weight": 5.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 100,
+    "Defense": 100,
+    "Special Attack": 100,
+    "Special Defense": 100,
+    "Speed": 100
+  },
+  "base_experience": 270,
+  "flavor_text": "This POKéMON wan­ ders across time. Grass and trees flourish in the forests in which it has appeared.",
+  "flavor_text_ja": "時間を超えて　あちこち　さまよう。 セレビィが　姿を　現した　森は 草木が　生い茂るという。",
+  "generation": "GEN II",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/129/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png",
+  "image_path": "pokemon_data\\images\\0251_celebi.png"
+}

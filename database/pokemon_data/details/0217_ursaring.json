@@ -1,0 +1,38 @@
+{
+  "id": 217,
+  "name": "Ursaring",
+  "name_ja": "リングマ",
+  "name_zh": "圈圈熊",
+  "genus": "Hibernator Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Guts",
+    "Quick Feet"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 1.8,
+  "weight": 125.8,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 130,
+    "Defense": 75,
+    "Special Attack": 75,
+    "Special Defense": 75,
+    "Speed": 55
+  },
+  "base_experience": 175,
+  "flavor_text": "Although it is a good climber, it prefers to snap trees with its forelegs and eat fallen BERRIES.",
+  "flavor_text_ja": "どんな　においも　かぎわける。 地面深くに　埋まっている 食べ物も　残らず　見つけ出す。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/110/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/217.png",
+  "image_path": "pokemon_data\\images\\0217_ursaring.png"
+}

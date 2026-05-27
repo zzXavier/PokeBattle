@@ -1,0 +1,39 @@
+{
+  "id": 618,
+  "name": "Stunfisk",
+  "name_ja": "マッギョ",
+  "name_zh": "泥巴鱼",
+  "genus": "Trap Pokémon",
+  "types": [
+    "Ground",
+    "Electric"
+  ],
+  "abilities": [
+    "Static",
+    "Limber"
+  ],
+  "hidden_ability": "Sand Veil",
+  "height": 0.7,
+  "weight": 11.0,
+  "base_stats": {
+    "Hp": 109,
+    "Attack": 66,
+    "Defense": 84,
+    "Special Attack": 81,
+    "Special Defense": 99,
+    "Speed": 32
+  },
+  "base_experience": 165,
+  "flavor_text": "Its skin is very hard, so it is unhurt even if stepped on by sumo wrestlers. It smiles when transmitting electricity.",
+  "flavor_text_ja": "皮膚が　硬いので 相撲取りに　踏まれても　平気。 電気を　流すとき　笑い顔に　なる。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/313/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/618.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/618.png",
+  "image_path": "pokemon_data\\images\\0618_stunfisk.png"
+}

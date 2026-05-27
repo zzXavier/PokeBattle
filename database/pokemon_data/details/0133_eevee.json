@@ -1,0 +1,38 @@
+{
+  "id": 133,
+  "name": "Eevee",
+  "name_ja": "イーブイ",
+  "name_zh": "伊布",
+  "genus": "Evolution Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Run Away",
+    "Adaptability"
+  ],
+  "hidden_ability": "Anticipation",
+  "height": 0.3,
+  "weight": 6.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 55,
+    "Defense": 50,
+    "Special Attack": 45,
+    "Special Defense": 65,
+    "Speed": 55
+  },
+  "base_experience": 65,
+  "flavor_text": "Its genetic code is irregular. It may mutate if it is exposed to radiation from element STONEs.",
+  "flavor_text_ja": "進化のとき　姿と　能力が 変わることで　きびしい　環境に 対応する　珍しい　ポケモン。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/67/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png",
+  "image_path": "pokemon_data\\images\\0133_eevee.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 243,
+  "name": "Raikou",
+  "name_ja": "ライコウ",
+  "name_zh": "雷公",
+  "genus": "Thunder Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Inner Focus",
+  "height": 1.9,
+  "weight": 178.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 85,
+    "Defense": 75,
+    "Special Attack": 115,
+    "Special Defense": 100,
+    "Speed": 115
+  },
+  "base_experience": 261,
+  "flavor_text": "The rain clouds it carries let it fire thunderbolts at will. They say that it descended with lightning.",
+  "flavor_text_ja": "雨雲を　背負っているので どんなときでも　雷を　出せる。 雷とともに　落ちてきたという。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/123/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/243.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/243.png",
+  "image_path": "pokemon_data\\images\\0243_raikou.png"
+}

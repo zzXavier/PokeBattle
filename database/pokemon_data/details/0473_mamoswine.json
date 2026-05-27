@@ -1,0 +1,39 @@
+{
+  "id": 473,
+  "name": "Mamoswine",
+  "name_ja": "マンムー",
+  "name_zh": "象牙猪",
+  "genus": "Twin Tusk Pokémon",
+  "types": [
+    "Ice",
+    "Ground"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Snow Cloak"
+  ],
+  "hidden_ability": "Thick Fat",
+  "height": 2.5,
+  "weight": 291.0,
+  "base_stats": {
+    "Hp": 110,
+    "Attack": 130,
+    "Defense": 80,
+    "Special Attack": 70,
+    "Special Defense": 60,
+    "Speed": 80
+  },
+  "base_experience": 239,
+  "flavor_text": "Its impressive tusks are made of ice. The population thinned when it turned warm after the ice age.",
+  "flavor_text_ja": "１万年前の　氷の　下から 発見された　ことも　あるほど 大昔から　いた　ポケモン。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/112/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/473.png",
+  "image_path": "pokemon_data\\images\\0473_mamoswine.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 684,
+  "name": "Swirlix",
+  "name_ja": "ペロッパフ",
+  "name_zh": "绵绵泡芙",
+  "genus": "Cotton Candy Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Sweet Veil"
+  ],
+  "hidden_ability": "Unburden",
+  "height": 0.4,
+  "weight": 3.5,
+  "base_stats": {
+    "Hp": 62,
+    "Attack": 48,
+    "Defense": 66,
+    "Special Attack": 59,
+    "Special Defense": 57,
+    "Speed": 49
+  },
+  "base_experience": 68,
+  "flavor_text": "To entangle its opponents in battle, it extrudes white threads as sweet and sticky as cotton candy.",
+  "flavor_text_ja": "わたあめのような　甘くて　ベタつく 白い　糸を　出して 相手を　絡め取り　動きを　封じる。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "legs",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/351/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/684.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/684.png",
+  "image_path": "pokemon_data\\images\\0684_swirlix.png"
+}

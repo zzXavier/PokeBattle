@@ -1,0 +1,39 @@
+{
+  "id": 198,
+  "name": "Murkrow",
+  "name_ja": "ヤミカラス",
+  "name_zh": "黑暗鸦",
+  "genus": "Darkness Pokémon",
+  "types": [
+    "Dark",
+    "Flying"
+  ],
+  "abilities": [
+    "Insomnia",
+    "Super Luck"
+  ],
+  "hidden_ability": "Prankster",
+  "height": 0.5,
+  "weight": 2.1,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 85,
+    "Defense": 42,
+    "Special Attack": 85,
+    "Special Defense": 42,
+    "Speed": 91
+  },
+  "base_experience": 81,
+  "flavor_text": "Feared and loathed by many, it is believed to bring misfortune to all those who see it at night.",
+  "flavor_text_ja": "輝く　物を　拾っては 秘密の　場所に　隠しておく。 よく　ニャースと　奪い合いになる。",
+  "generation": "GEN II",
+  "color": "black",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/97/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/198.png",
+  "image_path": "pokemon_data\\images\\0198_murkrow.png"
+}

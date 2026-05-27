@@ -1,0 +1,37 @@
+{
+  "id": 657,
+  "name": "Frogadier",
+  "name_ja": "ゲコガシラ",
+  "name_zh": "呱头蛙",
+  "genus": "Bubble Frog Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Protean",
+  "height": 0.6,
+  "weight": 10.9,
+  "base_stats": {
+    "Hp": 54,
+    "Attack": 63,
+    "Defense": 52,
+    "Special Attack": 83,
+    "Special Defense": 56,
+    "Speed": 97
+  },
+  "base_experience": 142,
+  "flavor_text": "It can throw bubble-covered pebbles with precise control, hitting empty cans up to a hundred feet away.",
+  "flavor_text_ja": "泡で　包んだ　小石を　投げる 技を　使う。３０メートル　先の 空き缶に　当てる　コントロール。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/339/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/657.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/657.png",
+  "image_path": "pokemon_data\\images\\0657_frogadier.png"
+}

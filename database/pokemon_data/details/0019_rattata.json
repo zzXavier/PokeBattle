@@ -1,0 +1,38 @@
+{
+  "id": 19,
+  "name": "Rattata",
+  "name_ja": "コラッタ",
+  "name_zh": "小拉达",
+  "genus": "Mouse Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Run Away",
+    "Guts"
+  ],
+  "hidden_ability": "Hustle",
+  "height": 0.3,
+  "weight": 3.5,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 56,
+    "Defense": 35,
+    "Special Attack": 25,
+    "Special Defense": 35,
+    "Speed": 72
+  },
+  "base_experience": 51,
+  "flavor_text": "Bites anything when it attacks. Small and very quick, it is a common sight in many places.",
+  "flavor_text_ja": "食べるものが　あるところなら どこにだって　生息する。 １日中　エサを　探している。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/7/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png",
+  "image_path": "pokemon_data\\images\\0019_rattata.png"
+}

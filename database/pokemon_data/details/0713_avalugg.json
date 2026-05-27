@@ -1,0 +1,38 @@
+{
+  "id": 713,
+  "name": "Avalugg",
+  "name_ja": "クレベース",
+  "name_zh": "冰岩怪",
+  "genus": "Iceberg Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Own Tempo",
+    "Ice Body"
+  ],
+  "hidden_ability": "Sturdy",
+  "height": 2.0,
+  "weight": 505.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 117,
+    "Defense": 184,
+    "Special Attack": 44,
+    "Special Defense": 46,
+    "Speed": 28
+  },
+  "base_experience": 180,
+  "flavor_text": "Its ice-covered body is as hard as steel. Its cumbersome frame crushes anything that stands in its way.",
+  "flavor_text_ja": "凍りついた　体は　鋼鉄のように 硬い。立ちふさがる　ものを 巨体で　押しつぶし　移動する。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/366/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/713.png",
+  "image_path": "pokemon_data\\images\\0713_avalugg.png"
+}

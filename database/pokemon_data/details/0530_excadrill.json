@@ -1,0 +1,39 @@
+{
+  "id": 530,
+  "name": "Excadrill",
+  "name_ja": "ドリュウズ",
+  "name_zh": "龙头地鼠",
+  "genus": "Subterrene Pokémon",
+  "types": [
+    "Ground",
+    "Steel"
+  ],
+  "abilities": [
+    "Sand Rush",
+    "Sand Force"
+  ],
+  "hidden_ability": "Mold Breaker",
+  "height": 0.7,
+  "weight": 40.4,
+  "base_stats": {
+    "Hp": 110,
+    "Attack": 135,
+    "Defense": 60,
+    "Special Attack": 50,
+    "Special Defense": 65,
+    "Speed": 88
+  },
+  "base_experience": 178,
+  "flavor_text": "It can help in tunnel construction. Its drill has evolved into steel strong enough to bore through iron plates.",
+  "flavor_text_ja": "鋼に　進化した　ドリルは 鉄板を　つらぬく　破壊力。 トンネル工事で　大活躍する。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/270/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/530.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/530.png",
+  "image_path": "pokemon_data\\images\\0530_excadrill.png"
+}

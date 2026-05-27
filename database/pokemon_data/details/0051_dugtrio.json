@@ -1,0 +1,38 @@
+{
+  "id": 51,
+  "name": "Dugtrio",
+  "name_ja": "ダグトリオ",
+  "name_zh": "三地鼠",
+  "genus": "Mole Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Sand Veil",
+    "Arena Trap"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 0.7,
+  "weight": 33.3,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 100,
+    "Defense": 50,
+    "Special Attack": 50,
+    "Special Defense": 70,
+    "Speed": 120
+  },
+  "base_experience": 149,
+  "flavor_text": "A team of DIGLETT triplets. It triggers huge earthquakes by burrowing 60 miles underground.",
+  "flavor_text_ja": "地中を　掘りすすんで 相手が　油断しているところを 別の　場所から　攻撃する。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "heads",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/21/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/51.png",
+  "image_path": "pokemon_data\\images\\0051_dugtrio.png"
+}

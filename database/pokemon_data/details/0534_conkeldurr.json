@@ -1,0 +1,38 @@
+{
+  "id": 534,
+  "name": "Conkeldurr",
+  "name_ja": "ローブシン",
+  "name_zh": "修建老匠",
+  "genus": "Muscular Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Guts",
+    "Sheer Force"
+  ],
+  "hidden_ability": "Iron Fist",
+  "height": 1.4,
+  "weight": 87.0,
+  "base_stats": {
+    "Hp": 105,
+    "Attack": 140,
+    "Defense": 95,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 45
+  },
+  "base_experience": 227,
+  "flavor_text": "It is thought that Conkeldurr taught humans how to make concrete more than 2,000 years ago.",
+  "flavor_text_ja": "コンクリートを　作る　技術は ２０００年前に　ローブシンから 教わったと　考えられている。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/272/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/534.png",
+  "image_path": "pokemon_data\\images\\0534_conkeldurr.png"
+}

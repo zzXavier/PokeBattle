@@ -1,0 +1,37 @@
+{
+  "id": 489,
+  "name": "Phione",
+  "name_ja": "フィオネ",
+  "name_zh": "霏欧纳",
+  "genus": "Sea Drifter Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Hydration"
+  ],
+  "hidden_ability": "",
+  "height": 0.4,
+  "weight": 3.1,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 80,
+    "Defense": 80,
+    "Special Attack": 80,
+    "Special Defense": 80,
+    "Speed": 80
+  },
+  "base_experience": 216,
+  "flavor_text": "It drifts in warm seas. It always returns to where it was born, no matter how far it may have drifted.",
+  "flavor_text_ja": "海の　温度が　高くなると 頭の　浮き袋を　ふくらませて 海面を　集団で　漂う。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/250/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/489.png",
+  "image_path": "pokemon_data\\images\\0489_phione.png"
+}

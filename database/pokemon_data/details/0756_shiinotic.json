@@ -1,0 +1,39 @@
+{
+  "id": 756,
+  "name": "Shiinotic",
+  "name_ja": "マシェード",
+  "name_zh": "灯罩夜菇",
+  "genus": "Illuminating Pokémon",
+  "types": [
+    "Grass",
+    "Fairy"
+  ],
+  "abilities": [
+    "Illuminate",
+    "Effect Spore"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 1.0,
+  "weight": 11.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 45,
+    "Defense": 80,
+    "Special Attack": 90,
+    "Special Defense": 100,
+    "Speed": 30
+  },
+  "base_experience": 142,
+  "flavor_text": "Forests where Shiinotic live are treacherous to enter at night. People confused by its strange lights can never find their way home again.",
+  "flavor_text_ja": "夜中に　マシェードの棲む　森に いくのは　危険。　怪しい光に 惑わされ　二度と　帰れなくなる。",
+  "generation": "GEN VII",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/389/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/756.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/756.png",
+  "image_path": "pokemon_data\\images\\0756_shiinotic.png"
+}

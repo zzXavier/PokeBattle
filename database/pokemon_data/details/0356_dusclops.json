@@ -1,0 +1,37 @@
+{
+  "id": 356,
+  "name": "Dusclops",
+  "name_ja": "サマヨール",
+  "name_zh": "彷徨夜灵",
+  "genus": "Beckon Pokémon",
+  "types": [
+    "Ghost"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Frisk",
+  "height": 1.6,
+  "weight": 30.6,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 70,
+    "Defense": 130,
+    "Special Attack": 60,
+    "Special Defense": 130,
+    "Speed": 25
+  },
+  "base_experience": 159,
+  "flavor_text": "DUSCLOPS’s body is completely hollow - there is nothing at all inside. It is said that its body is like a black hole. This POKéMON will absorb anything into its body, but nothing will ever come back out.",
+  "flavor_text_ja": "体の　中で　燃えている 人魂を　のぞきこむと 魂を　吸い取られてしまう。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/182/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/356.png",
+  "image_path": "pokemon_data\\images\\0356_dusclops.png"
+}

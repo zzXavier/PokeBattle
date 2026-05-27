@@ -1,0 +1,39 @@
+{
+  "id": 557,
+  "name": "Dwebble",
+  "name_ja": "イシズマイ",
+  "name_zh": "石居蟹",
+  "genus": "Rock Inn Pokémon",
+  "types": [
+    "Bug",
+    "Rock"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 0.3,
+  "weight": 14.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 65,
+    "Defense": 85,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 55
+  },
+  "base_experience": 65,
+  "flavor_text": "This Pokémon can easily melt holes in hard rocks with a liquid secreted from its mouth.",
+  "flavor_text_ja": "手ごろな　石に　穴を　開けて 住処にする。壊されると　かわりの 石が　見つかるまで　落ち着かない。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/284/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/557.png",
+  "image_path": "pokemon_data\\images\\0557_dwebble.png"
+}

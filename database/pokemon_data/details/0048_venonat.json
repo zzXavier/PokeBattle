@@ -1,0 +1,39 @@
+{
+  "id": 48,
+  "name": "Venonat",
+  "name_ja": "コンパン",
+  "name_zh": "毛球",
+  "genus": "Insect Pokémon",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "abilities": [
+    "Compound Eyes",
+    "Tinted Lens"
+  ],
+  "hidden_ability": "Run Away",
+  "height": 1.0,
+  "weight": 30.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 55,
+    "Defense": 50,
+    "Special Attack": 40,
+    "Special Defense": 55,
+    "Speed": 45
+  },
+  "base_experience": 61,
+  "flavor_text": "Lives in the shadows of tall trees where it eats insects. It is attracted by light at night.",
+  "flavor_text_ja": "小さな　目が　たくさん　集まって 大きな　目に　なっている。 夜になると　明かりに　集まる。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/20/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/48.png",
+  "image_path": "pokemon_data\\images\\0048_venonat.png"
+}

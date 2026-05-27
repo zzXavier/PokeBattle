@@ -1,0 +1,38 @@
+{
+  "id": 92,
+  "name": "Gastly",
+  "name_ja": "ゴース",
+  "name_zh": "鬼斯",
+  "genus": "Gas Pokémon",
+  "types": [
+    "Ghost",
+    "Poison"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.3,
+  "weight": 0.1,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 35,
+    "Defense": 30,
+    "Special Attack": 100,
+    "Special Defense": 35,
+    "Speed": 80
+  },
+  "base_experience": 62,
+  "flavor_text": "Almost invisible, this gaseous POKéMON cloaks the target and puts it to sleep without notice.",
+  "flavor_text_ja": "ガスでできた　薄い　体は どんな　大きさの　相手も 包みこみ　息の根を　止める。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "ball",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/40/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png",
+  "image_path": "pokemon_data\\images\\0092_gastly.png"
+}

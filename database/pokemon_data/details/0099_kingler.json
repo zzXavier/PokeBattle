@@ -1,0 +1,38 @@
+{
+  "id": 99,
+  "name": "Kingler",
+  "name_ja": "キングラー",
+  "name_zh": "巨钳蟹",
+  "genus": "Pincer Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 1.3,
+  "weight": 60.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 130,
+    "Defense": 115,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 75
+  },
+  "base_experience": 166,
+  "flavor_text": "The large pincer has 10000 hp of crushing power. However, its huge size makes it unwieldy to use.",
+  "flavor_text_ja": "硬い　ハサミは　１万馬力の パワーを　持っているが 大きすぎて　動きが　鈍い。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "armor",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/43/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/99.png",
+  "image_path": "pokemon_data\\images\\0099_kingler.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 798,
+  "name": "Kartana",
+  "name_ja": "カミツルギ",
+  "name_zh": "纸御剑",
+  "genus": "Drawn Sword Pokémon",
+  "types": [
+    "Grass",
+    "Steel"
+  ],
+  "abilities": [
+    "Beast Boost"
+  ],
+  "hidden_ability": "",
+  "height": 0.3,
+  "weight": 0.1,
+  "base_stats": {
+    "Hp": 59,
+    "Attack": 181,
+    "Defense": 131,
+    "Special Attack": 59,
+    "Special Defense": 31,
+    "Speed": 109
+  },
+  "base_experience": 257,
+  "flavor_text": "This Ultra Beast came from the Ultra Wormhole. It seems not to attack enemies on its own, but its sharp body is a dangerous weapon in itself.",
+  "flavor_text_ja": "ウルトラホールから　現れた　ＵＢ。 自ら　敵を　襲わないようだが 鋭い　全身は　凶器だ。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/419/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/798.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/798.png",
+  "image_path": "pokemon_data\\images\\0798_kartana.png"
+}

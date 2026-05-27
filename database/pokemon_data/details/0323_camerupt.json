@@ -1,0 +1,39 @@
+{
+  "id": 323,
+  "name": "Camerupt",
+  "name_ja": "バクーダ",
+  "name_zh": "喷火驼",
+  "genus": "Eruption Pokémon",
+  "types": [
+    "Fire",
+    "Ground"
+  ],
+  "abilities": [
+    "Magma Armor",
+    "Solid Rock"
+  ],
+  "hidden_ability": "Anger Point",
+  "height": 1.9,
+  "weight": 220.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 100,
+    "Defense": 70,
+    "Special Attack": 105,
+    "Special Defense": 75,
+    "Speed": 40
+  },
+  "base_experience": 161,
+  "flavor_text": "CAMERUPT has a volcano inside its body. Magma of 18,000 degrees F courses through its body. Occasionally, the humps on this POKéMON’s back erupt, spewing the superheated magma.",
+  "flavor_text_ja": "背中の　コブの　火山は １０年ごとに　大噴火　するが 激しく　怒っても　噴火する。",
+  "generation": "GEN III",
+  "color": "red",
+  "shape": "quadruped",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/162/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/323.png",
+  "image_path": "pokemon_data\\images\\0323_camerupt.png"
+}

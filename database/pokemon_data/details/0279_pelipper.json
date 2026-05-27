@@ -1,0 +1,39 @@
+{
+  "id": 279,
+  "name": "Pelipper",
+  "name_ja": "ペリッパー",
+  "name_zh": "大嘴鸥",
+  "genus": "Water Bird Pokémon",
+  "types": [
+    "Water",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Drizzle"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 1.2,
+  "weight": 28.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 50,
+    "Defense": 100,
+    "Special Attack": 95,
+    "Special Defense": 70,
+    "Speed": 65
+  },
+  "base_experience": 154,
+  "flavor_text": "It is a messenger of the skies, carrying small Pokémon and eggs to safety in its bill.",
+  "flavor_text_ja": "大きな　クチバシを　海に　入れて ひとすくいすると　エサが　たくさん 入っているという　寸法だ。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "wings",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/139/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/279.png",
+  "image_path": "pokemon_data\\images\\0279_pelipper.png"
+}

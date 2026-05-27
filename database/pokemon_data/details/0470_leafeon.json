@@ -1,0 +1,37 @@
+{
+  "id": 470,
+  "name": "Leafeon",
+  "name_ja": "リーフィア",
+  "name_zh": "叶伊布",
+  "genus": "Verdant Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Leaf Guard"
+  ],
+  "hidden_ability": "Chlorophyll",
+  "height": 1.0,
+  "weight": 25.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 110,
+    "Defense": 130,
+    "Special Attack": 60,
+    "Special Defense": 65,
+    "Speed": 95
+  },
+  "base_experience": 184,
+  "flavor_text": "Just like a plant, it uses photosynthesis. As a result, it is always enveloped in clear air.",
+  "flavor_text_ja": "晴れた　日に　寝ている　リーフィアは 光合成を　して　きれいな　空気を 作り出しているのだ。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/67/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/470.png",
+  "image_path": "pokemon_data\\images\\0470_leafeon.png"
+}

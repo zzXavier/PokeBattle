@@ -1,0 +1,38 @@
+{
+  "id": 143,
+  "name": "Snorlax",
+  "name_ja": "カビゴン",
+  "name_zh": "卡比兽",
+  "genus": "Sleeping Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Immunity",
+    "Thick Fat"
+  ],
+  "hidden_ability": "Gluttony",
+  "height": 2.1,
+  "weight": 460.0,
+  "base_stats": {
+    "Hp": 160,
+    "Attack": 110,
+    "Defense": 65,
+    "Special Attack": 65,
+    "Special Defense": 110,
+    "Speed": 30
+  },
+  "base_experience": 189,
+  "flavor_text": "Very lazy. Just eats and sleeps. As its rotund bulk builds, it becomes steadily more slothful.",
+  "flavor_text_ja": "１日に　食べ物を　４００キロ 食べないと　気がすまない。 食べ終わると　眠ってしまう。",
+  "generation": "GEN I",
+  "color": "black",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/72/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png",
+  "image_path": "pokemon_data\\images\\0143_snorlax.png"
+}

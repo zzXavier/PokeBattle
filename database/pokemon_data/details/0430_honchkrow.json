@@ -1,0 +1,39 @@
+{
+  "id": 430,
+  "name": "Honchkrow",
+  "name_ja": "ドンカラス",
+  "name_zh": "乌鸦头头",
+  "genus": "Big Boss Pokémon",
+  "types": [
+    "Dark",
+    "Flying"
+  ],
+  "abilities": [
+    "Insomnia",
+    "Super Luck"
+  ],
+  "hidden_ability": "Moxie",
+  "height": 0.9,
+  "weight": 27.3,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 125,
+    "Defense": 52,
+    "Special Attack": 105,
+    "Special Defense": 52,
+    "Speed": 71
+  },
+  "base_experience": 177,
+  "flavor_text": "Becoming active at night, it is known to swarm with numerous MURKROW in tow.",
+  "flavor_text_ja": "ドンカラスが　低い声で　鳴くと すぐさま　ヤミカラスが　集まるため 夜を招くもの　とも　言われる。",
+  "generation": "GEN IV",
+  "color": "black",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/97/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/430.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/430.png",
+  "image_path": "pokemon_data\\images\\0430_honchkrow.png"
+}

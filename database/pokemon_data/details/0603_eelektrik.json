@@ -1,0 +1,37 @@
+{
+  "id": 603,
+  "name": "Eelektrik",
+  "name_ja": "シビビール",
+  "name_zh": "麻麻鳗",
+  "genus": "EleFish Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.2,
+  "weight": 22.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 85,
+    "Defense": 70,
+    "Special Attack": 75,
+    "Special Defense": 70,
+    "Speed": 40
+  },
+  "base_experience": 142,
+  "flavor_text": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+  "flavor_text_ja": "相手に　巻きつき　まるい はん点から　電気を　流して しびれたところを　まるかじりする。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/306/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/603.png",
+  "image_path": "pokemon_data\\images\\0603_eelektrik.png"
+}

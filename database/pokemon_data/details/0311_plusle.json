@@ -1,0 +1,37 @@
+{
+  "id": 311,
+  "name": "Plusle",
+  "name_ja": "プラスル",
+  "name_zh": "正电拍拍",
+  "genus": "Cheering Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Plus"
+  ],
+  "hidden_ability": "Lightning Rod",
+  "height": 0.4,
+  "weight": 4.2,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 50,
+    "Defense": 40,
+    "Special Attack": 85,
+    "Special Defense": 75,
+    "Speed": 95
+  },
+  "base_experience": 142,
+  "flavor_text": "PLUSLE always acts as a cheerleader for its partners. Whenever a teammate puts out a good effort in battle, this POKéMON shorts out its body to create the crackling noises of sparks to show its joy.",
+  "flavor_text_ja": "火花の　ボンボンを　作って 仲間を　応援する。 電柱から　電気を　吸い取る。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/154/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/311.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/311.png",
+  "image_path": "pokemon_data\\images\\0311_plusle.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 30,
+  "name": "Nidorina",
+  "name_ja": "ニドリーナ",
+  "name_zh": "尼多娜",
+  "genus": "Poison Pin Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Rivalry"
+  ],
+  "hidden_ability": "Hustle",
+  "height": 0.8,
+  "weight": 20.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 62,
+    "Defense": 67,
+    "Special Attack": 55,
+    "Special Defense": 55,
+    "Speed": 56
+  },
+  "base_experience": 128,
+  "flavor_text": "The female's horn develops slowly. Prefers physical attacks such as clawing and biting.",
+  "flavor_text_ja": "メスなので　性格は　温厚。 口から　出す　超音波は 相手を　まどわす　力がある。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/12/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png",
+  "image_path": "pokemon_data\\images\\0030_nidorina.png"
+}

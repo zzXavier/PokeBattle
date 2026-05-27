@@ -1,0 +1,38 @@
+{
+  "id": 192,
+  "name": "Sunflora",
+  "name_ja": "キマワリ",
+  "name_zh": "向日花怪",
+  "genus": "Sun Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Solar Power"
+  ],
+  "hidden_ability": "Early Bird",
+  "height": 0.8,
+  "weight": 8.5,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 75,
+    "Defense": 55,
+    "Special Attack": 105,
+    "Special Defense": 85,
+    "Speed": 30
+  },
+  "base_experience": 149,
+  "flavor_text": "It converts sun­ light into energy. In the darkness after sunset, it closes its petals and becomes still.",
+  "flavor_text_ja": "暑い　季節が　近づくと 顔の　花びらは　鮮やかになり 活発に　動くようになる。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "humanoid",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/94/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/192.png",
+  "image_path": "pokemon_data\\images\\0192_sunflora.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 540,
+  "name": "Sewaddle",
+  "name_ja": "クルミル",
+  "name_zh": "虫宝包",
+  "genus": "Sewing Pokémon",
+  "types": [
+    "Bug",
+    "Grass"
+  ],
+  "abilities": [
+    "Swarm",
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 0.3,
+  "weight": 2.5,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 53,
+    "Defense": 70,
+    "Special Attack": 40,
+    "Special Defense": 60,
+    "Speed": 42
+  },
+  "base_experience": 62,
+  "flavor_text": "Leavanny dress it in clothes they made for it when it hatched. It hides its head in its hood while it is sleeping.",
+  "flavor_text_ja": "葉っぱを　かみ切り　口から　出す 粘着糸で　縫い合わせる。 自分で　服を　作る　ポケモン。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/276/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/540.png",
+  "image_path": "pokemon_data\\images\\0540_sewaddle.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 650,
+  "name": "Chespin",
+  "name_ja": "ハリマロン",
+  "name_zh": "哈力栗",
+  "genus": "Spiny Nut Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Bulletproof",
+  "height": 0.4,
+  "weight": 9.0,
+  "base_stats": {
+    "Hp": 56,
+    "Attack": 61,
+    "Defense": 65,
+    "Special Attack": 48,
+    "Special Defense": 45,
+    "Speed": 38
+  },
+  "base_experience": 63,
+  "flavor_text": "The quills on its head are usually soft. When it flexes them, the points become so hard and sharp that they can pierce rock.",
+  "flavor_text_ja": "普段　やわらかい　頭の　トゲは 力を　こめると　鋭く　とがり 岩をも　つらぬくほど　硬くなる。",
+  "generation": "GEN VI",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/337/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/650.png",
+  "image_path": "pokemon_data\\images\\0650_chespin.png"
+}

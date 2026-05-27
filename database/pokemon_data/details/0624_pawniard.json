@@ -1,0 +1,39 @@
+{
+  "id": 624,
+  "name": "Pawniard",
+  "name_ja": "コマタナ",
+  "name_zh": "驹刀小兵",
+  "genus": "Sharp Blade Pokémon",
+  "types": [
+    "Dark",
+    "Steel"
+  ],
+  "abilities": [
+    "Defiant",
+    "Inner Focus"
+  ],
+  "hidden_ability": "Pressure",
+  "height": 0.5,
+  "weight": 10.2,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 85,
+    "Defense": 70,
+    "Special Attack": 40,
+    "Special Defense": 40,
+    "Speed": 60
+  },
+  "base_experience": 68,
+  "flavor_text": "Blades comprise this Pokémon’s entire body. If battling dulls the blades, it sharpens them on stones by the river.",
+  "flavor_text_ja": "全身が　刃物の　ポケモン。 戦いで　刃こぼれすると 河原の　石で　刃を　とぐ。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/317/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/624.png",
+  "image_path": "pokemon_data\\images\\0624_pawniard.png"
+}

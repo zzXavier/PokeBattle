@@ -1,0 +1,38 @@
+{
+  "id": 484,
+  "name": "Palkia",
+  "name_ja": "パルキア",
+  "name_zh": "帕路奇亚",
+  "genus": "Spatial Pokémon",
+  "types": [
+    "Water",
+    "Dragon"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 4.2,
+  "weight": 336.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 120,
+    "Defense": 100,
+    "Special Attack": 150,
+    "Special Defense": 120,
+    "Speed": 100
+  },
+  "base_experience": 306,
+  "flavor_text": "It has the ability to distort space. It is described as a deity in Sinnoh-region mythology.",
+  "flavor_text_ja": "並行して　並ぶ　空間の　狭間に 住むと　言われている。 神話に　登場する　ポケモン。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/245/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/484.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/484.png",
+  "image_path": "pokemon_data\\images\\0484_palkia.png"
+}

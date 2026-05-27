@@ -1,0 +1,38 @@
+{
+  "id": 605,
+  "name": "Elgyem",
+  "name_ja": "リグレー",
+  "name_zh": "小灰怪",
+  "genus": "Cerebral Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Telepathy",
+    "Synchronize"
+  ],
+  "hidden_ability": "Analytic",
+  "height": 0.5,
+  "weight": 9.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 55,
+    "Defense": 55,
+    "Special Attack": 85,
+    "Special Defense": 55,
+    "Speed": 30
+  },
+  "base_experience": 67,
+  "flavor_text": "It uses its strong psychic power to squeeze its opponent’s brain, causing unendurable headaches.",
+  "flavor_text_ja": "強力な　サイコパワーを　操る。 サイコパワーで　相手の　脳みそを 絞めつけて　頭痛を　起こさせる。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/307/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/605.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/605.png",
+  "image_path": "pokemon_data\\images\\0605_elgyem.png"
+}

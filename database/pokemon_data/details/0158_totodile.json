@@ -1,0 +1,37 @@
+{
+  "id": 158,
+  "name": "Totodile",
+  "name_ja": "ワニノコ",
+  "name_zh": "小锯鳄",
+  "genus": "Big Jaw Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 0.6,
+  "weight": 9.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 65,
+    "Defense": 64,
+    "Special Attack": 44,
+    "Special Defense": 48,
+    "Speed": 43
+  },
+  "base_experience": 63,
+  "flavor_text": "Its well-developed jaws are powerful and capable of crushing anything. Even its trainer must be careful.",
+  "flavor_text_ja": "小さいながらも　暴れん坊。 目の前で　動くものが　あれば とにかく　かみついてくる。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/81/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/158.png",
+  "image_path": "pokemon_data\\images\\0158_totodile.png"
+}

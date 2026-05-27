@@ -1,0 +1,37 @@
+{
+  "id": 449,
+  "name": "Hippopotas",
+  "name_ja": "ヒポポタス",
+  "name_zh": "沙河马",
+  "genus": "Hippo Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Sand Stream"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 0.8,
+  "weight": 49.5,
+  "base_stats": {
+    "Hp": 68,
+    "Attack": 72,
+    "Defense": 78,
+    "Special Attack": 38,
+    "Special Defense": 42,
+    "Speed": 32
+  },
+  "base_experience": 66,
+  "flavor_text": "It lives in arid places. Instead of perspiration, it expels grainy sand from its body.",
+  "flavor_text_ja": "乾燥した　土地で　暮らす。 汗の　かわりに　砂粒を 体から　分泌する　ポケモン。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/233/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/449.png",
+  "image_path": "pokemon_data\\images\\0449_hippopotas.png"
+}

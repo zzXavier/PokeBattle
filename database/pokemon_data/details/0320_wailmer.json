@@ -1,0 +1,38 @@
+{
+  "id": 320,
+  "name": "Wailmer",
+  "name_ja": "ホエルコ",
+  "name_zh": "吼吼鲸",
+  "genus": "Ball Whale Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Water Veil",
+    "Oblivious"
+  ],
+  "hidden_ability": "Pressure",
+  "height": 2.0,
+  "weight": 130.0,
+  "base_stats": {
+    "Hp": 130,
+    "Attack": 70,
+    "Defense": 35,
+    "Special Attack": 70,
+    "Special Defense": 35,
+    "Speed": 60
+  },
+  "base_experience": 80,
+  "flavor_text": "WAILMER’s nostrils are located above its eyes. This playful POKéMON loves to startle people by forcefully snorting out seawater it stores inside its body out of its nostrils.",
+  "flavor_text_ja": "ボールの　ように　弾んで　遊ぶ。 たくさんの　海水を　飲みこむほど 高く　弾むように　なるのだ。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/161/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/320.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/320.png",
+  "image_path": "pokemon_data\\images\\0320_wailmer.png"
+}

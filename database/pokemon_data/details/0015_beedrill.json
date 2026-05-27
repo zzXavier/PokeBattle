@@ -1,0 +1,38 @@
+{
+  "id": 15,
+  "name": "Beedrill",
+  "name_ja": "スピアー",
+  "name_zh": "大针蜂",
+  "genus": "Poison Bee Pokémon",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "abilities": [
+    "Swarm"
+  ],
+  "hidden_ability": "Sniper",
+  "height": 1.0,
+  "weight": 29.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 90,
+    "Defense": 40,
+    "Special Attack": 45,
+    "Special Defense": 80,
+    "Speed": 75
+  },
+  "base_experience": 178,
+  "flavor_text": "It has three poisonous stingers on its forelegs and its tail. They are used to jab its enemy repeatedly.",
+  "flavor_text_ja": "両手と　お尻にある　３本の　毒針で 相手を　刺して　刺して 刺しまくって　攻撃する。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "bug-wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/5/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png",
+  "image_path": "pokemon_data\\images\\0015_beedrill.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 487,
+  "name": "Giratina-altered",
+  "name_ja": "ギラティナ",
+  "name_zh": "骑拉帝纳",
+  "genus": "Renegade Pokémon",
+  "types": [
+    "Ghost",
+    "Dragon"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 4.5,
+  "weight": 750.0,
+  "base_stats": {
+    "Hp": 150,
+    "Attack": 100,
+    "Defense": 120,
+    "Special Attack": 100,
+    "Special Defense": 120,
+    "Speed": 90
+  },
+  "base_experience": 306,
+  "flavor_text": "A Pokémon that is said to live in a world on the reverse side of ours. It appears in an ancient cemetery.",
+  "flavor_text_ja": "常識の　通用しない この世の　裏側にあると　言われる 破れた世界に　生息する。",
+  "generation": "GEN IV",
+  "color": "black",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/248/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/487.png",
+  "image_path": "pokemon_data\\images\\0487_giratina-altered.png"
+}

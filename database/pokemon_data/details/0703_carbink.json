@@ -1,0 +1,38 @@
+{
+  "id": 703,
+  "name": "Carbink",
+  "name_ja": "メレシー",
+  "name_zh": "小碎钻",
+  "genus": "Jewel Pokémon",
+  "types": [
+    "Rock",
+    "Fairy"
+  ],
+  "abilities": [
+    "Clear Body"
+  ],
+  "hidden_ability": "Sturdy",
+  "height": 0.3,
+  "weight": 5.7,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 50,
+    "Defense": 150,
+    "Special Attack": 50,
+    "Special Defense": 150,
+    "Speed": 50
+  },
+  "base_experience": 100,
+  "flavor_text": "Born from the temperatures and pressures deep underground, it fires beams from the stone in its head.",
+  "flavor_text_ja": "地下深くの　高温　高圧な 環境で　生まれた。 頭の　石から　エネルギーを　放つ。",
+  "generation": "GEN VI",
+  "color": "gray",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/361/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/703.png",
+  "image_path": "pokemon_data\\images\\0703_carbink.png"
+}

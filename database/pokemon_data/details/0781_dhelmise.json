@@ -1,0 +1,38 @@
+{
+  "id": 781,
+  "name": "Dhelmise",
+  "name_ja": "ダダリン",
+  "name_zh": "破破舵轮",
+  "genus": "Sea Creeper Pokémon",
+  "types": [
+    "Ghost",
+    "Grass"
+  ],
+  "abilities": [
+    "Steelworker"
+  ],
+  "hidden_ability": "",
+  "height": 3.9,
+  "weight": 210.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 131,
+    "Defense": 100,
+    "Special Attack": 86,
+    "Special Defense": 90,
+    "Speed": 40
+  },
+  "base_experience": 181,
+  "flavor_text": "Swinging its massive anchor, it can KO Wailord in a single blow. What appears to be green seaweed is actually its body.",
+  "flavor_text_ja": "でかい　錨を　ブンブン　振り回し ホエルオーさえ　一撃で　ＫＯ。 緑の　モズクが　本体だ。",
+  "generation": "GEN VII",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/407/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/781.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/781.png",
+  "image_path": "pokemon_data\\images\\0781_dhelmise.png"
+}

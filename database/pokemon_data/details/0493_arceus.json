@@ -1,0 +1,37 @@
+{
+  "id": 493,
+  "name": "Arceus",
+  "name_ja": "アルセウス",
+  "name_zh": "阿尔宙斯",
+  "genus": "Alpha Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Multitype"
+  ],
+  "hidden_ability": "",
+  "height": 3.2,
+  "weight": 320.0,
+  "base_stats": {
+    "Hp": 120,
+    "Attack": 120,
+    "Defense": 120,
+    "Special Attack": 120,
+    "Special Defense": 120,
+    "Speed": 120
+  },
+  "base_experience": 324,
+  "flavor_text": "It is described in mythology as the Pokémon that shaped the universe with its 1,000 arms.",
+  "flavor_text_ja": "タマゴから　姿を　現して 世界の　すべてを　生み出したと シンオウ神話に　語られている。",
+  "generation": "GEN IV",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/254/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/493.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/493.png",
+  "image_path": "pokemon_data\\images\\0493_arceus.png"
+}

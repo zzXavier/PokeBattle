@@ -1,0 +1,39 @@
+{
+  "id": 166,
+  "name": "Ledian",
+  "name_ja": "レディアン",
+  "name_zh": "安瓢虫",
+  "genus": "Five Star Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Swarm",
+    "Early Bird"
+  ],
+  "hidden_ability": "Iron Fist",
+  "height": 1.4,
+  "weight": 35.6,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 35,
+    "Defense": 50,
+    "Special Attack": 55,
+    "Special Defense": 110,
+    "Speed": 85
+  },
+  "base_experience": 137,
+  "flavor_text": "When the stars flicker in the night sky, it flutters about, scattering a glowing powder.",
+  "flavor_text_ja": "夜空に　星が　瞬くとき 輝く　粉を　振りまきながら ひらひらと　飛んでいく。",
+  "generation": "GEN II",
+  "color": "red",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/84/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/166.png",
+  "image_path": "pokemon_data\\images\\0166_ledian.png"
+}

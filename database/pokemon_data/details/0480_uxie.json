@@ -1,0 +1,37 @@
+{
+  "id": 480,
+  "name": "Uxie",
+  "name_ja": "ユクシー",
+  "name_zh": "由克希",
+  "genus": "Knowledge Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.3,
+  "weight": 0.3,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 75,
+    "Defense": 130,
+    "Special Attack": 75,
+    "Special Defense": 130,
+    "Speed": 95
+  },
+  "base_experience": 261,
+  "flavor_text": "Known as “The Being of Knowledge.” It is said that it can wipe out the memory of those who see its eyes.",
+  "flavor_text_ja": "知識の神と　呼ばれている。 目を　合わせた　者の　記憶を 消してしまう　力を　持つという。",
+  "generation": "GEN IV",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/241/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/480.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/480.png",
+  "image_path": "pokemon_data\\images\\0480_uxie.png"
+}

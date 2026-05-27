@@ -1,0 +1,39 @@
+{
+  "id": 212,
+  "name": "Scizor",
+  "name_ja": "ハッサム",
+  "name_zh": "巨钳螳螂",
+  "genus": "Pincer Pokémon",
+  "types": [
+    "Bug",
+    "Steel"
+  ],
+  "abilities": [
+    "Swarm",
+    "Technician"
+  ],
+  "hidden_ability": "Light Metal",
+  "height": 1.8,
+  "weight": 118.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 130,
+    "Defense": 100,
+    "Special Attack": 55,
+    "Special Defense": 80,
+    "Speed": 65
+  },
+  "base_experience": 175,
+  "flavor_text": "It has a steel-hard body. It intimidates foes by upraising its eye-patterned pincers.",
+  "flavor_text_ja": "鋼鉄を　含んでいる　ハサミで 捕らえたものは　どんなに　硬くても コナゴナに　砕く。",
+  "generation": "GEN II",
+  "color": "red",
+  "shape": "bug-wings",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/58/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/212.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/212.png",
+  "image_path": "pokemon_data\\images\\0212_scizor.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 232,
+  "name": "Donphan",
+  "name_ja": "ドンファン",
+  "name_zh": "顿甲",
+  "genus": "Armor Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Sturdy"
+  ],
+  "hidden_ability": "Sand Veil",
+  "height": 1.1,
+  "weight": 120.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 120,
+    "Defense": 120,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 50
+  },
+  "base_experience": 175,
+  "flavor_text": "It has sharp, hard tusks and a rugged hide. Its TACKLE is strong enough to knock down a house.",
+  "flavor_text_ja": "鋭く　硬い　キバと さらに　頑丈な　皮膚で 体当たりは　家をも　壊すほど。",
+  "generation": "GEN II",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/119/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/232.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/232.png",
+  "image_path": "pokemon_data\\images\\0232_donphan.png"
+}

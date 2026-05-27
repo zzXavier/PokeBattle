@@ -1,0 +1,38 @@
+{
+  "id": 594,
+  "name": "Alomomola",
+  "name_ja": "ママンボウ",
+  "name_zh": "保姆曼波",
+  "genus": "Caring Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Healer",
+    "Hydration"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 1.2,
+  "weight": 31.6,
+  "base_stats": {
+    "Hp": 165,
+    "Attack": 75,
+    "Defense": 80,
+    "Special Attack": 40,
+    "Special Defense": 45,
+    "Speed": 65
+  },
+  "base_experience": 165,
+  "flavor_text": "The special membrane enveloping Alomomola has the ability to heal wounds.",
+  "flavor_text_ja": "大海原を　漂って　暮らす。 傷ついた　ポケモンを　見つけると 抱きかかえて　岸まで　運ぶ。",
+  "generation": "GEN V",
+  "color": "pink",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/302/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/594.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/594.png",
+  "image_path": "pokemon_data\\images\\0594_alomomola.png"
+}

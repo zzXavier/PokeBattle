@@ -1,0 +1,38 @@
+{
+  "id": 738,
+  "name": "Vikavolt",
+  "name_ja": "クワガノン",
+  "name_zh": "锹农炮虫",
+  "genus": "Stag Beetle Pokémon",
+  "types": [
+    "Bug",
+    "Electric"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.5,
+  "weight": 45.0,
+  "base_stats": {
+    "Hp": 77,
+    "Attack": 70,
+    "Defense": 90,
+    "Special Attack": 145,
+    "Special Defense": 75,
+    "Speed": 43
+  },
+  "base_experience": 225,
+  "flavor_text": "It zips around, on sharp lookout for an opening. It concentrates electrical energy within its large jaws and uses it to zap its enemies.",
+  "flavor_text_ja": "飛び回って　隙を　うかがう。 電気エネルギーを　大きなアゴで 収束させ　敵に　発射。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/379/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/738.png",
+  "image_path": "pokemon_data\\images\\0738_vikavolt.png"
+}

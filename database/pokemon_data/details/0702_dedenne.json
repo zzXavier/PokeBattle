@@ -1,0 +1,39 @@
+{
+  "id": 702,
+  "name": "Dedenne",
+  "name_ja": "デデンネ",
+  "name_zh": "咚咚鼠",
+  "genus": "Antenna Pokémon",
+  "types": [
+    "Electric",
+    "Fairy"
+  ],
+  "abilities": [
+    "Cheek Pouch",
+    "Pickup"
+  ],
+  "hidden_ability": "Plus",
+  "height": 0.2,
+  "weight": 2.2,
+  "base_stats": {
+    "Hp": 67,
+    "Attack": 58,
+    "Defense": 57,
+    "Special Attack": 81,
+    "Special Defense": 67,
+    "Speed": 101
+  },
+  "base_experience": 151,
+  "flavor_text": "Its whiskers serve as antennas. By sending and receiving electrical waves, it can communicate with others over vast distances.",
+  "flavor_text_ja": "ヒゲが　アンテナの　役割。 電波を　送受信して　遠くの　仲間と 連絡を　取り合うのだ。",
+  "generation": "GEN VI",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/360/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/702.png",
+  "image_path": "pokemon_data\\images\\0702_dedenne.png"
+}

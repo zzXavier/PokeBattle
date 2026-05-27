@@ -1,0 +1,37 @@
+{
+  "id": 790,
+  "name": "Cosmoem",
+  "name_ja": "コスモウム",
+  "name_zh": "科斯莫姆",
+  "genus": "Protostar Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Sturdy"
+  ],
+  "hidden_ability": "",
+  "height": 0.1,
+  "weight": 999.9,
+  "base_stats": {
+    "Hp": 43,
+    "Attack": 29,
+    "Defense": 131,
+    "Special Attack": 29,
+    "Special Defense": 131,
+    "Speed": 37
+  },
+  "base_experience": 140,
+  "flavor_text": "Motionless as if dead, its body is faintly warm to the touch. In the distant past, it was called the cocoon of the stars.",
+  "flavor_text_ja": "死んだように　まったく　動かないが 触れると　ほのかに　温かい。 大昔は　星の繭と　呼ばれた。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/413/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/790.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/790.png",
+  "image_path": "pokemon_data\\images\\0790_cosmoem.png"
+}

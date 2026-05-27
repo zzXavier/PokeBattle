@@ -1,0 +1,38 @@
+{
+  "id": 575,
+  "name": "Gothorita",
+  "name_ja": "ゴチミル",
+  "name_zh": "哥德小童",
+  "genus": "Manipulate Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Frisk",
+    "Competitive"
+  ],
+  "hidden_ability": "Shadow Tag",
+  "height": 0.7,
+  "weight": 18.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 45,
+    "Defense": 70,
+    "Special Attack": 75,
+    "Special Defense": 85,
+    "Speed": 55
+  },
+  "base_experience": 137,
+  "flavor_text": "They use hypnosis to control people and Pokémon. Tales of Gothorita leading people astray are told in every corner.",
+  "flavor_text_ja": "星明りが　パワーの　源。 夜になると　サイコパワーで　石を 浮かべて　星の　配置を　印す。",
+  "generation": "GEN V",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/293/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/575.png",
+  "image_path": "pokemon_data\\images\\0575_gothorita.png"
+}

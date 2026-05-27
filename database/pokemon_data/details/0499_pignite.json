@@ -1,0 +1,38 @@
+{
+  "id": 499,
+  "name": "Pignite",
+  "name_ja": "チャオブー",
+  "name_zh": "炒炒猪",
+  "genus": "Fire Pig Pokémon",
+  "types": [
+    "Fire",
+    "Fighting"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Thick Fat",
+  "height": 1.0,
+  "weight": 55.5,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 93,
+    "Defense": 55,
+    "Special Attack": 70,
+    "Special Defense": 55,
+    "Speed": 55
+  },
+  "base_experience": 146,
+  "flavor_text": "When its internal fire flares up, its movements grow sharper and faster. When in trouble, it emits smoke.",
+  "flavor_text_ja": "食べるほどに　燃やすものが　増えて 胃袋内の　炎が　強まり パワーも　どんどん　あふれ出すのだ。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/257/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/499.png",
+  "image_path": "pokemon_data\\images\\0499_pignite.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 280,
+  "name": "Ralts",
+  "name_ja": "ラルトス",
+  "name_zh": "拉鲁拉丝",
+  "genus": "Feeling Pokémon",
+  "types": [
+    "Psychic",
+    "Fairy"
+  ],
+  "abilities": [
+    "Synchronize",
+    "Trace"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 0.4,
+  "weight": 6.6,
+  "base_stats": {
+    "Hp": 28,
+    "Attack": 25,
+    "Defense": 25,
+    "Special Attack": 45,
+    "Special Defense": 35,
+    "Speed": 40
+  },
+  "base_experience": 40,
+  "flavor_text": "RALTS senses the emotions of people using the horns on its head. This POKéMON rarely appears before people. But when it does, it draws closer if it senses that the person has a positive disposition.",
+  "flavor_text_ja": "赤いツノで　人や　ポケモンの 温かな　気持ちを　キャッチすると 全身が　ほのかに　熱くなる。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/140/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/280.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/280.png",
+  "image_path": "pokemon_data\\images\\0280_ralts.png"
+}

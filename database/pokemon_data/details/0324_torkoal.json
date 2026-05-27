@@ -1,0 +1,38 @@
+{
+  "id": 324,
+  "name": "Torkoal",
+  "name_ja": "コータス",
+  "name_zh": "煤炭龟",
+  "genus": "Coal Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "White Smoke",
+    "Drought"
+  ],
+  "hidden_ability": "Shell Armor",
+  "height": 0.5,
+  "weight": 80.4,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 85,
+    "Defense": 140,
+    "Special Attack": 85,
+    "Special Defense": 70,
+    "Speed": 20
+  },
+  "base_experience": 165,
+  "flavor_text": "You can tell how it’s feeling by the smoke spouting from its shell. Tremendous velocity is a sign of good health.",
+  "flavor_text_ja": "甲羅から　噴きだす　煙で 体調が　わかる。　勢いが 激しいときは　元気な　証拠。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/163/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/324.png",
+  "image_path": "pokemon_data\\images\\0324_torkoal.png"
+}

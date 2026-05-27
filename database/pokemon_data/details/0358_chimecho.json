@@ -1,0 +1,37 @@
+{
+  "id": 358,
+  "name": "Chimecho",
+  "name_ja": "チリーン",
+  "name_zh": "风铃铃",
+  "genus": "Wind Chime Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.6,
+  "weight": 1.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 50,
+    "Defense": 80,
+    "Special Attack": 95,
+    "Special Defense": 90,
+    "Speed": 65
+  },
+  "base_experience": 159,
+  "flavor_text": "CHIMECHO makes its cries echo inside its hollow body. When this POKéMON becomes enraged, its cries result in ultrasonic waves that have the power to knock foes flying.",
+  "flavor_text_ja": "頭の　吸盤で　木の　枝や 家の　軒下に　ぶら下がる。 ７種類　音色を　使い分ける。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "arms",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/184/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/358.png",
+  "image_path": "pokemon_data\\images\\0358_chimecho.png"
+}

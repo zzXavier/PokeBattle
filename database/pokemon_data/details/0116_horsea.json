@@ -1,0 +1,38 @@
+{
+  "id": 116,
+  "name": "Horsea",
+  "name_ja": "タッツー",
+  "name_zh": "墨海马",
+  "genus": "Dragon Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Sniper"
+  ],
+  "hidden_ability": "Damp",
+  "height": 0.4,
+  "weight": 8.0,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 40,
+    "Defense": 70,
+    "Special Attack": 70,
+    "Special Defense": 25,
+    "Speed": 60
+  },
+  "base_experience": 59,
+  "flavor_text": "Known to shoot down flying bugs with precision blasts of ink from the surface of the water.",
+  "flavor_text_ja": "水面から　勢いよく　墨を　発射して 飛んでいる　虫を 撃ち落とすことがあるという。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "blob",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/54/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/116.png",
+  "image_path": "pokemon_data\\images\\0116_horsea.png"
+}

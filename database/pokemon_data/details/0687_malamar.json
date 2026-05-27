@@ -1,0 +1,39 @@
+{
+  "id": 687,
+  "name": "Malamar",
+  "name_ja": "カラマネロ",
+  "name_zh": "乌贼王",
+  "genus": "Overturning Pokémon",
+  "types": [
+    "Dark",
+    "Psychic"
+  ],
+  "abilities": [
+    "Contrary",
+    "Suction Cups"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 1.5,
+  "weight": 47.0,
+  "base_stats": {
+    "Hp": 86,
+    "Attack": 92,
+    "Defense": 88,
+    "Special Attack": 68,
+    "Special Defense": 75,
+    "Speed": 73
+  },
+  "base_experience": 169,
+  "flavor_text": "It wields the most compelling hypnotic powers of any Pokémon, and it forces others to do whatever it wants.",
+  "flavor_text_ja": "ポケモンで　一番　強力な 催眠術を　使う。相手を　意のままに 操ってしまうのだ。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/352/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/687.png",
+  "image_path": "pokemon_data\\images\\0687_malamar.png"
+}

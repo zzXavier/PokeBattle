@@ -1,0 +1,37 @@
+{
+  "id": 370,
+  "name": "Luvdisc",
+  "name_ja": "ラブカス",
+  "name_zh": "爱心鱼",
+  "genus": "Rendezvous Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim"
+  ],
+  "hidden_ability": "Hydration",
+  "height": 0.6,
+  "weight": 8.7,
+  "base_stats": {
+    "Hp": 43,
+    "Attack": 30,
+    "Defense": 55,
+    "Special Attack": 40,
+    "Special Defense": 65,
+    "Speed": 97
+  },
+  "base_experience": 116,
+  "flavor_text": "LUVDISC live in shallow seas in the tropics. This heart-shaped POKéMON earned its name by swimming after loving couples it spotted in the ocean’s waves.",
+  "flavor_text_ja": "暖かい　海に　生息する。 ラブカスを　見つけた　カップルは 永遠の　愛が　続くという。",
+  "generation": "GEN III",
+  "color": "pink",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/190/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/370.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/370.png",
+  "image_path": "pokemon_data\\images\\0370_luvdisc.png"
+}

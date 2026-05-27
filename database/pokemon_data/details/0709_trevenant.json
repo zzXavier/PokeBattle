@@ -1,0 +1,39 @@
+{
+  "id": 709,
+  "name": "Trevenant",
+  "name_ja": "オーロット",
+  "name_zh": "朽木妖",
+  "genus": "Elder Tree Pokémon",
+  "types": [
+    "Ghost",
+    "Grass"
+  ],
+  "abilities": [
+    "Natural Cure",
+    "Frisk"
+  ],
+  "hidden_ability": "Harvest",
+  "height": 1.5,
+  "weight": 71.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 110,
+    "Defense": 76,
+    "Special Attack": 65,
+    "Special Defense": 82,
+    "Speed": 56
+  },
+  "base_experience": 166,
+  "flavor_text": "It can control trees at will. It will trap people who harm the forest, so they can never leave.",
+  "flavor_text_ja": "ほかの　木々を　自在に　操る。 森を　荒らす　人間は　死ぬまで 森から　出られないようにするのだ。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/364/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/709.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/709.png",
+  "image_path": "pokemon_data\\images\\0709_trevenant.png"
+}

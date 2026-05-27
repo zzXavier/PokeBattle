@@ -1,0 +1,37 @@
+{
+  "id": 676,
+  "name": "Furfrou",
+  "name_ja": "トリミアン",
+  "name_zh": "多丽米亚",
+  "genus": "Poodle Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Fur Coat"
+  ],
+  "hidden_ability": "",
+  "height": 1.2,
+  "weight": 28.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 80,
+    "Defense": 60,
+    "Special Attack": 65,
+    "Special Defense": 90,
+    "Speed": 102
+  },
+  "base_experience": 165,
+  "flavor_text": "Trimming its fluffy fur not only makes it more elegant but also increases the swiftness of its movements.",
+  "flavor_text_ja": "ボサボサの　体毛を　刈りこむと 姿が　美しくなる　だけでなく 身体の　キレが　良くなるのだ。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/347/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/676.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/676.png",
+  "image_path": "pokemon_data\\images\\0676_furfrou.png"
+}

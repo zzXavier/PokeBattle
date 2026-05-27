@@ -1,0 +1,38 @@
+{
+  "id": 118,
+  "name": "Goldeen",
+  "name_ja": "トサキント",
+  "name_zh": "角金鱼",
+  "genus": "Goldfish Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Water Veil"
+  ],
+  "hidden_ability": "Lightning Rod",
+  "height": 0.6,
+  "weight": 15.0,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 67,
+    "Defense": 60,
+    "Special Attack": 35,
+    "Special Defense": 50,
+    "Speed": 63
+  },
+  "base_experience": 64,
+  "flavor_text": "Its tail fin billows like an elegant ballroom dress, giving it the nickname of the Water Queen.",
+  "flavor_text_ja": "５ノットの　スピードで　泳ぐ。 身の　危険を　感じると 鋭い　ツノで　反撃する。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "fish",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/55/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/118.png",
+  "image_path": "pokemon_data\\images\\0118_goldeen.png"
+}

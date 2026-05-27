@@ -1,0 +1,38 @@
+{
+  "id": 297,
+  "name": "Hariyama",
+  "name_ja": "ハリテヤマ",
+  "name_zh": "铁掌力士",
+  "genus": "Arm Thrust Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Guts"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 2.3,
+  "weight": 253.8,
+  "base_stats": {
+    "Hp": 144,
+    "Attack": 120,
+    "Defense": 60,
+    "Special Attack": 40,
+    "Special Defense": 60,
+    "Speed": 50
+  },
+  "base_experience": 166,
+  "flavor_text": "It has the habit of challenging others without hesitation to tests of strength. It’s been known to stand on train tracks and stop trains using forearm thrusts.",
+  "flavor_text_ja": "両足で　地面を　踏み鳴らして パワーを　ためる。張り手　１発で １０トン　トラックを　吹っ飛ばす。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/146/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/297.png",
+  "image_path": "pokemon_data\\images\\0297_hariyama.png"
+}

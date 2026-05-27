@@ -1,0 +1,38 @@
+{
+  "id": 273,
+  "name": "Seedot",
+  "name_ja": "タネボー",
+  "name_zh": "橡实果",
+  "genus": "Acorn Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Early Bird"
+  ],
+  "hidden_ability": "Pickpocket",
+  "height": 0.5,
+  "weight": 4.0,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 40,
+    "Defense": 50,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 30
+  },
+  "base_experience": 44,
+  "flavor_text": "SEEDOT attaches itself to a tree branch using the top of its head. It sucks moisture from the tree while hanging off the branch. The more water it drinks, the glossier this POKéMON’s body becomes.",
+  "flavor_text_ja": "頭の　先を　枝に　くっつけて ぶら下がる。強風に　あおられ 落ちてしまう　ことも　あるのだ。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "legs",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/137/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/273.png",
+  "image_path": "pokemon_data\\images\\0273_seedot.png"
+}

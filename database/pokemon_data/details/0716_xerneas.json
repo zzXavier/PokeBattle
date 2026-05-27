@@ -1,0 +1,37 @@
+{
+  "id": 716,
+  "name": "Xerneas",
+  "name_ja": "ゼルネアス",
+  "name_zh": "哲尔尼亚斯",
+  "genus": "Life Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Fairy Aura"
+  ],
+  "hidden_ability": "",
+  "height": 3.0,
+  "weight": 215.0,
+  "base_stats": {
+    "Hp": 126,
+    "Attack": 131,
+    "Defense": 95,
+    "Special Attack": 131,
+    "Special Defense": 98,
+    "Speed": 99
+  },
+  "base_experience": 306,
+  "flavor_text": "Legends say it can share eternal life. It slept for a thousand years in the form of a tree before its revival.",
+  "flavor_text_ja": "永遠の　命を　分け与えると 言われている。樹木の　姿で １０００年　眠り　復活する。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/368/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/716.png",
+  "image_path": "pokemon_data\\images\\0716_xerneas.png"
+}

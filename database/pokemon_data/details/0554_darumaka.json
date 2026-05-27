@@ -1,0 +1,37 @@
+{
+  "id": 554,
+  "name": "Darumaka",
+  "name_ja": "ダルマッカ",
+  "name_zh": "火红不倒翁",
+  "genus": "Zen Charm Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Hustle"
+  ],
+  "hidden_ability": "Inner Focus",
+  "height": 0.6,
+  "weight": 37.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 90,
+    "Defense": 45,
+    "Special Attack": 15,
+    "Special Defense": 45,
+    "Speed": 50
+  },
+  "base_experience": 63,
+  "flavor_text": "When its internal fire is burning, it cannot calm down and it runs around. When the fire diminishes, it falls asleep.",
+  "flavor_text_ja": "ダルマッカの　フンは　熱いので 昔の　人は　懐に　入れて 体を　温めていたのだ。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/282/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/554.png",
+  "image_path": "pokemon_data\\images\\0554_darumaka.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 704,
+  "name": "Goomy",
+  "name_ja": "ヌメラ",
+  "name_zh": "黏黏宝",
+  "genus": "Soft Tissue Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Sap Sipper",
+    "Hydration"
+  ],
+  "hidden_ability": "Gooey",
+  "height": 0.3,
+  "weight": 2.8,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 50,
+    "Defense": 35,
+    "Special Attack": 55,
+    "Special Defense": 75,
+    "Speed": 40
+  },
+  "base_experience": 60,
+  "flavor_text": "The weakest Dragon-type Pokémon, it lives in damp, shady places, so its body doesn’t dry out.",
+  "flavor_text_ja": "一番　弱い　ドラゴンポケモン。 ヌメヌメの　体が　乾かないよう ジメジメした　日陰で　暮らす。",
+  "generation": "GEN VI",
+  "color": "purple",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/362/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/704.png",
+  "image_path": "pokemon_data\\images\\0704_goomy.png"
+}

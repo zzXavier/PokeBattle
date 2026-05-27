@@ -1,0 +1,38 @@
+{
+  "id": 721,
+  "name": "Volcanion",
+  "name_ja": "ボルケニオン",
+  "name_zh": "波尔凯尼恩",
+  "genus": "Steam Pokémon",
+  "types": [
+    "Fire",
+    "Water"
+  ],
+  "abilities": [
+    "Water Absorb"
+  ],
+  "hidden_ability": "",
+  "height": 1.7,
+  "weight": 195.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 110,
+    "Defense": 120,
+    "Special Attack": 130,
+    "Special Defense": 90,
+    "Speed": 70
+  },
+  "base_experience": 270,
+  "flavor_text": "It lets out billows of steam and disappears into the dense fog. It’s said to live in mountains where humans do not tread.",
+  "flavor_text_ja": "水蒸気を　噴き出して　自分の　姿を 濃霧で　隠す。人の　立ち入らない 山に　住むという。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/373/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/721.png",
+  "image_path": "pokemon_data\\images\\0721_volcanion.png"
+}

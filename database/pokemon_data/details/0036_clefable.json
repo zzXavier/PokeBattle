@@ -1,0 +1,38 @@
+{
+  "id": 36,
+  "name": "Clefable",
+  "name_ja": "ピクシー",
+  "name_zh": "皮可西",
+  "genus": "Fairy Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Cute Charm",
+    "Magic Guard"
+  ],
+  "hidden_ability": "Unaware",
+  "height": 1.3,
+  "weight": 40.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 70,
+    "Defense": 73,
+    "Special Attack": 95,
+    "Special Defense": 90,
+    "Speed": 60
+  },
+  "base_experience": 217,
+  "flavor_text": "A timid fairy POKéMON that is rarely seen. It will run and hide the moment it senses people.",
+  "flavor_text_ja": "１キロ先で　落ちた　針の　音も 聞き分ける　優れた　耳を　持つ。 静かな　山奥に　住んでいる。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/14/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png",
+  "image_path": "pokemon_data\\images\\0036_clefable.png"
+}

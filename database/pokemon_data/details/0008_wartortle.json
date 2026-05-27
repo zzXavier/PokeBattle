@@ -1,0 +1,37 @@
+{
+  "id": 8,
+  "name": "Wartortle",
+  "name_ja": "カメール",
+  "name_zh": "卡咪龟",
+  "genus": "Turtle Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 1.0,
+  "weight": 22.5,
+  "base_stats": {
+    "Hp": 59,
+    "Attack": 63,
+    "Defense": 80,
+    "Special Attack": 65,
+    "Special Defense": 80,
+    "Speed": 58
+  },
+  "base_experience": 142,
+  "flavor_text": "Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",
+  "flavor_text_ja": "ポカンと　頭を　たたかれるとき 甲羅に　引っこんで　避ける。でも ちょっとだけ　尻尾が　出ているよ。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/3/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+  "image_path": "pokemon_data\\images\\0008_wartortle.png"
+}

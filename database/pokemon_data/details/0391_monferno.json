@@ -1,0 +1,38 @@
+{
+  "id": 391,
+  "name": "Monferno",
+  "name_ja": "モウカザル",
+  "name_zh": "猛火猴",
+  "genus": "Playful Pokémon",
+  "types": [
+    "Fire",
+    "Fighting"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Iron Fist",
+  "height": 0.9,
+  "weight": 22.0,
+  "base_stats": {
+    "Hp": 64,
+    "Attack": 78,
+    "Defense": 52,
+    "Special Attack": 78,
+    "Special Defense": 52,
+    "Speed": 81
+  },
+  "base_experience": 142,
+  "flavor_text": "To intimidate attackers, it stretches the fire on its tail to make itself appear bigger.",
+  "flavor_text_ja": "尻尾の　炎の　勢いを うまく　コントロールして 自分の　得意な　間合いで　戦うのだ。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/204/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/391.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/391.png",
+  "image_path": "pokemon_data\\images\\0391_monferno.png"
+}

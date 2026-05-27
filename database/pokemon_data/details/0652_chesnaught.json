@@ -1,0 +1,38 @@
+{
+  "id": 652,
+  "name": "Chesnaught",
+  "name_ja": "ブリガロン",
+  "name_zh": "布里卡隆",
+  "genus": "Spiny Armor Pokémon",
+  "types": [
+    "Grass",
+    "Fighting"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Bulletproof",
+  "height": 1.6,
+  "weight": 90.0,
+  "base_stats": {
+    "Hp": 88,
+    "Attack": 107,
+    "Defense": 122,
+    "Special Attack": 74,
+    "Special Defense": 75,
+    "Speed": 64
+  },
+  "base_experience": 239,
+  "flavor_text": "Its Tackle is forceful enough to flip a 50-ton tank. It shields its allies from danger with its own body.",
+  "flavor_text_ja": "体当たりで　５０トンの　戦車を ひっくり返す　パワー。 自分が　盾となって　仲間を　守る。",
+  "generation": "GEN VI",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/337/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/652.png",
+  "image_path": "pokemon_data\\images\\0652_chesnaught.png"
+}

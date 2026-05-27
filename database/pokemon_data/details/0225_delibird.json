@@ -1,0 +1,39 @@
+{
+  "id": 225,
+  "name": "Delibird",
+  "name_ja": "デリバード",
+  "name_zh": "信使鸟",
+  "genus": "Delivery Pokémon",
+  "types": [
+    "Ice",
+    "Flying"
+  ],
+  "abilities": [
+    "Vital Spirit",
+    "Hustle"
+  ],
+  "hidden_ability": "Insomnia",
+  "height": 0.9,
+  "weight": 16.0,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 55,
+    "Defense": 45,
+    "Special Attack": 65,
+    "Special Defense": 45,
+    "Speed": 75
+  },
+  "base_experience": 116,
+  "flavor_text": "It carries food all day long. There are tales about lost people who were saved by the food it had.",
+  "flavor_text_ja": "尻尾で　エサを　包んで　運ぶ。 山で　遭難した　人に エサを　分け与える　習性。",
+  "generation": "GEN II",
+  "color": "red",
+  "shape": "wings",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/115/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/225.png",
+  "image_path": "pokemon_data\\images\\0225_delibird.png"
+}

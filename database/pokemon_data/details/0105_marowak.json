@@ -1,0 +1,38 @@
+{
+  "id": 105,
+  "name": "Marowak",
+  "name_ja": "ガラガラ",
+  "name_zh": "嘎啦嘎啦",
+  "genus": "Bone Keeper Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Lightning Rod"
+  ],
+  "hidden_ability": "Battle Armor",
+  "height": 1.0,
+  "weight": 45.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 80,
+    "Defense": 110,
+    "Special Attack": 50,
+    "Special Defense": 80,
+    "Speed": 45
+  },
+  "base_experience": 149,
+  "flavor_text": "The bone it holds is its key weapon. It throws the bone skillfully like a boomerang to KO targets.",
+  "flavor_text_ja": "体も　小さく　もともと　弱かった。 骨を　使うようになり 性格が　凶暴化した。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/46/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/105.png",
+  "image_path": "pokemon_data\\images\\0105_marowak.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 191,
+  "name": "Sunkern",
+  "name_ja": "ヒマナッツ",
+  "name_zh": "向日种子",
+  "genus": "Seed Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Solar Power"
+  ],
+  "hidden_ability": "Early Bird",
+  "height": 0.3,
+  "weight": 1.8,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 30,
+    "Defense": 30,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 30
+  },
+  "base_experience": 36,
+  "flavor_text": "It may drop out of the sky suddenly. If attacked by a SPEAROW, it will violently shake its leaves.",
+  "flavor_text_ja": "ある朝　突然　降ってくる。 オニスズメに　襲われると　葉っぱを 激しく　振って　追い払う。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "ball",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/94/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/191.png",
+  "image_path": "pokemon_data\\images\\0191_sunkern.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 129,
+  "name": "Magikarp",
+  "name_ja": "コイキング",
+  "name_zh": "鲤鱼王",
+  "genus": "Fish Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 0.9,
+  "weight": 10.0,
+  "base_stats": {
+    "Hp": 20,
+    "Attack": 10,
+    "Defense": 55,
+    "Special Attack": 15,
+    "Special Defense": 20,
+    "Speed": 80
+  },
+  "base_experience": 40,
+  "flavor_text": "In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.",
+  "flavor_text_ja": "力も　スピードも　ほとんど　ダメ。 世界で　一番　弱くて 情けない　ポケモンだ。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "fish",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/64/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/129.png",
+  "image_path": "pokemon_data\\images\\0129_magikarp.png"
+}

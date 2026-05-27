@@ -1,0 +1,39 @@
+{
+  "id": 755,
+  "name": "Morelull",
+  "name_ja": "ネマシュ",
+  "name_zh": "睡睡菇",
+  "genus": "Illuminating Pokémon",
+  "types": [
+    "Grass",
+    "Fairy"
+  ],
+  "abilities": [
+    "Illuminate",
+    "Effect Spore"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 0.2,
+  "weight": 1.5,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 35,
+    "Defense": 55,
+    "Special Attack": 65,
+    "Special Defense": 75,
+    "Speed": 15
+  },
+  "base_experience": 57,
+  "flavor_text": "It scatters spores that flicker and glow. Anyone seeing these lights falls into a deep slumber.",
+  "flavor_text_ja": "点滅しながら　発光する　胞子を あたりに　ばら撒く。　その光を 見た者は　深い眠りに　おちる。",
+  "generation": "GEN VII",
+  "color": "purple",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/389/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/755.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/755.png",
+  "image_path": "pokemon_data\\images\\0755_morelull.png"
+}

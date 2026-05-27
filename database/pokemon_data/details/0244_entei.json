@@ -1,0 +1,37 @@
+{
+  "id": 244,
+  "name": "Entei",
+  "name_ja": "エンテイ",
+  "name_zh": "炎帝",
+  "genus": "Volcano Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Inner Focus",
+  "height": 2.1,
+  "weight": 198.0,
+  "base_stats": {
+    "Hp": 115,
+    "Attack": 115,
+    "Defense": 85,
+    "Special Attack": 90,
+    "Special Defense": 75,
+    "Speed": 100
+  },
+  "base_experience": 261,
+  "flavor_text": "Volcanoes erupt when it barks. Un­ able to restrain its extreme power, it races headlong around the land.",
+  "flavor_text_ja": "新しい　火山が　できるたび 生まれてくると　伝えられる 大地を　駆け巡る　ポケモン。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/124/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/244.png",
+  "image_path": "pokemon_data\\images\\0244_entei.png"
+}

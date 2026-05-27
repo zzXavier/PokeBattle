@@ -1,0 +1,38 @@
+{
+  "id": 359,
+  "name": "Absol",
+  "name_ja": "アブソル",
+  "name_zh": "阿勃梭鲁",
+  "genus": "Disaster Pokémon",
+  "types": [
+    "Dark"
+  ],
+  "abilities": [
+    "Pressure",
+    "Super Luck"
+  ],
+  "hidden_ability": "Justified",
+  "height": 1.2,
+  "weight": 47.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 130,
+    "Defense": 60,
+    "Special Attack": 75,
+    "Special Defense": 60,
+    "Speed": 75
+  },
+  "base_experience": 163,
+  "flavor_text": "Every time ABSOL appears before people, it is followed by a disaster such as an earthquake or a tidal wave. As a result, it came to be known as the disaster POKéMON.",
+  "flavor_text_ja": "災害を　予感する。 危険を　知らせる　ときだけ 人前に　現れるという。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/185/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/359.png",
+  "image_path": "pokemon_data\\images\\0359_absol.png"
+}

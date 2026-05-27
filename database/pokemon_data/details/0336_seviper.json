@@ -1,0 +1,37 @@
+{
+  "id": 336,
+  "name": "Seviper",
+  "name_ja": "ハブネーク",
+  "name_zh": "饭匙蛇",
+  "genus": "Fang Snake Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Shed Skin"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 2.7,
+  "weight": 52.5,
+  "base_stats": {
+    "Hp": 73,
+    "Attack": 100,
+    "Defense": 60,
+    "Special Attack": 100,
+    "Special Defense": 60,
+    "Speed": 65
+  },
+  "base_experience": 160,
+  "flavor_text": "SEVIPER shares a generations-long feud with ZANGOOSE. The scars on its body are evidence of vicious battles. This POKéMON attacks using its sword- edged tail.",
+  "flavor_text_ja": "猛毒が　染み出している 鋭い　切れ味の　尻尾で 素早い　ザングースに　立ち向かう。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "squiggle",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/170/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/336.png",
+  "image_path": "pokemon_data\\images\\0336_seviper.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 130,
+  "name": "Gyarados",
+  "name_ja": "ギャラドス",
+  "name_zh": "暴鲤龙",
+  "genus": "Atrocious Pokémon",
+  "types": [
+    "Water",
+    "Flying"
+  ],
+  "abilities": [
+    "Intimidate"
+  ],
+  "hidden_ability": "Moxie",
+  "height": 6.5,
+  "weight": 235.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 125,
+    "Defense": 79,
+    "Special Attack": 60,
+    "Special Defense": 100,
+    "Speed": 81
+  },
+  "base_experience": 189,
+  "flavor_text": "Once it begins to rampage, a GYARADOS will burn everything down, even in a harsh storm.",
+  "flavor_text_ja": "争いの　起こった　村を 焼きつくしたという　記録が 古文書に　残されている。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "squiggle",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/64/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png",
+  "image_path": "pokemon_data\\images\\0130_gyarados.png"
+}

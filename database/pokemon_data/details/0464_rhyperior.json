@@ -1,0 +1,39 @@
+{
+  "id": 464,
+  "name": "Rhyperior",
+  "name_ja": "ドサイドン",
+  "name_zh": "超甲狂犀",
+  "genus": "Drill Pokémon",
+  "types": [
+    "Ground",
+    "Rock"
+  ],
+  "abilities": [
+    "Lightning Rod",
+    "Solid Rock"
+  ],
+  "hidden_ability": "Reckless",
+  "height": 2.4,
+  "weight": 282.8,
+  "base_stats": {
+    "Hp": 115,
+    "Attack": 140,
+    "Defense": 130,
+    "Special Attack": 55,
+    "Special Defense": 55,
+    "Speed": 40
+  },
+  "base_experience": 241,
+  "flavor_text": "It puts rocks in holes in its palms and uses its muscles to shoot them. GEODUDE are shot at rare times.",
+  "flavor_text_ja": "手のひらの　穴から　イシツブテを 発射。全身の　プロテクターは 火山の　噴火にも　耐えられる。",
+  "generation": "GEN IV",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/50/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/464.png",
+  "image_path": "pokemon_data\\images\\0464_rhyperior.png"
+}

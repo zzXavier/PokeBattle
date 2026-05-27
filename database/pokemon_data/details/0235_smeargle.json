@@ -1,0 +1,38 @@
+{
+  "id": 235,
+  "name": "Smeargle",
+  "name_ja": "ドーブル",
+  "name_zh": "图图犬",
+  "genus": "Painter Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Own Tempo",
+    "Technician"
+  ],
+  "hidden_ability": "Moody",
+  "height": 1.2,
+  "weight": 58.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 20,
+    "Defense": 35,
+    "Special Attack": 20,
+    "Special Defense": 45,
+    "Speed": 75
+  },
+  "base_experience": 88,
+  "flavor_text": "A special fluid oozes from the tip of its tail. It paints the fluid everywhere to mark its territory.",
+  "flavor_text_ja": "尻尾を　筆のように　使って 縄張りを　マークで　描く。 その　種類は　５０００以上。",
+  "generation": "GEN II",
+  "color": "white",
+  "shape": "upright",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/121/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/235.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/235.png",
+  "image_path": "pokemon_data\\images\\0235_smeargle.png"
+}

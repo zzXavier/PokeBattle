@@ -1,0 +1,38 @@
+{
+  "id": 461,
+  "name": "Weavile",
+  "name_ja": "マニューラ",
+  "name_zh": "玛狃拉",
+  "genus": "Sharp Claw Pokémon",
+  "types": [
+    "Dark",
+    "Ice"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Pickpocket",
+  "height": 1.1,
+  "weight": 34.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 120,
+    "Defense": 65,
+    "Special Attack": 45,
+    "Special Defense": 85,
+    "Speed": 125
+  },
+  "base_experience": 179,
+  "flavor_text": "They live in cold regions, forming groups of four or five that hunt prey with impressive coordination.",
+  "flavor_text_ja": "雪の　多い　地方に　生息。 樹木に　ツメで　サインを　描き 仲間に　合図を　送る。",
+  "generation": "GEN IV",
+  "color": "black",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/109/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/461.png",
+  "image_path": "pokemon_data\\images\\0461_weavile.png"
+}

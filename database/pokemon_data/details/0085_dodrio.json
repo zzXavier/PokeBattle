@@ -1,0 +1,39 @@
+{
+  "id": 85,
+  "name": "Dodrio",
+  "name_ja": "ドードリオ",
+  "name_zh": "嘟嘟利",
+  "genus": "Triple Bird Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Run Away",
+    "Early Bird"
+  ],
+  "hidden_ability": "Tangled Feet",
+  "height": 1.8,
+  "weight": 85.2,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 110,
+    "Defense": 70,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 110
+  },
+  "base_experience": 165,
+  "flavor_text": "Uses its three brains to execute complex plans. While two heads sleep, one head stays awake.",
+  "flavor_text_ja": "３つの　頭が　見ている前で わずかでも　すきを　見せると クチバシで　激しく　つつかれる。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "legs",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/36/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png",
+  "image_path": "pokemon_data\\images\\0085_dodrio.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 406,
+  "name": "Budew",
+  "name_ja": "スボミー",
+  "name_zh": "含羞苞",
+  "genus": "Bud Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Natural Cure",
+    "Poison Point"
+  ],
+  "hidden_ability": "Leaf Guard",
+  "height": 0.2,
+  "weight": 1.2,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 30,
+    "Defense": 35,
+    "Special Attack": 50,
+    "Special Defense": 70,
+    "Speed": 55
+  },
+  "base_experience": 56,
+  "flavor_text": "Over the winter, it closes its bud and endures the cold. In spring, the bud opens and releases pollen.",
+  "flavor_text_ja": "暖かい　日差しを　浴びると つぼみが　開き　花粉を　飛ばす。 きれいな　水の　近くが　住処。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/158/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/406.png",
+  "image_path": "pokemon_data\\images\\0406_budew.png"
+}

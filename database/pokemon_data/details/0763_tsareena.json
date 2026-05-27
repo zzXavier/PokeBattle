@@ -1,0 +1,38 @@
+{
+  "id": 763,
+  "name": "Tsareena",
+  "name_ja": "アマージョ",
+  "name_zh": "甜冷美后",
+  "genus": "Fruit Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Leaf Guard",
+    "Queenly Majesty"
+  ],
+  "hidden_ability": "Sweet Veil",
+  "height": 1.2,
+  "weight": 21.4,
+  "base_stats": {
+    "Hp": 72,
+    "Attack": 120,
+    "Defense": 98,
+    "Special Attack": 50,
+    "Special Defense": 98,
+    "Speed": 72
+  },
+  "base_experience": 230,
+  "flavor_text": "Its long, striking legs aren’t just for show but to be used to kick with skill. In victory, it shows off by kicking the defeated, laughing boisterously.",
+  "flavor_text_ja": "脚を　活かした　蹴りが　得意。 倒した　相手を　足蹴に　して 高笑いで　勝利を　アピール。",
+  "generation": "GEN VII",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/392/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/763.png",
+  "image_path": "pokemon_data\\images\\0763_tsareena.png"
+}

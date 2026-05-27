@@ -1,0 +1,37 @@
+{
+  "id": 729,
+  "name": "Brionne",
+  "name_ja": "オシャマリ",
+  "name_zh": "花漾海狮",
+  "genus": "Pop Star Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Liquid Voice",
+  "height": 0.6,
+  "weight": 17.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 69,
+    "Defense": 69,
+    "Special Attack": 91,
+    "Special Defense": 81,
+    "Speed": 50
+  },
+  "base_experience": 147,
+  "flavor_text": "A skillful dancer, it creates a sequence of water balloons as it dances, and briskly bombards its enemies.",
+  "flavor_text_ja": "ダンスが　得意で　踊りながら 次々に　水の　バルーンを 作りだし　敵に　ぶつけるぞ。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/376/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/729.png",
+  "image_path": "pokemon_data\\images\\0729_brionne.png"
+}

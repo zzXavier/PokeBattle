@@ -1,0 +1,39 @@
+{
+  "id": 733,
+  "name": "Toucannon",
+  "name_ja": "ドデカバシ",
+  "name_zh": "铳嘴大鸟",
+  "genus": "Cannon Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Skill Link"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 1.1,
+  "weight": 26.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 120,
+    "Defense": 75,
+    "Special Attack": 75,
+    "Special Defense": 75,
+    "Speed": 60
+  },
+  "base_experience": 218,
+  "flavor_text": "When it battles, its beak heats up. The temperature can easily exceed 212 degrees Fahrenheit, causing severe burns when it hits.",
+  "flavor_text_ja": "クチバシを　発熱させ　戦う。 その温度は　１００度を　優に　超え 突かれるだけで　大火傷。",
+  "generation": "GEN VII",
+  "color": "black",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/377/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/733.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/733.png",
+  "image_path": "pokemon_data\\images\\0733_toucannon.png"
+}

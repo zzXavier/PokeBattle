@@ -1,0 +1,37 @@
+{
+  "id": 693,
+  "name": "Clawitzer",
+  "name_ja": "ブロスター",
+  "name_zh": "钢炮臂虾",
+  "genus": "Howitzer Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Mega Launcher"
+  ],
+  "hidden_ability": "",
+  "height": 1.3,
+  "weight": 35.3,
+  "base_stats": {
+    "Hp": 71,
+    "Attack": 73,
+    "Defense": 88,
+    "Special Attack": 120,
+    "Special Defense": 89,
+    "Speed": 59
+  },
+  "base_experience": 100,
+  "flavor_text": "Their enormous claws launch cannonballs of water powerful enough to pierce tanker hulls.",
+  "flavor_text_ja": "水の　砲弾を　発射する 巨大な　腕を　持つ。 タンカーの　船体を　撃ち抜くぞ。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/355/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/693.png",
+  "image_path": "pokemon_data\\images\\0693_clawitzer.png"
+}

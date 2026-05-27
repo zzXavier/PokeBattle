@@ -1,0 +1,37 @@
+{
+  "id": 433,
+  "name": "Chingling",
+  "name_ja": "リーシャン",
+  "name_zh": "铃铛响",
+  "genus": "Bell Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.2,
+  "weight": 0.6,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 30,
+    "Defense": 50,
+    "Special Attack": 65,
+    "Special Defense": 50,
+    "Speed": 45
+  },
+  "base_experience": 57,
+  "flavor_text": "It emits cries by agitating an orb at the back of its throat. It moves with flouncing hops.",
+  "flavor_text_ja": "跳ねるたびに　リリンと　音を　出す。 高い　周波数の　鳴き声で 相手の　耳を　聞こえなくする。",
+  "generation": "GEN IV",
+  "color": "yellow",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/184/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/433.png",
+  "image_path": "pokemon_data\\images\\0433_chingling.png"
+}

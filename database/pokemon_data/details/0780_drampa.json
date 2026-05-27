@@ -1,0 +1,39 @@
+{
+  "id": 780,
+  "name": "Drampa",
+  "name_ja": "ジジーロン",
+  "name_zh": "老翁龙",
+  "genus": "Placid Pokémon",
+  "types": [
+    "Normal",
+    "Dragon"
+  ],
+  "abilities": [
+    "Berserk",
+    "Sap Sipper"
+  ],
+  "hidden_ability": "Cloud Nine",
+  "height": 3.0,
+  "weight": 185.0,
+  "base_stats": {
+    "Hp": 78,
+    "Attack": 60,
+    "Defense": 85,
+    "Special Attack": 135,
+    "Special Defense": 91,
+    "Speed": 36
+  },
+  "base_experience": 170,
+  "flavor_text": "It has a compassionate personality, but if it is angered, it completely destroys its surroundings with its intense breath.",
+  "flavor_text_ja": "心優しい　性質。　だが 一度　怒りに　かられると　激しい 息吹で　あたりを　破壊　し尽くす。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/406/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/780.png",
+  "image_path": "pokemon_data\\images\\0780_drampa.png"
+}

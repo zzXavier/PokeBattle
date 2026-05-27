@@ -1,0 +1,37 @@
+{
+  "id": 368,
+  "name": "Gorebyss",
+  "name_ja": "サクラビス",
+  "name_zh": "樱花鱼",
+  "genus": "South Sea Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim"
+  ],
+  "hidden_ability": "Hydration",
+  "height": 1.8,
+  "weight": 22.6,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 84,
+    "Defense": 105,
+    "Special Attack": 114,
+    "Special Defense": 75,
+    "Speed": 52
+  },
+  "base_experience": 170,
+  "flavor_text": "GOREBYSS lives in the southern seas at extreme depths. Its body is built to withstand the enormous pressure of water at incredible depths. Because of this, this POKéMON’s body is unharmed by ordinary attacks.",
+  "flavor_text_ja": "海の　底で　暮らしているが 春になると　体の　ピンク色が なぜか　鮮やかに　色づく。",
+  "generation": "GEN III",
+  "color": "pink",
+  "shape": "squiggle",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/188/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/368.png",
+  "image_path": "pokemon_data\\images\\0368_gorebyss.png"
+}

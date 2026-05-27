@@ -1,0 +1,38 @@
+{
+  "id": 250,
+  "name": "Ho-oh",
+  "name_ja": "ホウオウ",
+  "name_zh": "凤王",
+  "genus": "Rainbow Pokémon",
+  "types": [
+    "Fire",
+    "Flying"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 3.8,
+  "weight": 199.0,
+  "base_stats": {
+    "Hp": 106,
+    "Attack": 130,
+    "Defense": 90,
+    "Special Attack": 110,
+    "Special Defense": 154,
+    "Speed": 90
+  },
+  "base_experience": 306,
+  "flavor_text": "Legends claim this POKéMON flies the world's skies con­ tinuously on its magnificent seven- colored wings.",
+  "flavor_text_ja": "体は　七色に　輝き 飛んだあとは　虹が　できると 神話に　残されている　ポケモン。",
+  "generation": "GEN II",
+  "color": "red",
+  "shape": "wings",
+  "habitat": "rare",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/128/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/250.png",
+  "image_path": "pokemon_data\\images\\0250_ho-oh.png"
+}

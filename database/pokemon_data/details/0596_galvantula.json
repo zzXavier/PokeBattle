@@ -1,0 +1,39 @@
+{
+  "id": 596,
+  "name": "Galvantula",
+  "name_ja": "デンチュラ",
+  "name_zh": "电蜘蛛",
+  "genus": "EleSpider Pokémon",
+  "types": [
+    "Bug",
+    "Electric"
+  ],
+  "abilities": [
+    "Compound Eyes",
+    "Unnerve"
+  ],
+  "hidden_ability": "Swarm",
+  "height": 0.8,
+  "weight": 14.3,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 77,
+    "Defense": 60,
+    "Special Attack": 97,
+    "Special Defense": 60,
+    "Speed": 108
+  },
+  "base_experience": 165,
+  "flavor_text": "When attacked, they create an electric barrier by spitting out many electrically charged threads.",
+  "flavor_text_ja": "電気を　帯びた　糸で　ワナを 仕掛ける。感電して　動けない　獲物を ゆっくりと　いただくのだ。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/303/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/596.png",
+  "image_path": "pokemon_data\\images\\0596_galvantula.png"
+}

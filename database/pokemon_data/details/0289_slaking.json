@@ -1,0 +1,37 @@
+{
+  "id": 289,
+  "name": "Slaking",
+  "name_ja": "ケッキング",
+  "name_zh": "请假王",
+  "genus": "Lazy Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Truant"
+  ],
+  "hidden_ability": "",
+  "height": 2.0,
+  "weight": 130.5,
+  "base_stats": {
+    "Hp": 150,
+    "Attack": 160,
+    "Defense": 100,
+    "Special Attack": 95,
+    "Special Defense": 65,
+    "Speed": 100
+  },
+  "base_experience": 252,
+  "flavor_text": "SLAKING spends all day lying down and lolling about. It eats grass growing within its reach. If it eats all the grass it can reach, this POKéMON reluctantly moves to another spot.",
+  "flavor_text_ja": "世界一　ぐうたらな　ポケモン。 手が　届く　範囲の　エサを 食べつくすと　居場所を　替える。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/143/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/289.png",
+  "image_path": "pokemon_data\\images\\0289_slaking.png"
+}

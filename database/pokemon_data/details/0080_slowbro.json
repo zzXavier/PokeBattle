@@ -1,0 +1,39 @@
+{
+  "id": 80,
+  "name": "Slowbro",
+  "name_ja": "ヤドラン",
+  "name_zh": "呆壳兽",
+  "genus": "Hermit Crab Pokémon",
+  "types": [
+    "Water",
+    "Psychic"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 1.6,
+  "weight": 78.5,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 75,
+    "Defense": 110,
+    "Special Attack": 100,
+    "Special Defense": 80,
+    "Speed": 30
+  },
+  "base_experience": 172,
+  "flavor_text": "The SHELLDER that is latched onto SLOWPOKE's tail is said to feed on the host's left over scraps.",
+  "flavor_text_ja": "くっついている　シェルダーは 尻尾から　にじみ出る　うま味が 欲しくて　ずっと　離れない。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/33/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png",
+  "image_path": "pokemon_data\\images\\0080_slowbro.png"
+}

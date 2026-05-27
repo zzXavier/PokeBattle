@@ -1,0 +1,39 @@
+{
+  "id": 527,
+  "name": "Woobat",
+  "name_ja": "コロモリ",
+  "name_zh": "滚滚蝙蝠",
+  "genus": "Bat Pokémon",
+  "types": [
+    "Psychic",
+    "Flying"
+  ],
+  "abilities": [
+    "Unaware",
+    "Klutz"
+  ],
+  "hidden_ability": "Simple",
+  "height": 0.4,
+  "weight": 2.1,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 45,
+    "Defense": 43,
+    "Special Attack": 55,
+    "Special Defense": 43,
+    "Speed": 72
+  },
+  "base_experience": 65,
+  "flavor_text": "Its habitat is dark forests and caves. It emits ultrasonic waves from its nose to learn about its surroundings.",
+  "flavor_text_ja": "暗い　森や　洞穴で　暮らす。 鼻の　穴から　超音波を　出して あたりの　様子を　探る。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/269/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/527.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/527.png",
+  "image_path": "pokemon_data\\images\\0527_woobat.png"
+}

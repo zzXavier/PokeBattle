@@ -1,0 +1,38 @@
+{
+  "id": 55,
+  "name": "Golduck",
+  "name_ja": "ゴルダック",
+  "name_zh": "哥达鸭",
+  "genus": "Duck Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Damp",
+    "Cloud Nine"
+  ],
+  "hidden_ability": "Swift Swim",
+  "height": 1.7,
+  "weight": 76.6,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 82,
+    "Defense": 78,
+    "Special Attack": 95,
+    "Special Defense": 80,
+    "Speed": 85
+  },
+  "base_experience": 175,
+  "flavor_text": "Often seen swim­ ming elegantly by lake shores. It is often mistaken for the Japanese monster, Kappa.",
+  "flavor_text_ja": "夕暮れ　水辺に　姿をみせる。 額が　あやしく　光るとき 神通力を　使いこなすという。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/23/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/55.png",
+  "image_path": "pokemon_data\\images\\0055_golduck.png"
+}

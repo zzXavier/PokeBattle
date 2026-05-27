@@ -1,0 +1,39 @@
+{
+  "id": 274,
+  "name": "Nuzleaf",
+  "name_ja": "コノハナ",
+  "name_zh": "长鼻叶",
+  "genus": "Wily Pokémon",
+  "types": [
+    "Grass",
+    "Dark"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Early Bird"
+  ],
+  "hidden_ability": "Pickpocket",
+  "height": 1.0,
+  "weight": 28.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 70,
+    "Defense": 40,
+    "Special Attack": 60,
+    "Special Defense": 40,
+    "Speed": 60
+  },
+  "base_experience": 119,
+  "flavor_text": "NUZLEAF live in densely overgrown forests. They occasionally venture out of the forest to startle people. This POKéMON dislikes having its long nose pinched.",
+  "flavor_text_ja": "コノハナが　奏でる　草笛の　音色は 人を　不安にさせる。 森の　奥に　住んでいる。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/137/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/274.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/274.png",
+  "image_path": "pokemon_data\\images\\0274_nuzleaf.png"
+}

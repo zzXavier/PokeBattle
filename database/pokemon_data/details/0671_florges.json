@@ -1,0 +1,37 @@
+{
+  "id": 671,
+  "name": "Florges",
+  "name_ja": "フラージェス",
+  "name_zh": "花洁夫人",
+  "genus": "Garden Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Flower Veil"
+  ],
+  "hidden_ability": "Symbiosis",
+  "height": 1.1,
+  "weight": 10.0,
+  "base_stats": {
+    "Hp": 78,
+    "Attack": 65,
+    "Defense": 68,
+    "Special Attack": 112,
+    "Special Defense": 154,
+    "Speed": 75
+  },
+  "base_experience": 248,
+  "flavor_text": "It claims exquisite flower gardens as its territory, and it obtains power from basking in the energy emitted by flowering plants.",
+  "flavor_text_ja": "テリトリーは　見事な　花園。 草花の　放つ　エネルギーを　浴びて 自分の　パワーにするのだ。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/344/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/671.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/671.png",
+  "image_path": "pokemon_data\\images\\0671_florges.png"
+}

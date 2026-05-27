@@ -1,0 +1,37 @@
+{
+  "id": 202,
+  "name": "Wobbuffet",
+  "name_ja": "ソーナンス",
+  "name_zh": "果然翁",
+  "genus": "Patient Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Shadow Tag"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 1.3,
+  "weight": 28.5,
+  "base_stats": {
+    "Hp": 190,
+    "Attack": 33,
+    "Defense": 58,
+    "Special Attack": 33,
+    "Special Defense": 58,
+    "Speed": 33
+  },
+  "base_experience": 142,
+  "flavor_text": "It hates light and shock. If attack­ ed, it inflates its body to pump up its counter­ strike.",
+  "flavor_text_ja": "光や　ショックを　嫌う。 攻撃されると　体が　ふくらみ 反撃が　強力に　なる。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "blob",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/100/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/202.png",
+  "image_path": "pokemon_data\\images\\0202_wobbuffet.png"
+}

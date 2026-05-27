@@ -1,0 +1,38 @@
+{
+  "id": 392,
+  "name": "Infernape",
+  "name_ja": "ゴウカザル",
+  "name_zh": "烈焰猴",
+  "genus": "Flame Pokémon",
+  "types": [
+    "Fire",
+    "Fighting"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Iron Fist",
+  "height": 1.2,
+  "weight": 55.0,
+  "base_stats": {
+    "Hp": 76,
+    "Attack": 104,
+    "Defense": 71,
+    "Special Attack": 104,
+    "Special Defense": 71,
+    "Speed": 108
+  },
+  "base_experience": 240,
+  "flavor_text": "It uses a special kind of martial arts involving all its limbs. Its fire never goes out.",
+  "flavor_text_ja": "頭で　燃える　炎の　ように 激しい　性格の　ポケモン。 素早さでは　だれにも　負けない。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/204/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/392.png",
+  "image_path": "pokemon_data\\images\\0392_infernape.png"
+}

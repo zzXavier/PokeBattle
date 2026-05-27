@@ -1,0 +1,37 @@
+{
+  "id": 766,
+  "name": "Passimian",
+  "name_ja": "ナゲツケサル",
+  "name_zh": "投掷猴",
+  "genus": "Teamwork Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Receiver"
+  ],
+  "hidden_ability": "Defiant",
+  "height": 2.0,
+  "weight": 82.8,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 120,
+    "Defense": 90,
+    "Special Attack": 40,
+    "Special Defense": 60,
+    "Speed": 80
+  },
+  "base_experience": 172,
+  "flavor_text": "They form groups of roughly 20 individuals. Their mutual bond is remarkable—they will never let down a comrade.",
+  "flavor_text_ja": "２０匹前後の　グループを　つくる。 その結束は　非常に　固く 絶対　仲間を　見捨てない。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/395/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/766.png",
+  "image_path": "pokemon_data\\images\\0766_passimian.png"
+}

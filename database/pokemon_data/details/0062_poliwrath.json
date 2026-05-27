@@ -1,0 +1,39 @@
+{
+  "id": 62,
+  "name": "Poliwrath",
+  "name_ja": "ニョロボン",
+  "name_zh": "蚊香泳士",
+  "genus": "Tadpole Pokémon",
+  "types": [
+    "Water",
+    "Fighting"
+  ],
+  "abilities": [
+    "Water Absorb",
+    "Damp"
+  ],
+  "hidden_ability": "Swift Swim",
+  "height": 1.3,
+  "weight": 54.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 95,
+    "Defense": 95,
+    "Special Attack": 70,
+    "Special Defense": 90,
+    "Speed": 70
+  },
+  "base_experience": 230,
+  "flavor_text": "An adept swimmer at both the front crawl and breast stroke. Easily overtakes the best human swimmers.",
+  "flavor_text_ja": "強靭な　筋肉を　持つ。 太平洋を　休むことなく 泳ぎ続けることが　できるのだ。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/26/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/62.png",
+  "image_path": "pokemon_data\\images\\0062_poliwrath.png"
+}

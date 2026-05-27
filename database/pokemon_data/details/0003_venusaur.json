@@ -1,0 +1,38 @@
+{
+  "id": 3,
+  "name": "Venusaur",
+  "name_ja": "フシギバナ",
+  "name_zh": "妙蛙花",
+  "genus": "Seed Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Chlorophyll",
+  "height": 2.0,
+  "weight": 100.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 82,
+    "Defense": 83,
+    "Special Attack": 100,
+    "Special Defense": 100,
+    "Speed": 80
+  },
+  "base_experience": 236,
+  "flavor_text": "The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+  "flavor_text_ja": "大きな　花びらを　広げ 太陽の　光を　浴びていると 体に　元気が　みなぎっていく。",
+  "generation": "GEN I",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/1/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+  "image_path": "pokemon_data\\images\\0003_venusaur.png"
+}

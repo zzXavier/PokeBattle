@@ -1,0 +1,39 @@
+{
+  "id": 111,
+  "name": "Rhyhorn",
+  "name_ja": "サイホーン",
+  "name_zh": "独角犀牛",
+  "genus": "Spikes Pokémon",
+  "types": [
+    "Ground",
+    "Rock"
+  ],
+  "abilities": [
+    "Lightning Rod",
+    "Rock Head"
+  ],
+  "hidden_ability": "Reckless",
+  "height": 1.0,
+  "weight": 115.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 85,
+    "Defense": 95,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 25
+  },
+  "base_experience": 69,
+  "flavor_text": "A POKéMON with a one-track mind. Once it charges,  it won't stop running until it falls asleep.",
+  "flavor_text_ja": "頭は　悪いが　力が　強く 高層ビルも　体当たりで コナゴナに　粉砕する。",
+  "generation": "GEN I",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/50/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/111.png",
+  "image_path": "pokemon_data\\images\\0111_rhyhorn.png"
+}

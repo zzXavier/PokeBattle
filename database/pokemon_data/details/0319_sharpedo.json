@@ -1,0 +1,38 @@
+{
+  "id": 319,
+  "name": "Sharpedo",
+  "name_ja": "サメハダー",
+  "name_zh": "巨牙鲨",
+  "genus": "Brutal Pokémon",
+  "types": [
+    "Water",
+    "Dark"
+  ],
+  "abilities": [
+    "Rough Skin"
+  ],
+  "hidden_ability": "Speed Boost",
+  "height": 1.8,
+  "weight": 88.8,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 120,
+    "Defense": 40,
+    "Special Attack": 95,
+    "Special Defense": 40,
+    "Speed": 95
+  },
+  "base_experience": 161,
+  "flavor_text": "Nicknamed “the bully of the sea,” SHARPEDO is widely feared. Its cruel fangs grow back immediately if they snap off. Just one of these POKéMON can thoroughly tear apart a supertanker.",
+  "flavor_text_ja": "鉄板も　かみちぎる　キバを　持ち 泳ぐ　速度は　時速１２０キロ。 別名は　海のギャング。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/160/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/319.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/319.png",
+  "image_path": "pokemon_data\\images\\0319_sharpedo.png"
+}

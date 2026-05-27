@@ -1,0 +1,38 @@
+{
+  "id": 329,
+  "name": "Vibrava",
+  "name_ja": "ビブラーバ",
+  "name_zh": "超音波幼虫",
+  "genus": "Vibration Pokémon",
+  "types": [
+    "Ground",
+    "Dragon"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.1,
+  "weight": 15.3,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 70,
+    "Defense": 50,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 70
+  },
+  "base_experience": 119,
+  "flavor_text": "To make prey faint, VIBRAVA generates ultrasonic waves by vigorously making its two wings vibrate. This POKéMON’s ultrasonic waves are so powerful, they can bring on headaches in people.",
+  "flavor_text_ja": "２枚の　羽を　高速で 振動させて　出す　超音波は 激しい　頭痛を　ひきおこす。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "bug-wings",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/166/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/329.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/329.png",
+  "image_path": "pokemon_data\\images\\0329_vibrava.png"
+}

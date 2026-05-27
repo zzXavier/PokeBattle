@@ -1,0 +1,39 @@
+{
+  "id": 423,
+  "name": "Gastrodon",
+  "name_ja": "トリトドン",
+  "name_zh": "海兔兽",
+  "genus": "Sea Slug Pokémon",
+  "types": [
+    "Water",
+    "Ground"
+  ],
+  "abilities": [
+    "Sticky Hold",
+    "Storm Drain"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 0.9,
+  "weight": 29.9,
+  "base_stats": {
+    "Hp": 111,
+    "Attack": 83,
+    "Defense": 68,
+    "Special Attack": 92,
+    "Special Defense": 82,
+    "Speed": 39
+  },
+  "base_experience": 166,
+  "flavor_text": "It has a pliable body without any bones. If any part of its body is torn off, it grows right back.",
+  "flavor_text_ja": "天敵に　襲われたときは 紫色の　液体を 体から　出して　逃げる。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/218/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/423.png",
+  "image_path": "pokemon_data\\images\\0423_gastrodon.png"
+}

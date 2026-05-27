@@ -1,0 +1,38 @@
+{
+  "id": 52,
+  "name": "Meowth",
+  "name_ja": "ニャース",
+  "name_zh": "喵喵",
+  "genus": "Scratch Cat Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Pickup",
+    "Technician"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 0.4,
+  "weight": 4.2,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 45,
+    "Defense": 35,
+    "Special Attack": 40,
+    "Special Defense": 40,
+    "Speed": 90
+  },
+  "base_experience": 58,
+  "flavor_text": "It washes its face regularly to keep the coin on its forehead spotless. It doesn’t get along with Galarian Meowth.",
+  "flavor_text_ja": "夜中に　行動する　習性。 キラキラ　光るものを　見つけると 負けないくらい　瞳が　輝く。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/22/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png",
+  "image_path": "pokemon_data\\images\\0052_meowth.png"
+}

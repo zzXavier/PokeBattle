@@ -1,0 +1,39 @@
+{
+  "id": 194,
+  "name": "Wooper",
+  "name_ja": "ウパー",
+  "name_zh": "乌波",
+  "genus": "Water Fish Pokémon",
+  "types": [
+    "Water",
+    "Ground"
+  ],
+  "abilities": [
+    "Damp",
+    "Water Absorb"
+  ],
+  "hidden_ability": "Unaware",
+  "height": 0.4,
+  "weight": 8.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 45,
+    "Defense": 45,
+    "Special Attack": 25,
+    "Special Defense": 25,
+    "Speed": 15
+  },
+  "base_experience": 42,
+  "flavor_text": "This POKéMON lives in cold water. It will leave the water to search for food when it gets cold outside.",
+  "flavor_text_ja": "冷たい　水の中で　生活。 あたりが　涼しくなると　エサを 探しに　地上にも　現れる。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "legs",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/96/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/194.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/194.png",
+  "image_path": "pokemon_data\\images\\0194_wooper.png"
+}

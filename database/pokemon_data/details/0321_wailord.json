@@ -1,0 +1,38 @@
+{
+  "id": 321,
+  "name": "Wailord",
+  "name_ja": "ホエルオー",
+  "name_zh": "吼鲸王",
+  "genus": "Float Whale Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Water Veil",
+    "Oblivious"
+  ],
+  "hidden_ability": "Pressure",
+  "height": 14.5,
+  "weight": 398.0,
+  "base_stats": {
+    "Hp": 170,
+    "Attack": 90,
+    "Defense": 45,
+    "Special Attack": 90,
+    "Special Defense": 45,
+    "Speed": 60
+  },
+  "base_experience": 175,
+  "flavor_text": "WAILORD is the largest of all identified POKéMON up to now. This giant POKéMON swims languorously in the vast open sea, eating massive amounts of food at once with its enormous mouth.",
+  "flavor_text_ja": "大きな　体を　波の上で ジャンプさせ　衝撃を　生みだし 相手を　気絶　させることがある。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/161/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/321.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/321.png",
+  "image_path": "pokemon_data\\images\\0321_wailord.png"
+}

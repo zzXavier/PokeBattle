@@ -1,0 +1,39 @@
+{
+  "id": 784,
+  "name": "Kommo-o",
+  "name_ja": "ジャラランガ",
+  "name_zh": "杖尾鳞甲龙",
+  "genus": "Scaly Pokémon",
+  "types": [
+    "Dragon",
+    "Fighting"
+  ],
+  "abilities": [
+    "Bulletproof",
+    "Soundproof"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 1.6,
+  "weight": 78.2,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 110,
+    "Defense": 125,
+    "Special Attack": 100,
+    "Special Defense": 105,
+    "Speed": 85
+  },
+  "base_experience": 270,
+  "flavor_text": "When it spots enemies, it threatens them by jingling the scales on its tail. Weak opponents will crack and flee in panic.",
+  "flavor_text_ja": "敵を　見ると　尻尾の　ウロコを ジャラジャラ　鳴らして　いかく。 弱い者は　あわてて　逃げ出す。",
+  "generation": "GEN VII",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/408/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/784.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/784.png",
+  "image_path": "pokemon_data\\images\\0784_kommo-o.png"
+}

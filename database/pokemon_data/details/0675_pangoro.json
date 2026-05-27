@@ -1,0 +1,39 @@
+{
+  "id": 675,
+  "name": "Pangoro",
+  "name_ja": "ゴロンダ",
+  "name_zh": "霸道熊猫",
+  "genus": "Daunting Pokémon",
+  "types": [
+    "Fighting",
+    "Dark"
+  ],
+  "abilities": [
+    "Iron Fist",
+    "Mold Breaker"
+  ],
+  "hidden_ability": "Scrappy",
+  "height": 2.1,
+  "weight": 136.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 124,
+    "Defense": 78,
+    "Special Attack": 69,
+    "Special Defense": 71,
+    "Speed": 58
+  },
+  "base_experience": 173,
+  "flavor_text": "Although it possesses a violent temperament, it won’t put up with bullying. It uses the leaf in its mouth to sense the movements of its enemies.",
+  "flavor_text_ja": "気性が　荒く　ケンカっ早いが 弱いものいじめは　許さない。 葉っぱで　敵の　動きを　読む。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/346/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/675.png",
+  "image_path": "pokemon_data\\images\\0675_pangoro.png"
+}

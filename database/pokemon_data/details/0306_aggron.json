@@ -1,0 +1,39 @@
+{
+  "id": 306,
+  "name": "Aggron",
+  "name_ja": "ボスゴドラ",
+  "name_zh": "波士可多拉",
+  "genus": "Iron Armor Pokémon",
+  "types": [
+    "Steel",
+    "Rock"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Rock Head"
+  ],
+  "hidden_ability": "Heavy Metal",
+  "height": 2.1,
+  "weight": 360.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 110,
+    "Defense": 180,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 50
+  },
+  "base_experience": 239,
+  "flavor_text": "AGGRON claims an entire mountain as its own territory. It mercilessly beats up anything that violates its environment. This POKéMON vigilantly patrols its territory at all times.",
+  "flavor_text_ja": "山を　まるごと　縄張りに　する。 傷が　多い　ボスゴドラほど 戦っているので　侮れない。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/151/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/306.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/306.png",
+  "image_path": "pokemon_data\\images\\0306_aggron.png"
+}

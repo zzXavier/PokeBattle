@@ -1,0 +1,38 @@
+{
+  "id": 332,
+  "name": "Cacturne",
+  "name_ja": "ノクタス",
+  "name_zh": "梦歌仙人掌",
+  "genus": "Scarecrow Pokémon",
+  "types": [
+    "Grass",
+    "Dark"
+  ],
+  "abilities": [
+    "Sand Veil"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 1.3,
+  "weight": 77.4,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 115,
+    "Defense": 60,
+    "Special Attack": 115,
+    "Special Defense": 60,
+    "Speed": 55
+  },
+  "base_experience": 166,
+  "flavor_text": "During the daytime, CACTURNE remains unmoving so that it does not lose any moisture to the harsh desert sun. This POKéMON becomes active at night when the temperature drops.",
+  "flavor_text_ja": "夜になると　活動を　はじめる。 砂漠の　暑さに　疲れ果てた 獲物を　見つけ出し　捕らえるのだ。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/167/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/332.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/332.png",
+  "image_path": "pokemon_data\\images\\0332_cacturne.png"
+}

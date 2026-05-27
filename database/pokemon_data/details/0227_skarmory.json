@@ -1,0 +1,39 @@
+{
+  "id": 227,
+  "name": "Skarmory",
+  "name_ja": "エアームド",
+  "name_zh": "盔甲鸟",
+  "genus": "Armor Bird Pokémon",
+  "types": [
+    "Steel",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Sturdy"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 1.7,
+  "weight": 50.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 80,
+    "Defense": 140,
+    "Special Attack": 40,
+    "Special Defense": 70,
+    "Speed": 70
+  },
+  "base_experience": 163,
+  "flavor_text": "Its sturdy wings look heavy, but they are actually hollow and light, allowing it to fly freely in the sky.",
+  "flavor_text_ja": "いばらの　中に　巣を作る。 トゲで　傷つきながら　育てられた ヒナの　羽は　硬くなる。",
+  "generation": "GEN II",
+  "color": "gray",
+  "shape": "wings",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/117/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/227.png",
+  "image_path": "pokemon_data\\images\\0227_skarmory.png"
+}

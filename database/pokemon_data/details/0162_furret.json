@@ -1,0 +1,38 @@
+{
+  "id": 162,
+  "name": "Furret",
+  "name_ja": "オオタチ",
+  "name_zh": "大尾立",
+  "genus": "Long Body Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Run Away",
+    "Keen Eye"
+  ],
+  "hidden_ability": "Frisk",
+  "height": 1.8,
+  "weight": 32.5,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 76,
+    "Defense": 64,
+    "Special Attack": 45,
+    "Special Defense": 55,
+    "Speed": 90
+  },
+  "base_experience": 145,
+  "flavor_text": "It makes a nest to suit its long and skinny body. The nest is impossible for other POKéMON to enter.",
+  "flavor_text_ja": "母親は　細長い　体で 子供を　包みこみ　眠らせる。 速い　動きで　敵を　追いこむ。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/82/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/162.png",
+  "image_path": "pokemon_data\\images\\0162_furret.png"
+}

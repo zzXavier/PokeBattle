@@ -1,0 +1,39 @@
+{
+  "id": 112,
+  "name": "Rhydon",
+  "name_ja": "サイドン",
+  "name_zh": "钻角犀兽",
+  "genus": "Drill Pokémon",
+  "types": [
+    "Ground",
+    "Rock"
+  ],
+  "abilities": [
+    "Lightning Rod",
+    "Rock Head"
+  ],
+  "hidden_ability": "Reckless",
+  "height": 1.9,
+  "weight": 120.0,
+  "base_stats": {
+    "Hp": 105,
+    "Attack": 130,
+    "Defense": 120,
+    "Special Attack": 45,
+    "Special Defense": 45,
+    "Speed": 40
+  },
+  "base_experience": 170,
+  "flavor_text": "Protected by an armor-like hide, it is capable of living in molten lava of 3,600 degrees.",
+  "flavor_text_ja": "全身を　よろいのような　皮膚で 守っている。２０００度の マグマの　中でも　生きられる。",
+  "generation": "GEN I",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/50/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/112.png",
+  "image_path": "pokemon_data\\images\\0112_rhydon.png"
+}

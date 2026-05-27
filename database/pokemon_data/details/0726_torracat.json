@@ -1,0 +1,37 @@
+{
+  "id": 726,
+  "name": "Torracat",
+  "name_ja": "ニャヒート",
+  "name_zh": "炎热喵",
+  "genus": "Fire Cat Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Intimidate",
+  "height": 0.7,
+  "weight": 25.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 85,
+    "Defense": 50,
+    "Special Attack": 80,
+    "Special Defense": 50,
+    "Speed": 90
+  },
+  "base_experience": 147,
+  "flavor_text": "At its throat, it bears a bell of fire. The bell rings brightly whenever this Pokémon spits fire.",
+  "flavor_text_ja": "首の　付け根に　炎の　鈴が ある。　炎が　噴きだすとき リンリンと　高い音が　鳴る。",
+  "generation": "GEN VII",
+  "color": "red",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/375/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/726.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/726.png",
+  "image_path": "pokemon_data\\images\\0726_torracat.png"
+}

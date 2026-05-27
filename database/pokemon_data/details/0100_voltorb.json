@@ -1,0 +1,38 @@
+{
+  "id": 100,
+  "name": "Voltorb",
+  "name_ja": "ビリリダマ",
+  "name_zh": "霹雳电球",
+  "genus": "Ball Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Soundproof",
+    "Static"
+  ],
+  "hidden_ability": "Aftermath",
+  "height": 0.5,
+  "weight": 10.4,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 30,
+    "Defense": 50,
+    "Special Attack": 55,
+    "Special Defense": 55,
+    "Speed": 100
+  },
+  "base_experience": 66,
+  "flavor_text": "Usually found in power plants. Easily mistaken for a POKé BALL, they have zapped many people.",
+  "flavor_text_ja": "モンスターボールが　売り出されたのと 同じ　時期に　発見された。 なにか　関係があると　いわれる。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "ball",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/44/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png",
+  "image_path": "pokemon_data\\images\\0100_voltorb.png"
+}

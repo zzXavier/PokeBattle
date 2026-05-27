@@ -1,0 +1,37 @@
+{
+  "id": 388,
+  "name": "Grotle",
+  "name_ja": "ハヤシガメ",
+  "name_zh": "树林龟",
+  "genus": "Grove Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Shell Armor",
+  "height": 1.1,
+  "weight": 97.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 89,
+    "Defense": 85,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 36
+  },
+  "base_experience": 142,
+  "flavor_text": "It knows where pure water wells up. It carries fellow Pokémon there on its back.",
+  "flavor_text_ja": "森の　中の　水辺で　暮らす。 昼間は　森の　外に　出て 甲羅の　木に　光を　当てる。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/203/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/388.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/388.png",
+  "image_path": "pokemon_data\\images\\0388_grotle.png"
+}

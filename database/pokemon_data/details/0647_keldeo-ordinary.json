@@ -1,0 +1,38 @@
+{
+  "id": 647,
+  "name": "Keldeo-ordinary",
+  "name_ja": "ケルディオ",
+  "name_zh": "凯路迪欧",
+  "genus": "Colt Pokémon",
+  "types": [
+    "Water",
+    "Fighting"
+  ],
+  "abilities": [
+    "Justified"
+  ],
+  "hidden_ability": "",
+  "height": 1.4,
+  "weight": 48.5,
+  "base_stats": {
+    "Hp": 91,
+    "Attack": 72,
+    "Defense": 90,
+    "Special Attack": 129,
+    "Special Defense": 90,
+    "Speed": 108
+  },
+  "base_experience": 261,
+  "flavor_text": "By blasting water from its hooves, it can glide across water. It excels at using leg moves while battling.",
+  "flavor_text_ja": "海や　川など　水面を　走り 世界中を　駆け巡る。 美しい　水辺に　現れる。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/334/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/647.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/647.png",
+  "image_path": "pokemon_data\\images\\0647_keldeo-ordinary.png"
+}

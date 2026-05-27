@@ -1,0 +1,37 @@
+{
+  "id": 412,
+  "name": "Burmy",
+  "name_ja": "ミノムッチ",
+  "name_zh": "结草儿",
+  "genus": "Bagworm Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Shed Skin"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 0.2,
+  "weight": 3.4,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 29,
+    "Defense": 45,
+    "Special Attack": 29,
+    "Special Defense": 45,
+    "Speed": 36
+  },
+  "base_experience": 45,
+  "flavor_text": "To shelter itself from cold, wintry winds, it covers itself with a cloak made of twigs and leaves.",
+  "flavor_text_ja": "冷たい　木枯らしを　防ぐため 小枝や　落ち葉を　材料に ミノを　作り　体を　覆う。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/213/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/412.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/412.png",
+  "image_path": "pokemon_data\\images\\0412_burmy.png"
+}

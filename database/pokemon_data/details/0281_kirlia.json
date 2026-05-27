@@ -1,0 +1,39 @@
+{
+  "id": 281,
+  "name": "Kirlia",
+  "name_ja": "キルリア",
+  "name_zh": "奇鲁莉安",
+  "genus": "Emotion Pokémon",
+  "types": [
+    "Psychic",
+    "Fairy"
+  ],
+  "abilities": [
+    "Synchronize",
+    "Trace"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 0.8,
+  "weight": 20.2,
+  "base_stats": {
+    "Hp": 38,
+    "Attack": 35,
+    "Defense": 35,
+    "Special Attack": 65,
+    "Special Defense": 55,
+    "Speed": 50
+  },
+  "base_experience": 97,
+  "flavor_text": "It is said that a KIRLIA that is exposed to the positive emotions of its TRAINER grows beautiful. This POKéMON controls psychokinetic powers with its highly developed brain.",
+  "flavor_text_ja": "トレーナーの　明るい　気持ちが サイコパワーの　源。楽しい 気分に　なると　クルクル　踊る。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/140/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/281.png",
+  "image_path": "pokemon_data\\images\\0281_kirlia.png"
+}

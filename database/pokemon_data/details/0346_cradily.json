@@ -1,0 +1,38 @@
+{
+  "id": 346,
+  "name": "Cradily",
+  "name_ja": "ユレイドル",
+  "name_zh": "摇篮百合",
+  "genus": "Barnacle Pokémon",
+  "types": [
+    "Rock",
+    "Grass"
+  ],
+  "abilities": [
+    "Suction Cups"
+  ],
+  "hidden_ability": "Storm Drain",
+  "height": 1.5,
+  "weight": 60.4,
+  "base_stats": {
+    "Hp": 86,
+    "Attack": 81,
+    "Defense": 97,
+    "Special Attack": 81,
+    "Special Defense": 107,
+    "Speed": 43
+  },
+  "base_experience": 173,
+  "flavor_text": "CRADILY roams around the ocean floor in search of food. This POKéMON freely extends its tree trunk-like neck and captures unwary prey using its eight tentacles.",
+  "flavor_text_ja": "暖かい　海の　浅瀬に　いる。 潮が　引くと　砂浜に　潜った 獲物を　掘り出して　食べる。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/176/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/346.png",
+  "image_path": "pokemon_data\\images\\0346_cradily.png"
+}

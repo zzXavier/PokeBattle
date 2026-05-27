@@ -1,0 +1,37 @@
+{
+  "id": 4,
+  "name": "Charmander",
+  "name_ja": "ヒトカゲ",
+  "name_zh": "小火龙",
+  "genus": "Lizard Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Solar Power",
+  "height": 0.6,
+  "weight": 8.5,
+  "base_stats": {
+    "Hp": 39,
+    "Attack": 52,
+    "Defense": 43,
+    "Special Attack": 60,
+    "Special Defense": 50,
+    "Speed": 65
+  },
+  "base_experience": 62,
+  "flavor_text": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+  "flavor_text_ja": "尻尾の　炎は ヒトカゲの　生命力の　証。 元気だと　さかんに　燃えさかる。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/2/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+  "image_path": "pokemon_data\\images\\0004_charmander.png"
+}

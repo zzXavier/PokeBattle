@@ -1,0 +1,39 @@
+{
+  "id": 286,
+  "name": "Breloom",
+  "name_ja": "キノガッサ",
+  "name_zh": "斗笠菇",
+  "genus": "Mushroom Pokémon",
+  "types": [
+    "Grass",
+    "Fighting"
+  ],
+  "abilities": [
+    "Effect Spore",
+    "Poison Heal"
+  ],
+  "hidden_ability": "Technician",
+  "height": 1.2,
+  "weight": 39.2,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 130,
+    "Defense": 80,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 70
+  },
+  "base_experience": 161,
+  "flavor_text": "BRELOOM closes in on its foe with light and sprightly footwork, then throws punches with its stretchy arms. This POKéMON’s fighting technique puts boxers to shame.",
+  "flavor_text_ja": "短い　腕は　パンチを　出すとき グーンと　伸びる。プロボクサー 顔負けの　テクニックを　持つ。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/142/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/286.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/286.png",
+  "image_path": "pokemon_data\\images\\0286_breloom.png"
+}

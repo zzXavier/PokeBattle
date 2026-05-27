@@ -1,0 +1,37 @@
+{
+  "id": 266,
+  "name": "Silcoon",
+  "name_ja": "カラサリス",
+  "name_zh": "甲壳茧",
+  "genus": "Cocoon Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Shed Skin"
+  ],
+  "hidden_ability": "",
+  "height": 0.6,
+  "weight": 10.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 35,
+    "Defense": 55,
+    "Special Attack": 25,
+    "Special Defense": 25,
+    "Speed": 15
+  },
+  "base_experience": 72,
+  "flavor_text": "SILCOON tethers itself to a tree branch using silk to keep from falling. There,  this POKéMON hangs quietly while it awaits evolution. It peers out of the silk cocoon through a small hole.",
+  "flavor_text_ja": "糸を　木の枝に　巻きつけている。 糸についた　雨水を　飲みながら 進化の　ときを　待っている。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "ball",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/135/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/266.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/266.png",
+  "image_path": "pokemon_data\\images\\0266_silcoon.png"
+}

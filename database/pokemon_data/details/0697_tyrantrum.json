@@ -1,0 +1,38 @@
+{
+  "id": 697,
+  "name": "Tyrantrum",
+  "name_ja": "ガチゴラス",
+  "name_zh": "怪颚龙",
+  "genus": "Despot Pokémon",
+  "types": [
+    "Rock",
+    "Dragon"
+  ],
+  "abilities": [
+    "Strong Jaw"
+  ],
+  "hidden_ability": "Rock Head",
+  "height": 2.5,
+  "weight": 270.0,
+  "base_stats": {
+    "Hp": 82,
+    "Attack": 121,
+    "Defense": 119,
+    "Special Attack": 69,
+    "Special Defense": 59,
+    "Speed": 71
+  },
+  "base_experience": 182,
+  "flavor_text": "Thanks to its gargantuan jaws, which could shred thick metal plates as if they were paper, it was invincible in the ancient world it once inhabited.",
+  "flavor_text_ja": "分厚い　鉄板を　紙のように かみちぎる　おおあごで　古代の 世界では　無敵を　誇った。",
+  "generation": "GEN VI",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/357/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/697.png",
+  "image_path": "pokemon_data\\images\\0697_tyrantrum.png"
+}

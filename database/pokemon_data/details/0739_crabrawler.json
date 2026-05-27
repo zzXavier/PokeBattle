@@ -1,0 +1,38 @@
+{
+  "id": 739,
+  "name": "Crabrawler",
+  "name_ja": "マケンカニ",
+  "name_zh": "好胜蟹",
+  "genus": "Boxing Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Iron Fist"
+  ],
+  "hidden_ability": "Anger Point",
+  "height": 0.6,
+  "weight": 7.0,
+  "base_stats": {
+    "Hp": 47,
+    "Attack": 82,
+    "Defense": 57,
+    "Special Attack": 42,
+    "Special Defense": 47,
+    "Speed": 63
+  },
+  "base_experience": 68,
+  "flavor_text": "While guarding its weak points with its pincers, it looks for an opening and unleashes punches. When it loses, it foams at the mouth and faints.",
+  "flavor_text_ja": "ハサミで　弱点を　ガードしつつ 隙を　うかがい　パンチを　放つ。 負けたほうは　泡を　ふいて　ダウン。",
+  "generation": "GEN VII",
+  "color": "purple",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/380/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/739.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/739.png",
+  "image_path": "pokemon_data\\images\\0739_crabrawler.png"
+}

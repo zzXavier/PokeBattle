@@ -1,0 +1,38 @@
+{
+  "id": 353,
+  "name": "Shuppet",
+  "name_ja": "カゲボウズ",
+  "name_zh": "怨影娃娃",
+  "genus": "Puppet Pokémon",
+  "types": [
+    "Ghost"
+  ],
+  "abilities": [
+    "Insomnia",
+    "Frisk"
+  ],
+  "hidden_ability": "Cursed Body",
+  "height": 0.6,
+  "weight": 2.3,
+  "base_stats": {
+    "Hp": 44,
+    "Attack": 75,
+    "Defense": 35,
+    "Special Attack": 63,
+    "Special Defense": 33,
+    "Speed": 45
+  },
+  "base_experience": 59,
+  "flavor_text": "SHUPPET is attracted by feelings of jealousy and vindictiveness. If someone develops strong feelings of vengeance, this POKéMON will appear in a swarm and line up beneath the eaves of that person’s home.",
+  "flavor_text_ja": "頭の　ツノで　恨みや　ねたみの 感情を　食べると　言われる。 真夜中　活発に　活動する。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "ball",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/181/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/353.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/353.png",
+  "image_path": "pokemon_data\\images\\0353_shuppet.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 451,
+  "name": "Skorupi",
+  "name_ja": "スコルピ",
+  "name_zh": "钳尾蝎",
+  "genus": "Scorpion Pokémon",
+  "types": [
+    "Poison",
+    "Bug"
+  ],
+  "abilities": [
+    "Battle Armor",
+    "Sniper"
+  ],
+  "hidden_ability": "Keen Eye",
+  "height": 0.8,
+  "weight": 12.0,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 50,
+    "Defense": 90,
+    "Special Attack": 30,
+    "Special Defense": 55,
+    "Speed": 65
+  },
+  "base_experience": 66,
+  "flavor_text": "It grips prey with its tail claws and injects poison. It tenaciously hangs on until the poison takes.",
+  "flavor_text_ja": "尻尾の　ツメで　獲物を　挟み 毒を　送りこむ。毒が　効くまで 絶対に　放さない　執念。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/234/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/451.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/451.png",
+  "image_path": "pokemon_data\\images\\0451_skorupi.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 564,
+  "name": "Tirtouga",
+  "name_ja": "プロトーガ",
+  "name_zh": "原盖海龟",
+  "genus": "Prototurtle Pokémon",
+  "types": [
+    "Water",
+    "Rock"
+  ],
+  "abilities": [
+    "Solid Rock",
+    "Sturdy"
+  ],
+  "hidden_ability": "Swift Swim",
+  "height": 0.7,
+  "weight": 16.5,
+  "base_stats": {
+    "Hp": 54,
+    "Attack": 78,
+    "Defense": 103,
+    "Special Attack": 53,
+    "Special Defense": 45,
+    "Speed": 22
+  },
+  "base_experience": 71,
+  "flavor_text": "Restored from a fossil, this Pokémon can dive to depths beyond half a mile.",
+  "flavor_text_ja": "およそ　１億年前の　海を 泳いでいた。陸地へ　上がって 獲物に　襲いかかる　こともある。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/288/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/564.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/564.png",
+  "image_path": "pokemon_data\\images\\0564_tirtouga.png"
+}

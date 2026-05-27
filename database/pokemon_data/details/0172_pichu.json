@@ -1,0 +1,37 @@
+{
+  "id": 172,
+  "name": "Pichu",
+  "name_ja": "ピチュー",
+  "name_zh": "皮丘",
+  "genus": "Tiny Mouse Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static"
+  ],
+  "hidden_ability": "Lightning Rod",
+  "height": 0.3,
+  "weight": 2.0,
+  "base_stats": {
+    "Hp": 20,
+    "Attack": 40,
+    "Defense": 15,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 60
+  },
+  "base_experience": 41,
+  "flavor_text": "It is not yet skilled at storing electricity. It may send out a jolt if amused or startled.",
+  "flavor_text_ja": "仲間と　尻尾の　先を　あわせて 火花を　飛ばす　遊びをする。 度胸試しを　しているらしい。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/10/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/172.png",
+  "image_path": "pokemon_data\\images\\0172_pichu.png"
+}

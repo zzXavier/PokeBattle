@@ -1,0 +1,37 @@
+{
+  "id": 239,
+  "name": "Elekid",
+  "name_ja": "エレキッド",
+  "name_zh": "电击怪",
+  "genus": "Electric Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static"
+  ],
+  "hidden_ability": "Vital Spirit",
+  "height": 0.6,
+  "weight": 23.5,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 63,
+    "Defense": 37,
+    "Special Attack": 65,
+    "Special Defense": 55,
+    "Speed": 95
+  },
+  "base_experience": 72,
+  "flavor_text": "It rotates its arms to generate electricity, but it tires easily, so it charges up only a little bit.",
+  "flavor_text_ja": "両腕を　ぐるぐる　振り回して 電気を　発生させる。しかし 作った　電気は　ためておけない。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "humanoid",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/60/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/239.png",
+  "image_path": "pokemon_data\\images\\0239_elekid.png"
+}

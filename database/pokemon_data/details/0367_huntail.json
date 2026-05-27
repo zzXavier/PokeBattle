@@ -1,0 +1,37 @@
+{
+  "id": 367,
+  "name": "Huntail",
+  "name_ja": "ハンテール",
+  "name_zh": "猎斑鱼",
+  "genus": "Deep Sea Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim"
+  ],
+  "hidden_ability": "Water Veil",
+  "height": 1.7,
+  "weight": 27.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 104,
+    "Defense": 105,
+    "Special Attack": 94,
+    "Special Defense": 75,
+    "Speed": 52
+  },
+  "base_experience": 170,
+  "flavor_text": "HUNTAIL’s presence went unnoticed by people for a long time because it lives at extreme depths in the sea. This POKéMON’s eyes can see clearly even in the murky dark depths of the ocean.",
+  "flavor_text_ja": "光の　届かない　深海に　生息。 小魚に　似た　尻尾を　光らせて 獲物を　誘い出す。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "squiggle",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/188/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/367.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/367.png",
+  "image_path": "pokemon_data\\images\\0367_huntail.png"
+}

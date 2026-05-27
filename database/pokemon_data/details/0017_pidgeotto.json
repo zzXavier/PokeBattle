@@ -1,0 +1,39 @@
+{
+  "id": 17,
+  "name": "Pidgeotto",
+  "name_ja": "ピジョン",
+  "name_zh": "比比鸟",
+  "genus": "Bird Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+  ],
+  "hidden_ability": "Big Pecks",
+  "height": 1.1,
+  "weight": 30.0,
+  "base_stats": {
+    "Hp": 63,
+    "Attack": 60,
+    "Defense": 55,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 71
+  },
+  "base_experience": 122,
+  "flavor_text": "Very protective of its sprawling territorial area, this POKéMON will fiercely peck at any intruder.",
+  "flavor_text_ja": "足の　ツメが　発達している。 エサの　タマタマを　つかんで １００キロ先の　巣まで　運ぶ。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/6/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/17.png",
+  "image_path": "pokemon_data\\images\\0017_pidgeotto.png"
+}

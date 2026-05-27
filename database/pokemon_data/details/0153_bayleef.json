@@ -1,0 +1,37 @@
+{
+  "id": 153,
+  "name": "Bayleef",
+  "name_ja": "ベイリーフ",
+  "name_zh": "月桂叶",
+  "genus": "Leaf Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Leaf Guard",
+  "height": 1.2,
+  "weight": 15.8,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 62,
+    "Defense": 80,
+    "Special Attack": 63,
+    "Special Defense": 80,
+    "Speed": 60
+  },
+  "base_experience": 142,
+  "flavor_text": "The scent of spices comes from around its neck. Somehow, sniffing it makes you want to fight.",
+  "flavor_text_ja": "首の　まわりから　発散する スパイスのような　香りには 元気を　出させる　効果がある。",
+  "generation": "GEN II",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/79/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/153.png",
+  "image_path": "pokemon_data\\images\\0153_bayleef.png"
+}

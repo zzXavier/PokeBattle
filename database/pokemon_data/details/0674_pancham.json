@@ -1,0 +1,38 @@
+{
+  "id": 674,
+  "name": "Pancham",
+  "name_ja": "ヤンチャム",
+  "name_zh": "顽皮熊猫",
+  "genus": "Playful Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Iron Fist",
+    "Mold Breaker"
+  ],
+  "hidden_ability": "Scrappy",
+  "height": 0.6,
+  "weight": 8.0,
+  "base_stats": {
+    "Hp": 67,
+    "Attack": 82,
+    "Defense": 62,
+    "Special Attack": 46,
+    "Special Defense": 48,
+    "Speed": 43
+  },
+  "base_experience": 70,
+  "flavor_text": "It does its best to be taken seriously by its enemies, but its glare is not sufficiently intimidating. Chewing on a leaf is its trademark.",
+  "flavor_text_ja": "敵に　なめられないよう　がんばって にらみつけるが　効果は　薄い。 くわえた　葉っぱが　トレードマーク。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/346/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/674.png",
+  "image_path": "pokemon_data\\images\\0674_pancham.png"
+}

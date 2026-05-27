@@ -1,0 +1,38 @@
+{
+  "id": 35,
+  "name": "Clefairy",
+  "name_ja": "ピッピ",
+  "name_zh": "皮皮",
+  "genus": "Fairy Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Cute Charm",
+    "Magic Guard"
+  ],
+  "hidden_ability": "Friend Guard",
+  "height": 0.6,
+  "weight": 7.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 45,
+    "Defense": 48,
+    "Special Attack": 60,
+    "Special Defense": 65,
+    "Speed": 35
+  },
+  "base_experience": 113,
+  "flavor_text": "Its magical and cute appeal has many admirers. It is rare and found only in certain areas.",
+  "flavor_text_ja": "満月の夜　ピッピが　集まって ダンスを　踊る様子を　見ると 幸せに　なれると　言われている。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/14/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png",
+  "image_path": "pokemon_data\\images\\0035_clefairy.png"
+}

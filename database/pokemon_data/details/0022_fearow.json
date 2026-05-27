@@ -1,0 +1,38 @@
+{
+  "id": 22,
+  "name": "Fearow",
+  "name_ja": "オニドリル",
+  "name_zh": "大嘴雀",
+  "genus": "Beak Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye"
+  ],
+  "hidden_ability": "Sniper",
+  "height": 1.2,
+  "weight": 38.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 90,
+    "Defense": 65,
+    "Special Attack": 61,
+    "Special Defense": 61,
+    "Speed": 100
+  },
+  "base_experience": 155,
+  "flavor_text": "With its huge and magnificent wings, it can keep aloft without ever having to land for rest.",
+  "flavor_text_ja": "大きな　翼で　大空を 飛び続けることが　できる。 １回も　降りなくても　平気だ。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/8/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/22.png",
+  "image_path": "pokemon_data\\images\\0022_fearow.png"
+}

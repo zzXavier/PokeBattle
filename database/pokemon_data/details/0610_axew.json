@@ -1,0 +1,38 @@
+{
+  "id": 610,
+  "name": "Axew",
+  "name_ja": "キバゴ",
+  "name_zh": "牙牙",
+  "genus": "Tusk Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Rivalry",
+    "Mold Breaker"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 0.6,
+  "weight": 18.0,
+  "base_stats": {
+    "Hp": 46,
+    "Attack": 87,
+    "Defense": 60,
+    "Special Attack": 30,
+    "Special Defense": 40,
+    "Speed": 57
+  },
+  "base_experience": 64,
+  "flavor_text": "They use their tusks to crush the berries they eat. Repeated regrowth makes their tusks strong and sharp.",
+  "flavor_text_ja": "木の実を　キバで　砕いて　食べる。 何回も　生え変わることで 強く　鋭い　キバに　なる。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/309/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/610.png",
+  "image_path": "pokemon_data\\images\\0610_axew.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 682,
+  "name": "Spritzee",
+  "name_ja": "シュシュプ",
+  "name_zh": "粉香香",
+  "genus": "Perfume Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Healer"
+  ],
+  "hidden_ability": "Aroma Veil",
+  "height": 0.2,
+  "weight": 0.5,
+  "base_stats": {
+    "Hp": 78,
+    "Attack": 52,
+    "Defense": 60,
+    "Special Attack": 63,
+    "Special Defense": 65,
+    "Speed": 23
+  },
+  "base_experience": 68,
+  "flavor_text": "It emits a scent that enraptures those who smell it. This fragrance changes depending on what it has eaten.",
+  "flavor_text_ja": "かいだ　者を　うっとりさせる 香りを　体から　漂わせる。 食べた　もので　香りが　変わる。",
+  "generation": "GEN VI",
+  "color": "pink",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/350/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/682.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/682.png",
+  "image_path": "pokemon_data\\images\\0682_spritzee.png"
+}

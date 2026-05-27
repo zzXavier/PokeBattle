@@ -1,0 +1,38 @@
+{
+  "id": 612,
+  "name": "Haxorus",
+  "name_ja": "オノノクス",
+  "name_zh": "双斧战龙",
+  "genus": "Axe Jaw Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Rivalry",
+    "Mold Breaker"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 1.8,
+  "weight": 105.5,
+  "base_stats": {
+    "Hp": 76,
+    "Attack": 147,
+    "Defense": 90,
+    "Special Attack": 60,
+    "Special Defense": 70,
+    "Speed": 97
+  },
+  "base_experience": 243,
+  "flavor_text": "They are kind but can be relentless when defending territory. They challenge foes with tusks that can cut steel.",
+  "flavor_text_ja": "優しい　性格だが　縄張りを　荒らす 者には　容赦しない。 鉄を　切る　キバで　挑みかかる。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/309/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/612.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/612.png",
+  "image_path": "pokemon_data\\images\\0612_haxorus.png"
+}

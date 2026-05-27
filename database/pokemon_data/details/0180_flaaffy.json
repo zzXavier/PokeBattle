@@ -1,0 +1,37 @@
+{
+  "id": 180,
+  "name": "Flaaffy",
+  "name_ja": "モココ",
+  "name_zh": "茸茸羊",
+  "genus": "Wool Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static"
+  ],
+  "hidden_ability": "Plus",
+  "height": 0.8,
+  "weight": 13.3,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 55,
+    "Defense": 55,
+    "Special Attack": 80,
+    "Special Defense": 60,
+    "Speed": 45
+  },
+  "base_experience": 128,
+  "flavor_text": "As a result of storing too much electricity, it developed patches where even downy wool won't grow.",
+  "flavor_text_ja": "ふかふかの　体毛は　電気を ためやすいが　ゴムのような　皮膚の おかげで　自分は　しびれない。",
+  "generation": "GEN II",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/89/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/180.png",
+  "image_path": "pokemon_data\\images\\0180_flaaffy.png"
+}

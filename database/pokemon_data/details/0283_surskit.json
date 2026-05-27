@@ -1,0 +1,38 @@
+{
+  "id": 283,
+  "name": "Surskit",
+  "name_ja": "アメタマ",
+  "name_zh": "溜溜糖球",
+  "genus": "Pond Skater Pokémon",
+  "types": [
+    "Bug",
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 0.5,
+  "weight": 1.7,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 30,
+    "Defense": 32,
+    "Special Attack": 50,
+    "Special Defense": 52,
+    "Speed": 65
+  },
+  "base_experience": 54,
+  "flavor_text": "From the tips of its feet, SURSKIT secretes an oil that enables it to walk on water as if it were skating. This POKéMON feeds on microscopic organisms in ponds and lakes.",
+  "flavor_text_ja": "普段は　池に　住んでいるが 夕立の　後には　街中の 水たまりに　姿を　現す。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "armor",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/141/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/283.png",
+  "image_path": "pokemon_data\\images\\0283_surskit.png"
+}

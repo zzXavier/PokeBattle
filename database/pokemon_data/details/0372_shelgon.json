@@ -1,0 +1,37 @@
+{
+  "id": 372,
+  "name": "Shelgon",
+  "name_ja": "コモルー",
+  "name_zh": "甲壳龙",
+  "genus": "Endurance Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Rock Head"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 1.1,
+  "weight": 110.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 95,
+    "Defense": 100,
+    "Special Attack": 60,
+    "Special Defense": 50,
+    "Speed": 50
+  },
+  "base_experience": 147,
+  "flavor_text": "Inside SHELGON’s armor-like shell, cells are in the midst of transformation to create an entirely new body. This POKéMON’s shell is extremely heavy, making its movements sluggish.",
+  "flavor_text_ja": "硬い　殻の　中では　細胞が 変化を　はじめている。進化する 瞬間に　殻が　はがれ落ちる。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/191/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/372.png",
+  "image_path": "pokemon_data\\images\\0372_shelgon.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 761,
+  "name": "Bounsweet",
+  "name_ja": "アマカジ",
+  "name_zh": "甜竹竹",
+  "genus": "Fruit Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Leaf Guard",
+    "Oblivious"
+  ],
+  "hidden_ability": "Sweet Veil",
+  "height": 0.3,
+  "weight": 3.2,
+  "base_stats": {
+    "Hp": 42,
+    "Attack": 30,
+    "Defense": 38,
+    "Special Attack": 30,
+    "Special Defense": 38,
+    "Speed": 32
+  },
+  "base_experience": 42,
+  "flavor_text": "A delectable aroma pours from its body. They are often swallowed whole by Toucannon lured by that wafting deliciousness.",
+  "flavor_text_ja": "美味しそうな　香りが　体から 漏れ出している。　匂いに　誘われた ドデカバシに　丸呑みに　される。",
+  "generation": "GEN VII",
+  "color": "purple",
+  "shape": "legs",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/392/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/761.png",
+  "image_path": "pokemon_data\\images\\0761_bounsweet.png"
+}

@@ -1,0 +1,24 @@
+1：Evaluator功能中，点击Save Evaluation后无法在Archive中再打开显示已储存的信息
+
+建议：
+1：先完成用户登录系统
+2：将信息存在对应用户的数据库内
+3：可随时调出
+
+2：完善文档：
+· Similar Pokemon Template的算法是如何实现的？
+· Legendary Prediction的算法是如何实现的？
+
+3：Pokedex部分新增收藏功能，与用户系统联动
+
+4：Insights UI部分比例存在压缩和没排列好的问题，信息不够直观
+· 对于散点图部分，绘制趋势线，并用文字直观说明相关度：低 中 高
+· 固定显示比例
+
+5：考虑新增Workflow页面，用于展示宝可梦的核心玩法，从数据清洗到结果呈现的工作流
+
+6：考虑新增About us页面，用于说明小组各成员分工
+
+7：考虑新增宝可梦比较页面，详细参考
+https://gamewith.ai/zh-hans/pokemon-compare?a=5&b=33
+（数据集应该足够）

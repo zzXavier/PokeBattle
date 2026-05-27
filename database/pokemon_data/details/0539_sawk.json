@@ -1,0 +1,38 @@
+{
+  "id": 539,
+  "name": "Sawk",
+  "name_ja": "ダゲキ",
+  "name_zh": "打击鬼",
+  "genus": "Karate Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Inner Focus"
+  ],
+  "hidden_ability": "Mold Breaker",
+  "height": 1.4,
+  "weight": 51.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 125,
+    "Defense": 75,
+    "Special Attack": 30,
+    "Special Defense": 75,
+    "Speed": 85
+  },
+  "base_experience": 163,
+  "flavor_text": "The sound of Sawk punching boulders and trees can be heard all the way from the mountains where they train.",
+  "flavor_text_ja": "最強の　からてチョップを 求めて　山奥に　こもって 眠ることなく　修行する。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/275/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/539.png",
+  "image_path": "pokemon_data\\images\\0539_sawk.png"
+}

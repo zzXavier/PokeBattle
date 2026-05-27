@@ -1,0 +1,38 @@
+{
+  "id": 415,
+  "name": "Combee",
+  "name_ja": "ミツハニー",
+  "name_zh": "三蜜蜂",
+  "genus": "Tiny Bee Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Honey Gather"
+  ],
+  "hidden_ability": "Hustle",
+  "height": 0.3,
+  "weight": 5.5,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 30,
+    "Defense": 42,
+    "Special Attack": 30,
+    "Special Defense": 42,
+    "Speed": 70
+  },
+  "base_experience": 49,
+  "flavor_text": "A Pokémon formed by three others. It busily carries sweet floral honey to VESPIQUEN.",
+  "flavor_text_ja": "生まれたときから　３匹　一緒。 ビークインに　喜んでもらうため いつも　花のミツを　集めている。",
+  "generation": "GEN IV",
+  "color": "yellow",
+  "shape": "heads",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/214/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/415.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/415.png",
+  "image_path": "pokemon_data\\images\\0415_combee.png"
+}

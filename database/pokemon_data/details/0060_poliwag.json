@@ -1,0 +1,38 @@
+{
+  "id": 60,
+  "name": "Poliwag",
+  "name_ja": "ニョロモ",
+  "name_zh": "蚊香蝌蚪",
+  "genus": "Tadpole Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Water Absorb",
+    "Damp"
+  ],
+  "hidden_ability": "Swift Swim",
+  "height": 0.6,
+  "weight": 12.4,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 50,
+    "Defense": 40,
+    "Special Attack": 40,
+    "Special Defense": 40,
+    "Speed": 90
+  },
+  "base_experience": 60,
+  "flavor_text": "Its newly grown legs prevent it from running. It appears to prefer swimming than trying to stand.",
+  "flavor_text_ja": "スベスベした　黒い皮膚は　薄く 湿っている。内臓の　一部が 透けて　渦巻状に　見える。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "legs",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/26/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/60.png",
+  "image_path": "pokemon_data\\images\\0060_poliwag.png"
+}

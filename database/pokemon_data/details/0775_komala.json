@@ -1,0 +1,37 @@
+{
+  "id": 775,
+  "name": "Komala",
+  "name_ja": "ネッコアラ",
+  "name_zh": "树枕尾熊",
+  "genus": "Drowsing Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Comatose"
+  ],
+  "hidden_ability": "",
+  "height": 0.4,
+  "weight": 19.9,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 115,
+    "Defense": 65,
+    "Special Attack": 75,
+    "Special Defense": 95,
+    "Speed": 65
+  },
+  "base_experience": 168,
+  "flavor_text": "It is born asleep, and it dies asleep. All its movements are apparently no more than the results of it tossing and turning in its dreams.",
+  "flavor_text_ja": "寝たまま　生まれ　寝たまま　死ぬ。 すべての　行動は　みている 夢に　よる　寝相　らしい。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/401/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/775.png",
+  "image_path": "pokemon_data\\images\\0775_komala.png"
+}

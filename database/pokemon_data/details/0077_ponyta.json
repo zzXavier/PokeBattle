@@ -1,0 +1,38 @@
+{
+  "id": 77,
+  "name": "Ponyta",
+  "name_ja": "ポニータ",
+  "name_zh": "小火马",
+  "genus": "Fire Horse Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Run Away",
+    "Flash Fire"
+  ],
+  "hidden_ability": "Flame Body",
+  "height": 1.0,
+  "weight": 30.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 85,
+    "Defense": 55,
+    "Special Attack": 65,
+    "Special Defense": 65,
+    "Speed": 90
+  },
+  "base_experience": 82,
+  "flavor_text": "Its hooves are 10 times harder than diamonds. It can trample anything completely flat in little time.",
+  "flavor_text_ja": "生まれたばかりでは　立つのがやっと。 だが　走るほどに　足腰は 鍛えられて　速度が　増していく。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/32/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png",
+  "image_path": "pokemon_data\\images\\0077_ponyta.png"
+}

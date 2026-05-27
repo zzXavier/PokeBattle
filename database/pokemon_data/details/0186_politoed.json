@@ -1,0 +1,38 @@
+{
+  "id": 186,
+  "name": "Politoed",
+  "name_ja": "ニョロトノ",
+  "name_zh": "蚊香蛙皇",
+  "genus": "Frog Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Water Absorb",
+    "Damp"
+  ],
+  "hidden_ability": "Drizzle",
+  "height": 1.1,
+  "weight": 33.9,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 75,
+    "Defense": 75,
+    "Special Attack": 90,
+    "Special Defense": 100,
+    "Speed": 70
+  },
+  "base_experience": 225,
+  "flavor_text": "If POLIWAG and POLIWHIRL hear its echoing cry, they respond by gather­ ing from far and wide.",
+  "flavor_text_ja": "３匹以上　ニョロトノが　集まると かならず　怒鳴るような　鳴き声で 合唱を　はじめる。",
+  "generation": "GEN II",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/26/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/186.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/186.png",
+  "image_path": "pokemon_data\\images\\0186_politoed.png"
+}

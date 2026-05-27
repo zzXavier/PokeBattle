@@ -1,0 +1,38 @@
+{
+  "id": 354,
+  "name": "Banette",
+  "name_ja": "ジュペッタ",
+  "name_zh": "诅咒娃娃",
+  "genus": "Marionette Pokémon",
+  "types": [
+    "Ghost"
+  ],
+  "abilities": [
+    "Insomnia",
+    "Frisk"
+  ],
+  "hidden_ability": "Cursed Body",
+  "height": 1.1,
+  "weight": 12.5,
+  "base_stats": {
+    "Hp": 64,
+    "Attack": 115,
+    "Defense": 65,
+    "Special Attack": 83,
+    "Special Defense": 63,
+    "Speed": 65
+  },
+  "base_experience": 159,
+  "flavor_text": "BANETTE generates energy for laying strong curses by sticking pins into its own body. This POKéMON was originally a pitiful plush doll that was thrown away.",
+  "flavor_text_ja": "捨てられた　ぬいぐるみに　おんねんが 宿り　ポケモンになった。自分を 捨てた　子供を　捜している。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "upright",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/181/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/354.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/354.png",
+  "image_path": "pokemon_data\\images\\0354_banette.png"
+}

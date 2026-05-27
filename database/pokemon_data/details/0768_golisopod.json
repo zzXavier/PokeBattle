@@ -1,0 +1,38 @@
+{
+  "id": 768,
+  "name": "Golisopod",
+  "name_ja": "グソクムシャ",
+  "name_zh": "具甲武者",
+  "genus": "Hard Scale Pokémon",
+  "types": [
+    "Bug",
+    "Water"
+  ],
+  "abilities": [
+    "Emergency Exit"
+  ],
+  "hidden_ability": "",
+  "height": 2.0,
+  "weight": 108.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 125,
+    "Defense": 140,
+    "Special Attack": 60,
+    "Special Defense": 90,
+    "Speed": 40
+  },
+  "base_experience": 186,
+  "flavor_text": "With a flashing slash of its giant sharp claws, it cleaves seawater—or even air—right in two.",
+  "flavor_text_ja": "鋭く　巨大な　ツメで 一閃。　空気や　海水さえ 一刀両断の　腕前。",
+  "generation": "GEN VII",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/396/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/768.png",
+  "image_path": "pokemon_data\\images\\0768_golisopod.png"
+}

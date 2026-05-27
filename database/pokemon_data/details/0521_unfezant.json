@@ -1,0 +1,39 @@
+{
+  "id": 521,
+  "name": "Unfezant",
+  "name_ja": "ケンホロウ",
+  "name_zh": "高傲雉鸡",
+  "genus": "Proud Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Big Pecks",
+    "Super Luck"
+  ],
+  "hidden_ability": "Rivalry",
+  "height": 1.2,
+  "weight": 29.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 115,
+    "Defense": 80,
+    "Special Attack": 65,
+    "Special Defense": 55,
+    "Speed": 93
+  },
+  "base_experience": 220,
+  "flavor_text": "Males swing their head plumage to threaten opponents. The females’ flying abilities surpass those of the males.",
+  "flavor_text_ja": "オスは　頭の　飾りを　揺らして 相手を　威嚇する。 メスの　飛行能力は　オスを　上回る。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/266/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/521.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/521.png",
+  "image_path": "pokemon_data\\images\\0521_unfezant.png"
+}

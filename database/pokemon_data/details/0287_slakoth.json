@@ -1,0 +1,37 @@
+{
+  "id": 287,
+  "name": "Slakoth",
+  "name_ja": "ナマケロ",
+  "name_zh": "懒人獭",
+  "genus": "Slacker Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Truant"
+  ],
+  "hidden_ability": "",
+  "height": 0.8,
+  "weight": 24.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 60,
+    "Defense": 60,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 30
+  },
+  "base_experience": 56,
+  "flavor_text": "SLAKOTH lolls around for over twenty hours every day. Because it moves so little, it does not need much food. This POKéMON’s sole daily meal consists of just three leaves.",
+  "flavor_text_ja": "ナマケロの　怠けた　様子は 見ている　人の　怠け心を 存分に　刺激するのだ。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/143/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/287.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/287.png",
+  "image_path": "pokemon_data\\images\\0287_slakoth.png"
+}

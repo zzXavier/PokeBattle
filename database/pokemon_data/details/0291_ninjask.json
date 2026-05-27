@@ -1,0 +1,38 @@
+{
+  "id": 291,
+  "name": "Ninjask",
+  "name_ja": "テッカニン",
+  "name_zh": "铁面忍者",
+  "genus": "Ninja Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Speed Boost"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 0.8,
+  "weight": 12.0,
+  "base_stats": {
+    "Hp": 61,
+    "Attack": 90,
+    "Defense": 45,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 160
+  },
+  "base_experience": 160,
+  "flavor_text": "NINJASK moves around at such a high speed that it cannot be seen, even while its crying can be clearly heard. For that reason, this POKéMON was long believed to be invisible.",
+  "flavor_text_ja": "鳴き声を　聞き続けると 頭痛が　治まらなくなる。 見えない　ほどの　速さで　動く。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "bug-wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/144/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/291.png",
+  "image_path": "pokemon_data\\images\\0291_ninjask.png"
+}

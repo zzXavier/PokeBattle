@@ -1,0 +1,38 @@
+{
+  "id": 104,
+  "name": "Cubone",
+  "name_ja": "カラカラ",
+  "name_zh": "卡拉卡拉",
+  "genus": "Lonely Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Lightning Rod"
+  ],
+  "hidden_ability": "Battle Armor",
+  "height": 0.4,
+  "weight": 6.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 50,
+    "Defense": 95,
+    "Special Attack": 40,
+    "Special Defense": 50,
+    "Speed": 35
+  },
+  "base_experience": 64,
+  "flavor_text": "Because it never removes its skull helmet, no one has ever seen this POKéMON's real face.",
+  "flavor_text_ja": "死に別れた　母親の　骨を 頭に　覆っている。寂しいとき 大声で　泣くという。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/46/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/104.png",
+  "image_path": "pokemon_data\\images\\0104_cubone.png"
+}

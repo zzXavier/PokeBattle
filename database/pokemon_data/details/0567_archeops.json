@@ -1,0 +1,38 @@
+{
+  "id": 567,
+  "name": "Archeops",
+  "name_ja": "アーケオス",
+  "name_zh": "始祖大鸟",
+  "genus": "First Bird Pokémon",
+  "types": [
+    "Rock",
+    "Flying"
+  ],
+  "abilities": [
+    "Defeatist"
+  ],
+  "hidden_ability": "",
+  "height": 1.4,
+  "weight": 32.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 140,
+    "Defense": 65,
+    "Special Attack": 112,
+    "Special Defense": 65,
+    "Speed": 110
+  },
+  "base_experience": 177,
+  "flavor_text": "They are intelligent and will cooperate to catch prey. From the ground, they use a running start to take flight.",
+  "flavor_text_ja": "地上で　助走を　つけてから 飛び立つ。仲間と　協力して 獲物を　しとめる　知能を　持つ。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/289/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/567.png",
+  "image_path": "pokemon_data\\images\\0567_archeops.png"
+}

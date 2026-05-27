@@ -1,0 +1,37 @@
+{
+  "id": 455,
+  "name": "Carnivine",
+  "name_ja": "マスキッパ",
+  "name_zh": "尖牙笼",
+  "genus": "Bug Catcher Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.4,
+  "weight": 27.0,
+  "base_stats": {
+    "Hp": 74,
+    "Attack": 100,
+    "Defense": 72,
+    "Special Attack": 90,
+    "Special Defense": 72,
+    "Speed": 46
+  },
+  "base_experience": 159,
+  "flavor_text": "It attracts prey with its sweet- smelling saliva, then chomps down. It takes a whole day to eat prey.",
+  "flavor_text_ja": "甘い　においの　だえきで　獲物を おびき寄せ　おおあごで　がぶり。 １日　かけて　獲物を　食べる。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/236/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/455.png",
+  "image_path": "pokemon_data\\images\\0455_carnivine.png"
+}

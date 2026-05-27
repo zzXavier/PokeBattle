@@ -1,0 +1,38 @@
+{
+  "id": 237,
+  "name": "Hitmontop",
+  "name_ja": "カポエラー",
+  "name_zh": "战舞郎",
+  "genus": "Handstand Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Technician"
+  ],
+  "hidden_ability": "Steadfast",
+  "height": 1.4,
+  "weight": 48.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 95,
+    "Defense": 95,
+    "Special Attack": 35,
+    "Special Defense": 110,
+    "Speed": 70
+  },
+  "base_experience": 159,
+  "flavor_text": "If you become enchanted by its smooth, elegant, dance-like kicks, you may get drilled hard.",
+  "flavor_text_ja": "コマのように　回転しながら　戦う。 遠心力の　パワーで 破壊力は　１０倍だ。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/47/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/237.png",
+  "image_path": "pokemon_data\\images\\0237_hitmontop.png"
+}

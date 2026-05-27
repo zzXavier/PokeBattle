@@ -1,0 +1,38 @@
+{
+  "id": 284,
+  "name": "Masquerain",
+  "name_ja": "アメモース",
+  "name_zh": "雨翅蛾",
+  "genus": "Eyeball Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Intimidate"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 0.8,
+  "weight": 3.6,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 60,
+    "Defense": 62,
+    "Special Attack": 100,
+    "Special Defense": 82,
+    "Speed": 80
+  },
+  "base_experience": 159,
+  "flavor_text": "MASQUERAIN intimidates enemies with the eyelike patterns on its antennas. This POKéMON flaps its four wings to freely fly in any direction - even sideways and backwards - as if it were a helicopter.",
+  "flavor_text_ja": "目玉模様の　触角を　持つ。 ４枚の　羽で　浮かび上がり 前後左右に　動くことができる。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "bug-wings",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/141/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/284.png",
+  "image_path": "pokemon_data\\images\\0284_masquerain.png"
+}

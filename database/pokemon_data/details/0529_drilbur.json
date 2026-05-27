@@ -1,0 +1,38 @@
+{
+  "id": 529,
+  "name": "Drilbur",
+  "name_ja": "モグリュー",
+  "name_zh": "螺钉地鼠",
+  "genus": "Mole Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Sand Rush",
+    "Sand Force"
+  ],
+  "hidden_ability": "Mold Breaker",
+  "height": 0.3,
+  "weight": 8.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 85,
+    "Defense": 40,
+    "Special Attack": 30,
+    "Special Defense": 45,
+    "Speed": 68
+  },
+  "base_experience": 66,
+  "flavor_text": "It can dig through the ground at a speed of 30 mph. It could give a car running aboveground a good race.",
+  "flavor_text_ja": "両手の　ツメを　重ね合わせて 体を　高速　回転させると 猛スピードで　地中を　進む。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/270/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/529.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/529.png",
+  "image_path": "pokemon_data\\images\\0529_drilbur.png"
+}

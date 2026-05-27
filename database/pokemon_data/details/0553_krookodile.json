@@ -1,0 +1,39 @@
+{
+  "id": 553,
+  "name": "Krookodile",
+  "name_ja": "ワルビアル",
+  "name_zh": "流氓鳄",
+  "genus": "Intimidation Pokémon",
+  "types": [
+    "Ground",
+    "Dark"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Moxie"
+  ],
+  "hidden_ability": "Anger Point",
+  "height": 1.5,
+  "weight": 96.3,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 117,
+    "Defense": 80,
+    "Special Attack": 65,
+    "Special Defense": 70,
+    "Speed": 92
+  },
+  "base_experience": 234,
+  "flavor_text": "They never allow prey to escape. Their jaws are so powerful, they can crush the body of an automobile.",
+  "flavor_text_ja": "とても　凶暴な　ポケモン。 目の前で　動くものは　すべて 襲いかかり　かみくだこうとする。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/281/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/553.png",
+  "image_path": "pokemon_data\\images\\0553_krookodile.png"
+}

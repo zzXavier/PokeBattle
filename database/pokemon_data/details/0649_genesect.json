@@ -1,0 +1,38 @@
+{
+  "id": 649,
+  "name": "Genesect",
+  "name_ja": "ゲノセクト",
+  "name_zh": "盖诺赛克特",
+  "genus": "Paleozoic Pokémon",
+  "types": [
+    "Bug",
+    "Steel"
+  ],
+  "abilities": [
+    "Download"
+  ],
+  "hidden_ability": "",
+  "height": 1.5,
+  "weight": 82.5,
+  "base_stats": {
+    "Hp": 71,
+    "Attack": 120,
+    "Defense": 95,
+    "Special Attack": 120,
+    "Special Defense": 95,
+    "Speed": 99
+  },
+  "base_experience": 270,
+  "flavor_text": "Over 300 million years ago, it was feared as the strongest of hunters. It has been modified by Team Plasma.",
+  "flavor_text_ja": "プラズマ団によって　改造された 古代の　むしポケモン。 背中の　大砲が　パワーアップした。",
+  "generation": "GEN V",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/336/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/649.png",
+  "image_path": "pokemon_data\\images\\0649_genesect.png"
+}

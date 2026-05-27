@@ -1,0 +1,38 @@
+{
+  "id": 438,
+  "name": "Bonsly",
+  "name_ja": "ウソハチ",
+  "name_zh": "盆才怪",
+  "genus": "Bonsai Pokémon",
+  "types": [
+    "Rock"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Rock Head"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 0.5,
+  "weight": 15.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 80,
+    "Defense": 95,
+    "Special Attack": 10,
+    "Special Defense": 45,
+    "Speed": 10
+  },
+  "base_experience": 58,
+  "flavor_text": "It looks as if it is always crying. It is actually adjusting its body’s fluid levels by eliminating excess.",
+  "flavor_text_ja": "乾燥した　場所を　好む。 目から　水を　出して 体の　水分を　調節する。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "legs",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/91/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/438.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/438.png",
+  "image_path": "pokemon_data\\images\\0438_bonsly.png"
+}

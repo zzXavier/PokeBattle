@@ -1,0 +1,38 @@
+{
+  "id": 446,
+  "name": "Munchlax",
+  "name_ja": "ゴンベ",
+  "name_zh": "小卡比兽",
+  "genus": "Big Eater Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Pickup",
+    "Thick Fat"
+  ],
+  "hidden_ability": "Gluttony",
+  "height": 0.6,
+  "weight": 105.0,
+  "base_stats": {
+    "Hp": 135,
+    "Attack": 85,
+    "Defense": 40,
+    "Special Attack": 40,
+    "Special Defense": 85,
+    "Speed": 5
+  },
+  "base_experience": 78,
+  "flavor_text": "It wolfs down its weight in food once a day, swallowing food whole with almost no chewing.",
+  "flavor_text_ja": "長い　体の　毛の　下に 食べ物を　隠す　習性。 隠したことを　忘れてしまう。",
+  "generation": "GEN IV",
+  "color": "black",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/72/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/446.png",
+  "image_path": "pokemon_data\\images\\0446_munchlax.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 148,
+  "name": "Dragonair",
+  "name_ja": "ハクリュー",
+  "name_zh": "哈克龙",
+  "genus": "Dragon Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Shed Skin"
+  ],
+  "hidden_ability": "Marvel Scale",
+  "height": 4.0,
+  "weight": 16.5,
+  "base_stats": {
+    "Hp": 61,
+    "Attack": 84,
+    "Defense": 65,
+    "Special Attack": 70,
+    "Special Defense": 70,
+    "Speed": 70
+  },
+  "base_experience": 147,
+  "flavor_text": "A mystical POKéMON that exudes a gentle aura. Has the ability to change climate conditions.",
+  "flavor_text_ja": "水晶のような　玉には 天候を　自由に　操る 能力が　秘められているらしい。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "squiggle",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/76/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/148.png",
+  "image_path": "pokemon_data\\images\\0148_dragonair.png"
+}

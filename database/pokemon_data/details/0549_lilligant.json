@@ -1,0 +1,38 @@
+{
+  "id": 549,
+  "name": "Lilligant",
+  "name_ja": "ドレディア",
+  "name_zh": "裙儿小姐",
+  "genus": "Flowering Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Leaf Guard",
+  "height": 1.1,
+  "weight": 16.3,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 60,
+    "Defense": 75,
+    "Special Attack": 110,
+    "Special Defense": 75,
+    "Speed": 90
+  },
+  "base_experience": 168,
+  "flavor_text": "Even veteran Trainers face a challenge in getting its beautiful flower to bloom. This Pokémon is popular with celebrities.",
+  "flavor_text_ja": "頭の　花飾りの　香りには リラックスさせる　効果が　ある。 手入れを　怠けると　枯れてしまう。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/279/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/549.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/549.png",
+  "image_path": "pokemon_data\\images\\0549_lilligant.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 794,
+  "name": "Buzzwole",
+  "name_ja": "マッシブーン",
+  "name_zh": "爆肌蚊",
+  "genus": "Swollen Pokémon",
+  "types": [
+    "Bug",
+    "Fighting"
+  ],
+  "abilities": [
+    "Beast Boost"
+  ],
+  "hidden_ability": "",
+  "height": 2.4,
+  "weight": 333.6,
+  "base_stats": {
+    "Hp": 107,
+    "Attack": 139,
+    "Defense": 139,
+    "Special Attack": 53,
+    "Special Defense": 53,
+    "Speed": 79
+  },
+  "base_experience": 257,
+  "flavor_text": "This Ultra Beast appeared from another world. It shows off its body, but whether that display is a boast or a threat remains unclear.",
+  "flavor_text_ja": "別世界から　現れた　ＵＢ。 自らの　身体を　みせつけてくるが 自慢なのか　いかくなのか　不明。",
+  "generation": "GEN VII",
+  "color": "red",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/415/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/794.png",
+  "image_path": "pokemon_data\\images\\0794_buzzwole.png"
+}

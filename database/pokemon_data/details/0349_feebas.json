@@ -1,0 +1,38 @@
+{
+  "id": 349,
+  "name": "Feebas",
+  "name_ja": "ヒンバス",
+  "name_zh": "丑丑鱼",
+  "genus": "Fish Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Oblivious"
+  ],
+  "hidden_ability": "Adaptability",
+  "height": 0.6,
+  "weight": 7.4,
+  "base_stats": {
+    "Hp": 20,
+    "Attack": 15,
+    "Defense": 20,
+    "Special Attack": 10,
+    "Special Defense": 55,
+    "Speed": 80
+  },
+  "base_experience": 40,
+  "flavor_text": "FEEBAS’s fins are ragged and tattered from the start of its life. Because of its shoddy appearance, this POKéMON is largely ignored. It is capable of living in both the sea and in rivers.",
+  "flavor_text_ja": "なんでも　食べるので 汚い　川や　湖でも　生きていける。 だれも　注目しない　ポケモン。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "fish",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/178/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/349.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/349.png",
+  "image_path": "pokemon_data\\images\\0349_feebas.png"
+}

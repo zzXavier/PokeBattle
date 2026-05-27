@@ -1,0 +1,38 @@
+{
+  "id": 764,
+  "name": "Comfey",
+  "name_ja": "キュワワー",
+  "name_zh": "花疗环环",
+  "genus": "Posy Picker Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Flower Veil",
+    "Triage"
+  ],
+  "hidden_ability": "Natural Cure",
+  "height": 0.1,
+  "weight": 0.3,
+  "base_stats": {
+    "Hp": 51,
+    "Attack": 52,
+    "Defense": 90,
+    "Special Attack": 82,
+    "Special Defense": 110,
+    "Speed": 100
+  },
+  "base_experience": 170,
+  "flavor_text": "It attaches flowers to its highly nutritious vine. This revitalizes the flowers, and they give off an aromatic scent.",
+  "flavor_text_ja": "栄養満点の　ツルに　花を くっつける。　花は　活性化し 香しい　アロマが　漂いだす。",
+  "generation": "GEN VII",
+  "color": "green",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/393/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/764.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/764.png",
+  "image_path": "pokemon_data\\images\\0764_comfey.png"
+}

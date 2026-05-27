@@ -1,0 +1,38 @@
+{
+  "id": 67,
+  "name": "Machoke",
+  "name_ja": "ゴーリキー",
+  "name_zh": "豪力",
+  "genus": "Superpower Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Guts",
+    "No Guard"
+  ],
+  "hidden_ability": "Steadfast",
+  "height": 1.5,
+  "weight": 70.5,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 100,
+    "Defense": 70,
+    "Special Attack": 50,
+    "Special Defense": 60,
+    "Speed": 45
+  },
+  "base_experience": 142,
+  "flavor_text": "Its muscular body is so powerful, it must wear a power save belt to be able to regulate its motions.",
+  "flavor_text_ja": "すごく　強靭な　肉体なので パワーセーブ　ベルトを　つけて 強さを　制御している。",
+  "generation": "GEN I",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/28/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/67.png",
+  "image_path": "pokemon_data\\images\\0067_machoke.png"
+}

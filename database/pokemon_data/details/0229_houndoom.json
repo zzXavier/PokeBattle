@@ -1,0 +1,39 @@
+{
+  "id": 229,
+  "name": "Houndoom",
+  "name_ja": "ヘルガー",
+  "name_zh": "黑鲁加",
+  "genus": "Dark Pokémon",
+  "types": [
+    "Dark",
+    "Fire"
+  ],
+  "abilities": [
+    "Early Bird",
+    "Flash Fire"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 1.4,
+  "weight": 35.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 90,
+    "Defense": 50,
+    "Special Attack": 110,
+    "Special Defense": 80,
+    "Speed": 95
+  },
+  "base_experience": 175,
+  "flavor_text": "If you are burned by the flames it shoots from its mouth, the pain will never go away.",
+  "flavor_text_ja": "ヘルガーの　不気味な　遠ぼえは 地獄から　死神が　呼ぶ　声と 昔の　人は　想像していた。",
+  "generation": "GEN II",
+  "color": "black",
+  "shape": "quadruped",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/118/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/229.png",
+  "image_path": "pokemon_data\\images\\0229_houndoom.png"
+}

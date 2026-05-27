@@ -1,0 +1,39 @@
+{
+  "id": 552,
+  "name": "Krokorok",
+  "name_ja": "ワルビル",
+  "name_zh": "混混鳄",
+  "genus": "Desert Croc Pokémon",
+  "types": [
+    "Ground",
+    "Dark"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Moxie"
+  ],
+  "hidden_ability": "Anger Point",
+  "height": 1.0,
+  "weight": 33.4,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 82,
+    "Defense": 45,
+    "Special Attack": 45,
+    "Special Defense": 45,
+    "Speed": 74
+  },
+  "base_experience": 123,
+  "flavor_text": "They live in groups of a few individuals. Protective membranes shield their eyes from sandstorms.",
+  "flavor_text_ja": "数匹で　群れを　作る。 眼球を　カバーする　膜が 砂嵐から　目を　守る。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/281/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/552.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/552.png",
+  "image_path": "pokemon_data\\images\\0552_krokorok.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 531,
+  "name": "Audino",
+  "name_ja": "タブンネ",
+  "name_zh": "差不多娃娃",
+  "genus": "Hearing Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Healer",
+    "Regenerator"
+  ],
+  "hidden_ability": "Klutz",
+  "height": 1.1,
+  "weight": 31.0,
+  "base_stats": {
+    "Hp": 103,
+    "Attack": 60,
+    "Defense": 86,
+    "Special Attack": 60,
+    "Special Defense": 86,
+    "Speed": 50
+  },
+  "base_experience": 390,
+  "flavor_text": "It touches others with the feelers on its ears, using the sound of their heartbeats to tell how they are feeling.",
+  "flavor_text_ja": "耳の　触角で　相手の 体調や　タマゴから　ポケモンが いつ　でてくるのかも　わかるのだ。",
+  "generation": "GEN V",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/271/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/531.png",
+  "image_path": "pokemon_data\\images\\0531_audino.png"
+}

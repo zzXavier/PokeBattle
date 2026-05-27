@@ -1,0 +1,38 @@
+{
+  "id": 384,
+  "name": "Rayquaza",
+  "name_ja": "レックウザ",
+  "name_zh": "烈空坐",
+  "genus": "Sky High Pokémon",
+  "types": [
+    "Dragon",
+    "Flying"
+  ],
+  "abilities": [
+    "Air Lock"
+  ],
+  "hidden_ability": "",
+  "height": 7.0,
+  "weight": 206.5,
+  "base_stats": {
+    "Hp": 105,
+    "Attack": 150,
+    "Defense": 90,
+    "Special Attack": 150,
+    "Special Defense": 90,
+    "Speed": 95
+  },
+  "base_experience": 306,
+  "flavor_text": "RAYQUAZA lived for hundreds of millions of years in the earth’s ozone layer,  never descending to the ground. This POKéMON appears to feed on water and particles in the atmosphere.",
+  "flavor_text_ja": "雲より　はるか上の　オゾン層に 生息しているため　地上から 姿を　見ることは　できない。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "squiggle",
+  "habitat": "rare",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/200/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/384.png",
+  "image_path": "pokemon_data\\images\\0384_rayquaza.png"
+}

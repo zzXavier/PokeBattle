@@ -1,0 +1,38 @@
+{
+  "id": 68,
+  "name": "Machamp",
+  "name_ja": "カイリキー",
+  "name_zh": "怪力",
+  "genus": "Superpower Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Guts",
+    "No Guard"
+  ],
+  "hidden_ability": "Steadfast",
+  "height": 1.6,
+  "weight": 130.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 130,
+    "Defense": 80,
+    "Special Attack": 65,
+    "Special Defense": 85,
+    "Speed": 55
+  },
+  "base_experience": 227,
+  "flavor_text": "Using its heavy muscles, it throws powerful punches that can send the victim clear over the horizon.",
+  "flavor_text_ja": "発達した　４本の　腕は ２秒間に　１０００発の　パンチを 繰り出すことができる。",
+  "generation": "GEN I",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/28/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png",
+  "image_path": "pokemon_data\\images\\0068_machamp.png"
+}

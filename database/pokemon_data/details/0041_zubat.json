@@ -1,0 +1,38 @@
+{
+  "id": 41,
+  "name": "Zubat",
+  "name_ja": "ズバット",
+  "name_zh": "超音蝠",
+  "genus": "Bat Pokémon",
+  "types": [
+    "Poison",
+    "Flying"
+  ],
+  "abilities": [
+    "Inner Focus"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 0.8,
+  "weight": 7.5,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 45,
+    "Defense": 35,
+    "Special Attack": 30,
+    "Special Defense": 40,
+    "Speed": 55
+  },
+  "base_experience": 49,
+  "flavor_text": "Forms colonies in perpetually dark places. Uses ultrasonic waves to identify and approach targets.",
+  "flavor_text_ja": "口から　出す　超音波で 両目が　なくても まわりの　障害物を　察知できる。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "wings",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/17/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png",
+  "image_path": "pokemon_data\\images\\0041_zubat.png"
+}

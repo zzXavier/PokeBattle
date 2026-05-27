@@ -1,0 +1,38 @@
+{
+  "id": 65,
+  "name": "Alakazam",
+  "name_ja": "フーディン",
+  "name_zh": "胡地",
+  "genus": "Psi Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Synchronize",
+    "Inner Focus"
+  ],
+  "hidden_ability": "Magic Guard",
+  "height": 1.5,
+  "weight": 48.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 50,
+    "Defense": 45,
+    "Special Attack": 135,
+    "Special Defense": 95,
+    "Speed": 120
+  },
+  "base_experience": 225,
+  "flavor_text": "Its brain can out­ perform a super­ computer. Its intelligence quotient is said to be 5,000.",
+  "flavor_text_ja": "脳細胞は　いつも　分裂して 死ぬまで　増え続けるので あらゆることを　覚えておける。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/27/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png",
+  "image_path": "pokemon_data\\images\\0065_alakazam.png"
+}

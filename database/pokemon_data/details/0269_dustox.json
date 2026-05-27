@@ -1,0 +1,38 @@
+{
+  "id": 269,
+  "name": "Dustox",
+  "name_ja": "ドクケイル",
+  "name_zh": "毒粉蛾",
+  "genus": "Poison Moth Pokémon",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "abilities": [
+    "Shield Dust"
+  ],
+  "hidden_ability": "Compound Eyes",
+  "height": 1.2,
+  "weight": 31.6,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 50,
+    "Defense": 70,
+    "Special Attack": 50,
+    "Special Defense": 90,
+    "Speed": 65
+  },
+  "base_experience": 173,
+  "flavor_text": "DUSTOX is instinctively drawn to light. Swarms of this POKéMON are attracted by the bright lights of cities, where they wreak havoc by stripping the leaves off roadside trees for food.",
+  "flavor_text_ja": "夜行性の　ポケモン。 明かりに　誘われた　ドクケイルが 街路樹の　葉を　食い散らかす。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "bug-wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/135/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/269.png",
+  "image_path": "pokemon_data\\images\\0269_dustox.png"
+}

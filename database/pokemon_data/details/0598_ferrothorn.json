@@ -1,0 +1,38 @@
+{
+  "id": 598,
+  "name": "Ferrothorn",
+  "name_ja": "ナットレイ",
+  "name_zh": "坚果哑铃",
+  "genus": "Thorn Pod Pokémon",
+  "types": [
+    "Grass",
+    "Steel"
+  ],
+  "abilities": [
+    "Iron Barbs"
+  ],
+  "hidden_ability": "Anticipation",
+  "height": 1.0,
+  "weight": 110.0,
+  "base_stats": {
+    "Hp": 74,
+    "Attack": 94,
+    "Defense": 131,
+    "Special Attack": 54,
+    "Special Defense": 116,
+    "Speed": 20
+  },
+  "base_experience": 171,
+  "flavor_text": "It fights by swinging around its three spiky feelers. A hit from these steel spikes can reduce a boulder to rubble.",
+  "flavor_text_ja": "３本の　触手を　たたきつけ さらに　トゲを　飛ばして　相手を 跡形残らず　粉砕する。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/304/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/598.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/598.png",
+  "image_path": "pokemon_data\\images\\0598_ferrothorn.png"
+}

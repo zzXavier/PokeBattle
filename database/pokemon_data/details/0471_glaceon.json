@@ -1,0 +1,37 @@
+{
+  "id": 471,
+  "name": "Glaceon",
+  "name_ja": "グレイシア",
+  "name_zh": "冰伊布",
+  "genus": "Fresh Snow Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Snow Cloak"
+  ],
+  "hidden_ability": "Ice Body",
+  "height": 0.8,
+  "weight": 25.9,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 60,
+    "Defense": 110,
+    "Special Attack": 130,
+    "Special Defense": 95,
+    "Speed": 65
+  },
+  "base_experience": 184,
+  "flavor_text": "As a protective technique, it can completely freeze its fur to make its hairs stand like needles.",
+  "flavor_text_ja": "体温を　コントロールすることで 周囲の　空気を　凍らせて ダイヤモンドダストを　降らせる。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/67/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/471.png",
+  "image_path": "pokemon_data\\images\\0471_glaceon.png"
+}

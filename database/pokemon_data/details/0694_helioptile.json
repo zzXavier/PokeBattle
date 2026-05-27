@@ -1,0 +1,39 @@
+{
+  "id": 694,
+  "name": "Helioptile",
+  "name_ja": "エリキテル",
+  "name_zh": "伞电蜥",
+  "genus": "Generator Pokémon",
+  "types": [
+    "Electric",
+    "Normal"
+  ],
+  "abilities": [
+    "Dry Skin",
+    "Sand Veil"
+  ],
+  "hidden_ability": "Solar Power",
+  "height": 0.5,
+  "weight": 6.0,
+  "base_stats": {
+    "Hp": 44,
+    "Attack": 38,
+    "Defense": 33,
+    "Special Attack": 61,
+    "Special Defense": 43,
+    "Speed": 70
+  },
+  "base_experience": 58,
+  "flavor_text": "They make their home in deserts. They can generate their energy from basking in the sun, so eating food is not a requirement.",
+  "flavor_text_ja": "砂漠で　生活する。 太陽の　光を　浴びて　発電すれば エサを　食べなくても　平気なのだ。",
+  "generation": "GEN VI",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/356/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/694.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/694.png",
+  "image_path": "pokemon_data\\images\\0694_helioptile.png"
+}

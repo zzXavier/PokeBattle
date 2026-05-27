@@ -1,0 +1,37 @@
+{
+  "id": 736,
+  "name": "Grubbin",
+  "name_ja": "アゴジムシ",
+  "name_zh": "强颚鸡母虫",
+  "genus": "Larva Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Swarm"
+  ],
+  "hidden_ability": "",
+  "height": 0.4,
+  "weight": 4.4,
+  "base_stats": {
+    "Hp": 47,
+    "Attack": 62,
+    "Defense": 45,
+    "Special Attack": 55,
+    "Special Defense": 45,
+    "Speed": 46
+  },
+  "base_experience": 60,
+  "flavor_text": "Its strong jaw enables it to scrape trees and slurp out the sap. It normally lives underground.",
+  "flavor_text_ja": "丈夫な　顎で　樹木を 削り　樹液を　すする。 普段は　地面の　中で　暮らす。",
+  "generation": "GEN VII",
+  "color": "gray",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/379/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/736.png",
+  "image_path": "pokemon_data\\images\\0736_grubbin.png"
+}

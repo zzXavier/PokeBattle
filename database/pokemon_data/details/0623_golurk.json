@@ -1,0 +1,39 @@
+{
+  "id": 623,
+  "name": "Golurk",
+  "name_ja": "ゴルーグ",
+  "name_zh": "泥偶巨人",
+  "genus": "Automaton Pokémon",
+  "types": [
+    "Ground",
+    "Ghost"
+  ],
+  "abilities": [
+    "Iron Fist",
+    "Klutz"
+  ],
+  "hidden_ability": "No Guard",
+  "height": 2.8,
+  "weight": 330.0,
+  "base_stats": {
+    "Hp": 89,
+    "Attack": 124,
+    "Defense": 80,
+    "Special Attack": 55,
+    "Special Defense": 80,
+    "Speed": 55
+  },
+  "base_experience": 169,
+  "flavor_text": "It flies across the sky at Mach speeds. Removing the seal on its chest makes its internal energy go out of control.",
+  "flavor_text_ja": "ゴルーグを　作った　古代人から 人や　ポケモンを　守るように 命令されていると　言われている。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/316/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/623.png",
+  "image_path": "pokemon_data\\images\\0623_golurk.png"
+}

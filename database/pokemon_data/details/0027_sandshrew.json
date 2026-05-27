@@ -1,0 +1,37 @@
+{
+  "id": 27,
+  "name": "Sandshrew",
+  "name_ja": "サンド",
+  "name_zh": "穿山鼠",
+  "genus": "Mouse Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Sand Veil"
+  ],
+  "hidden_ability": "Sand Rush",
+  "height": 0.6,
+  "weight": 12.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 75,
+    "Defense": 85,
+    "Special Attack": 20,
+    "Special Defense": 30,
+    "Speed": 40
+  },
+  "base_experience": 60,
+  "flavor_text": "Burrows deep underground in arid locations far from water. It only emerges to hunt for food.",
+  "flavor_text_ja": "地面に　穴を　掘って　住む。 自分に　危険が　迫ると まるくなって　身を　守る。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/11/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/27.png",
+  "image_path": "pokemon_data\\images\\0027_sandshrew.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 142,
+  "name": "Aerodactyl",
+  "name_ja": "プテラ",
+  "name_zh": "化石翼龙",
+  "genus": "Fossil Pokémon",
+  "types": [
+    "Rock",
+    "Flying"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Pressure"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 1.8,
+  "weight": 59.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 105,
+    "Defense": 65,
+    "Special Attack": 60,
+    "Special Defense": 75,
+    "Speed": 130
+  },
+  "base_experience": 180,
+  "flavor_text": "A Pokémon that roamed the skies in the dinosaur era. Its teeth are like saw blades.",
+  "flavor_text_ja": "こはくに　残された　恐竜の 遺伝子から　復活させた。 高い　声で　鳴きながら　飛ぶ。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "wings",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/71/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/142.png",
+  "image_path": "pokemon_data\\images\\0142_aerodactyl.png"
+}

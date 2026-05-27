@@ -1,0 +1,38 @@
+{
+  "id": 98,
+  "name": "Krabby",
+  "name_ja": "クラブ",
+  "name_zh": "大钳蟹",
+  "genus": "River Crab Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 0.4,
+  "weight": 6.5,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 105,
+    "Defense": 90,
+    "Special Attack": 25,
+    "Special Defense": 25,
+    "Speed": 50
+  },
+  "base_experience": 65,
+  "flavor_text": "Its pincers are not only powerful weapons, they are used for balance when walking sideways.",
+  "flavor_text_ja": "危険が　迫ると　口から　吐き出す 泡で　全身を　包んで 体を　大きく　みせようとする。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "armor",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/43/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/98.png",
+  "image_path": "pokemon_data\\images\\0098_krabby.png"
+}

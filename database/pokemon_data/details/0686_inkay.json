@@ -1,0 +1,39 @@
+{
+  "id": 686,
+  "name": "Inkay",
+  "name_ja": "マーイーカ",
+  "name_zh": "好啦鱿",
+  "genus": "Revolving Pokémon",
+  "types": [
+    "Dark",
+    "Psychic"
+  ],
+  "abilities": [
+    "Contrary",
+    "Suction Cups"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 0.4,
+  "weight": 3.5,
+  "base_stats": {
+    "Hp": 53,
+    "Attack": 54,
+    "Defense": 53,
+    "Special Attack": 37,
+    "Special Defense": 46,
+    "Speed": 45
+  },
+  "base_experience": 58,
+  "flavor_text": "Opponents who stare at the flashing of the light-emitting spots on its body become dazed and lose their will to fight.",
+  "flavor_text_ja": "発光体の　点滅を　見つめた　相手は 目が　くらみ　戦う　気持ちが なくなってしまうのだ。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/352/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/686.png",
+  "image_path": "pokemon_data\\images\\0686_inkay.png"
+}

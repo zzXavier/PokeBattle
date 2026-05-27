@@ -1,0 +1,37 @@
+{
+  "id": 134,
+  "name": "Vaporeon",
+  "name_ja": "シャワーズ",
+  "name_zh": "水伊布",
+  "genus": "Bubble Jet Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Water Absorb"
+  ],
+  "hidden_ability": "Hydration",
+  "height": 1.0,
+  "weight": 29.0,
+  "base_stats": {
+    "Hp": 130,
+    "Attack": 65,
+    "Defense": 60,
+    "Special Attack": 110,
+    "Special Defense": 95,
+    "Speed": 65
+  },
+  "base_experience": 184,
+  "flavor_text": "Lives close to water. Its long tail is ridged with a fin which is often mistaken for a mermaid's.",
+  "flavor_text_ja": "きれいな　水辺を　好んでいる。 細胞が　水の　分子に　似ており 水に　溶けることもできる。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/67/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/134.png",
+  "image_path": "pokemon_data\\images\\0134_vaporeon.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 123,
+  "name": "Scyther",
+  "name_ja": "ストライク",
+  "name_zh": "飞天螳螂",
+  "genus": "Mantis Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Swarm",
+    "Technician"
+  ],
+  "hidden_ability": "Steadfast",
+  "height": 1.5,
+  "weight": 56.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 110,
+    "Defense": 80,
+    "Special Attack": 55,
+    "Special Defense": 80,
+    "Speed": 105
+  },
+  "base_experience": 100,
+  "flavor_text": "With ninja-like agility and speed, it can create the illusion that there is more than one.",
+  "flavor_text_ja": "鋭い　カマで　獲物を　切り裂き 息の根を　止める。ごくまれに 羽を　使って　飛ぶ。",
+  "generation": "GEN I",
+  "color": "green",
+  "shape": "bug-wings",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/58/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/123.png",
+  "image_path": "pokemon_data\\images\\0123_scyther.png"
+}

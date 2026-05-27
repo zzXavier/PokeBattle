@@ -1,0 +1,37 @@
+{
+  "id": 355,
+  "name": "Duskull",
+  "name_ja": "ヨマワル",
+  "name_zh": "夜巡灵",
+  "genus": "Requiem Pokémon",
+  "types": [
+    "Ghost"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "Frisk",
+  "height": 0.8,
+  "weight": 15.0,
+  "base_stats": {
+    "Hp": 20,
+    "Attack": 40,
+    "Defense": 90,
+    "Special Attack": 30,
+    "Special Defense": 90,
+    "Speed": 25
+  },
+  "base_experience": 59,
+  "flavor_text": "DUSKULL can pass through any wall no matter how thick it may be. Once this POKéMON chooses a target, it will doggedly pursue the intended victim until the break of dawn.",
+  "flavor_text_ja": "どこまでも　獲物を　追い続ける。 執念深い　性格だが 朝日が　昇ると　あきらめる。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "arms",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/182/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/355.png",
+  "image_path": "pokemon_data\\images\\0355_duskull.png"
+}

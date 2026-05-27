@@ -1,0 +1,39 @@
+{
+  "id": 439,
+  "name": "Mime-jr",
+  "name_ja": "マネネ",
+  "name_zh": "魔尼尼",
+  "genus": "Mime Pokémon",
+  "types": [
+    "Psychic",
+    "Fairy"
+  ],
+  "abilities": [
+    "Soundproof",
+    "Filter"
+  ],
+  "hidden_ability": "Technician",
+  "height": 0.6,
+  "weight": 13.0,
+  "base_stats": {
+    "Hp": 20,
+    "Attack": 25,
+    "Defense": 45,
+    "Special Attack": 70,
+    "Special Defense": 90,
+    "Speed": 60
+  },
+  "base_experience": 62,
+  "flavor_text": "It habitually mimics foes. Once mimicked, the foe cannot take its eyes off this Pokémon.",
+  "flavor_text_ja": "相手の　動きを　そっくりに 真似を　して　戸惑わせている あいだに　さっさと　逃げるのだ。",
+  "generation": "GEN IV",
+  "color": "pink",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/57/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/439.png",
+  "image_path": "pokemon_data\\images\\0439_mime-jr.png"
+}

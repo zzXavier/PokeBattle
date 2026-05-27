@@ -1,0 +1,38 @@
+{
+  "id": 285,
+  "name": "Shroomish",
+  "name_ja": "キノココ",
+  "name_zh": "蘑蘑菇",
+  "genus": "Mushroom Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Effect Spore",
+    "Poison Heal"
+  ],
+  "hidden_ability": "Quick Feet",
+  "height": 0.4,
+  "weight": 4.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 40,
+    "Defense": 60,
+    "Special Attack": 40,
+    "Special Defense": 60,
+    "Speed": 35
+  },
+  "base_experience": 59,
+  "flavor_text": "SHROOMISH live in damp soil in the dark depths of forests. They are often found keeping still under fallen leaves. This POKéMON feeds on compost that is made up of fallen, rotted leaves.",
+  "flavor_text_ja": "湿った　場所を　好み　昼間は 森の　木陰で　じっと　している。 頭から　毒の　粉を　出す。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "legs",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/142/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/285.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/285.png",
+  "image_path": "pokemon_data\\images\\0285_shroomish.png"
+}

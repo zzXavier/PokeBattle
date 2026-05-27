@@ -1,0 +1,39 @@
+{
+  "id": 760,
+  "name": "Bewear",
+  "name_ja": "キテルグマ",
+  "name_zh": "穿着熊",
+  "genus": "Strong Arm Pokémon",
+  "types": [
+    "Normal",
+    "Fighting"
+  ],
+  "abilities": [
+    "Fluffy",
+    "Klutz"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 2.1,
+  "weight": 135.0,
+  "base_stats": {
+    "Hp": 120,
+    "Attack": 125,
+    "Defense": 80,
+    "Special Attack": 55,
+    "Special Defense": 60,
+    "Speed": 60
+  },
+  "base_experience": 175,
+  "flavor_text": "This immensely dangerous Pokémon possesses overwhelming physical strength. Its habitat is generally off-limits.",
+  "flavor_text_ja": "圧倒的な　筋力を　持つ 非常に　危険な　ポケモン。 生息地は　基本　立ち入り禁止。",
+  "generation": "GEN VII",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/391/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/760.png",
+  "image_path": "pokemon_data\\images\\0760_bewear.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 325,
+  "name": "Spoink",
+  "name_ja": "バネブー",
+  "name_zh": "跳跳猪",
+  "genus": "Bounce Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Gluttony",
+  "height": 0.7,
+  "weight": 30.6,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 25,
+    "Defense": 35,
+    "Special Attack": 70,
+    "Special Defense": 80,
+    "Speed": 60
+  },
+  "base_experience": 66,
+  "flavor_text": "SPOINK bounces around on its tail. The shock of its bouncing makes its heart pump. As a result, this POKéMON cannot afford to stop bouncing - if it stops, its heart will stop.",
+  "flavor_text_ja": "尻尾を　バネのかわりに　いつも 飛び跳ねている。跳ねる　振動で 心臓を　鼓動　させているのだ。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "arms",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/164/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/325.png",
+  "image_path": "pokemon_data\\images\\0325_spoink.png"
+}

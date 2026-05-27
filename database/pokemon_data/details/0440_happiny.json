@@ -1,0 +1,38 @@
+{
+  "id": 440,
+  "name": "Happiny",
+  "name_ja": "ピンプク",
+  "name_zh": "小福蛋",
+  "genus": "Playhouse Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Natural Cure",
+    "Serene Grace"
+  ],
+  "hidden_ability": "Friend Guard",
+  "height": 0.6,
+  "weight": 24.4,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 5,
+    "Defense": 5,
+    "Special Attack": 15,
+    "Special Defense": 65,
+    "Speed": 30
+  },
+  "base_experience": 110,
+  "flavor_text": "It loves round white things. It carries an egg-shaped rock in imitation of CHANSEY.",
+  "flavor_text_ja": "タマゴに　似た　真んまるい　石を お腹の　袋に　入れている。 好きな　相手に　石を　渡す。",
+  "generation": "GEN IV",
+  "color": "pink",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/51/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/440.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/440.png",
+  "image_path": "pokemon_data\\images\\0440_happiny.png"
+}

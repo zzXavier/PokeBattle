@@ -1,0 +1,38 @@
+{
+  "id": 314,
+  "name": "Illumise",
+  "name_ja": "イルミーゼ",
+  "name_zh": "甜甜萤",
+  "genus": "Firefly Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Tinted Lens"
+  ],
+  "hidden_ability": "Prankster",
+  "height": 0.6,
+  "weight": 17.7,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 47,
+    "Defense": 75,
+    "Special Attack": 73,
+    "Special Defense": 85,
+    "Speed": 85
+  },
+  "base_experience": 151,
+  "flavor_text": "With its sweet aroma, it guides Volbeat to draw signs with light in the night sky.",
+  "flavor_text_ja": "甘い　香りで　バルビートを　誘導して ２００　以上の　模様を 夜空に　描く。",
+  "generation": "GEN III",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/157/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/314.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/314.png",
+  "image_path": "pokemon_data\\images\\0314_illumise.png"
+}

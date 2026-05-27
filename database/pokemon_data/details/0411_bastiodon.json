@@ -1,0 +1,38 @@
+{
+  "id": 411,
+  "name": "Bastiodon",
+  "name_ja": "トリデプス",
+  "name_zh": "护城龙",
+  "genus": "Shield Pokémon",
+  "types": [
+    "Rock",
+    "Steel"
+  ],
+  "abilities": [
+    "Sturdy"
+  ],
+  "hidden_ability": "Soundproof",
+  "height": 1.3,
+  "weight": 149.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 52,
+    "Defense": 168,
+    "Special Attack": 47,
+    "Special Defense": 138,
+    "Speed": 30
+  },
+  "base_experience": 173,
+  "flavor_text": "Any frontal attack is repulsed. It is a docile Pokémon that feeds on grass and berries.",
+  "flavor_text_ja": "横一列に　並ぶと　どんな ポケモンでも　突破　できない。 そうやって　子供を　守っていた。",
+  "generation": "GEN IV",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/212/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/411.png",
+  "image_path": "pokemon_data\\images\\0411_bastiodon.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 591,
+  "name": "Amoonguss",
+  "name_ja": "モロバレル",
+  "name_zh": "败露球菇",
+  "genus": "Mushroom Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Effect Spore"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 0.6,
+  "weight": 10.5,
+  "base_stats": {
+    "Hp": 114,
+    "Attack": 85,
+    "Defense": 70,
+    "Special Attack": 85,
+    "Special Defense": 80,
+    "Speed": 30
+  },
+  "base_experience": 162,
+  "flavor_text": "It lures prey close by dancing and waving its arm caps, which resemble Poké Balls, in a swaying motion.",
+  "flavor_text_ja": "モンスターボールの　カサを　見せつけ 獲物を　誘き寄せようとするが だまされる　ポケモンは　少ない。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/300/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/591.png",
+  "image_path": "pokemon_data\\images\\0591_amoonguss.png"
+}

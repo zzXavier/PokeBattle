@@ -1,0 +1,38 @@
+{
+  "id": 103,
+  "name": "Exeggutor",
+  "name_ja": "ナッシー",
+  "name_zh": "椰蛋树",
+  "genus": "Coconut Pokémon",
+  "types": [
+    "Grass",
+    "Psychic"
+  ],
+  "abilities": [
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Harvest",
+  "height": 2.0,
+  "weight": 120.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 95,
+    "Defense": 85,
+    "Special Attack": 125,
+    "Special Defense": 75,
+    "Speed": 55
+  },
+  "base_experience": 186,
+  "flavor_text": "Legend has it that on rare occasions, one of its heads will drop off and continue on as an EXEGGCUTE.",
+  "flavor_text_ja": "３つの　頭は　考えることは 別々でも　仲良しなので ケンカしたり　しないらしい。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "legs",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/45/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png",
+  "image_path": "pokemon_data\\images\\0103_exeggutor.png"
+}

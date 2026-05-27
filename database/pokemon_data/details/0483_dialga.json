@@ -1,0 +1,38 @@
+{
+  "id": 483,
+  "name": "Dialga",
+  "name_ja": "ディアルガ",
+  "name_zh": "帝牙卢卡",
+  "genus": "Temporal Pokémon",
+  "types": [
+    "Steel",
+    "Dragon"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 5.4,
+  "weight": 683.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 120,
+    "Defense": 120,
+    "Special Attack": 150,
+    "Special Defense": 100,
+    "Speed": 90
+  },
+  "base_experience": 306,
+  "flavor_text": "It has the power to control time. It appears in Sinnoh-region myths as an ancient deity.",
+  "flavor_text_ja": "ディアルガが　生まれたことで 時間が　動き出したという 伝説を　持つ　ポケモン。",
+  "generation": "GEN IV",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/244/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/483.png",
+  "image_path": "pokemon_data\\images\\0483_dialga.png"
+}

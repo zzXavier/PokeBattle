@@ -1,0 +1,38 @@
+{
+  "id": 361,
+  "name": "Snorunt",
+  "name_ja": "ユキワラシ",
+  "name_zh": "雪童子",
+  "genus": "Snow Hat Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Inner Focus",
+    "Ice Body"
+  ],
+  "hidden_ability": "Moody",
+  "height": 0.7,
+  "weight": 16.8,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 50,
+    "Defense": 50,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 50
+  },
+  "base_experience": 60,
+  "flavor_text": "SNORUNT live in regions with heavy snowfall. In seasons without snow, such as spring and summer, this POKéMON steals away to live quietly among stalactites and stalagmites deep in caverns.",
+  "flavor_text_ja": "大きな　葉っぱの　下に 数匹の　ユキワラシが　集まり 仲良く　暮らしているという。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/186/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/361.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/361.png",
+  "image_path": "pokemon_data\\images\\0361_snorunt.png"
+}

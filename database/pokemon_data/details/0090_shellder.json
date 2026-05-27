@@ -1,0 +1,38 @@
+{
+  "id": 90,
+  "name": "Shellder",
+  "name_ja": "シェルダー",
+  "name_zh": "大舌贝",
+  "genus": "Bivalve Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Shell Armor",
+    "Skill Link"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 0.3,
+  "weight": 4.0,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 65,
+    "Defense": 100,
+    "Special Attack": 45,
+    "Special Defense": 25,
+    "Speed": 40
+  },
+  "base_experience": 61,
+  "flavor_text": "Its hard shell repels any kind of attack. It is vulnerable only when its shell is open.",
+  "flavor_text_ja": "硬い　殻は　どんな　攻撃も 跳ね返す。開いたときに 中を　攻撃されると　弱い。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "ball",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/39/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/90.png",
+  "image_path": "pokemon_data\\images\\0090_shellder.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 47,
+  "name": "Parasect",
+  "name_ja": "パラセクト",
+  "name_zh": "派拉斯特",
+  "genus": "Mushroom Pokémon",
+  "types": [
+    "Bug",
+    "Grass"
+  ],
+  "abilities": [
+    "Effect Spore",
+    "Dry Skin"
+  ],
+  "hidden_ability": "Damp",
+  "height": 1.0,
+  "weight": 29.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 95,
+    "Defense": 80,
+    "Special Attack": 60,
+    "Special Defense": 80,
+    "Speed": 30
+  },
+  "base_experience": 142,
+  "flavor_text": "A host-parasite pair in which the parasite mushroom has taken over the host bug. Prefers damp places.",
+  "flavor_text_ja": "体よりも　大きな　キノコが パラセクトを　操っている。 毒の　胞子を　ばらまく。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "armor",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/19/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/47.png",
+  "image_path": "pokemon_data\\images\\0047_parasect.png"
+}

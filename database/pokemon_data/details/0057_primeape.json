@@ -1,0 +1,38 @@
+{
+  "id": 57,
+  "name": "Primeape",
+  "name_ja": "オコリザル",
+  "name_zh": "火暴猴",
+  "genus": "Pig Monkey Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Vital Spirit",
+    "Anger Point"
+  ],
+  "hidden_ability": "Defiant",
+  "height": 1.0,
+  "weight": 32.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 105,
+    "Defense": 60,
+    "Special Attack": 60,
+    "Special Defense": 70,
+    "Speed": 95
+  },
+  "base_experience": 159,
+  "flavor_text": "Always furious and tenacious to boot. It will not abandon chasing its quarry until it is caught.",
+  "flavor_text_ja": "まわりに　だれも　いないときだけは 怒るのを　やめている。しかし それを　見るのは　難しい。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/24/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png",
+  "image_path": "pokemon_data\\images\\0057_primeape.png"
+}

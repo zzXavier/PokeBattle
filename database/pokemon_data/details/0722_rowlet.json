@@ -1,0 +1,38 @@
+{
+  "id": 722,
+  "name": "Rowlet",
+  "name_ja": "モクロー",
+  "name_zh": "木木枭",
+  "genus": "Grass Quill Pokémon",
+  "types": [
+    "Grass",
+    "Flying"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Long Reach",
+  "height": 0.3,
+  "weight": 1.5,
+  "base_stats": {
+    "Hp": 68,
+    "Attack": 55,
+    "Defense": 55,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 42
+  },
+  "base_experience": 64,
+  "flavor_text": "This wary Pokémon uses photosynthesis to store up energy during the day, while becoming active at night.",
+  "flavor_text_ja": "警戒心が　強い。　昼は 光合成で　力を　溜めて 夜になったら　活動開始。",
+  "generation": "GEN VII",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/374/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/722.png",
+  "image_path": "pokemon_data\\images\\0722_rowlet.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 263,
+  "name": "Zigzagoon",
+  "name_ja": "ジグザグマ",
+  "name_zh": "蛇纹熊",
+  "genus": "Tiny Raccoon Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Pickup",
+    "Gluttony"
+  ],
+  "hidden_ability": "Quick Feet",
+  "height": 0.4,
+  "weight": 17.5,
+  "base_stats": {
+    "Hp": 38,
+    "Attack": 30,
+    "Defense": 41,
+    "Special Attack": 30,
+    "Special Defense": 41,
+    "Speed": 60
+  },
+  "base_experience": 56,
+  "flavor_text": "ZIGZAGOON restlessly wanders everywhere at all times. This POKéMON does so because it is very curious. It becomes interested in anything that it happens to see.",
+  "flavor_text_ja": "ジグザグに　歩いて　草陰や 地面に　埋まっている　宝物を 見つけるのが　得意な　ポケモン。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/134/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/263.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/263.png",
+  "image_path": "pokemon_data\\images\\0263_zigzagoon.png"
+}

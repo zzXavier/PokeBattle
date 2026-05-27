@@ -1,0 +1,37 @@
+{
+  "id": 352,
+  "name": "Kecleon",
+  "name_ja": "カクレオン",
+  "name_zh": "变隐龙",
+  "genus": "Color Swap Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Color Change"
+  ],
+  "hidden_ability": "Protean",
+  "height": 1.0,
+  "weight": 22.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 90,
+    "Defense": 70,
+    "Special Attack": 60,
+    "Special Defense": 120,
+    "Speed": 40
+  },
+  "base_experience": 154,
+  "flavor_text": "It changes body color to blend in with its surroundings. It also changes color if it is happy or sad.",
+  "flavor_text_ja": "体の　色を　自由に　変える 能力を　持つ。お腹にある ギザギザ模様　だけは　変わらない。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/180/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/352.png",
+  "image_path": "pokemon_data\\images\\0352_kecleon.png"
+}

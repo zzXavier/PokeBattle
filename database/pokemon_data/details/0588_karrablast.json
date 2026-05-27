@@ -1,0 +1,38 @@
+{
+  "id": 588,
+  "name": "Karrablast",
+  "name_ja": "カブルモ",
+  "name_zh": "盖盖虫",
+  "genus": "Clamping Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Swarm",
+    "Shed Skin"
+  ],
+  "hidden_ability": "No Guard",
+  "height": 0.5,
+  "weight": 5.9,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 75,
+    "Defense": 45,
+    "Special Attack": 40,
+    "Special Defense": 45,
+    "Speed": 60
+  },
+  "base_experience": 63,
+  "flavor_text": "These mysterious Pokémon evolve when they receive electrical stimulation while they are in the same place as Shelmet.",
+  "flavor_text_ja": "チョボマキと　一緒に　いるときに 電気的な　刺激を　受けると 進化する　不思議な　ポケモンだ。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/299/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/588.png",
+  "image_path": "pokemon_data\\images\\0588_karrablast.png"
+}

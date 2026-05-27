@@ -1,0 +1,39 @@
+{
+  "id": 163,
+  "name": "Hoothoot",
+  "name_ja": "ホーホー",
+  "name_zh": "咕咕",
+  "genus": "Owl Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Insomnia",
+    "Keen Eye"
+  ],
+  "hidden_ability": "Tinted Lens",
+  "height": 0.7,
+  "weight": 21.2,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 30,
+    "Defense": 30,
+    "Special Attack": 36,
+    "Special Defense": 56,
+    "Speed": 50
+  },
+  "base_experience": 52,
+  "flavor_text": "It always stands on one foot. It changes feet so fast, the movement can rarely be seen.",
+  "flavor_text_ja": "体内の　時間の　間隔は どんなときでも　正確で 決まった　リズムで　首をかしげる。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/83/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/163.png",
+  "image_path": "pokemon_data\\images\\0163_hoothoot.png"
+}

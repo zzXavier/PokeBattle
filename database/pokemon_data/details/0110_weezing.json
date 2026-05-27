@@ -1,0 +1,38 @@
+{
+  "id": 110,
+  "name": "Weezing",
+  "name_ja": "マタドガス",
+  "name_zh": "双弹瓦斯",
+  "genus": "Poison Gas Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Levitate",
+    "Neutralizing Gas"
+  ],
+  "hidden_ability": "Stench",
+  "height": 1.2,
+  "weight": 9.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 90,
+    "Defense": 120,
+    "Special Attack": 85,
+    "Special Defense": 70,
+    "Speed": 60
+  },
+  "base_experience": 172,
+  "flavor_text": "Where two kinds of poison gases meet, 2 KOFFINGs can fuse into a WEEZING over many years.",
+  "flavor_text_ja": "どちらかが　ふくらむと　片方は しぼむ　双子の　ドガース。いつも 体内の　毒ガスを　混ぜている。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "heads",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/49/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/110.png",
+  "image_path": "pokemon_data\\images\\0110_weezing.png"
+}

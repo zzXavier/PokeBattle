@@ -1,0 +1,37 @@
+{
+  "id": 641,
+  "name": "Tornadus-incarnate",
+  "name_ja": "トルネロス",
+  "name_zh": "龙卷云",
+  "genus": "Cyclone Pokémon",
+  "types": [
+    "Flying"
+  ],
+  "abilities": [
+    "Prankster"
+  ],
+  "hidden_ability": "Defiant",
+  "height": 1.5,
+  "weight": 63.0,
+  "base_stats": {
+    "Hp": 79,
+    "Attack": 115,
+    "Defense": 70,
+    "Special Attack": 125,
+    "Special Defense": 80,
+    "Speed": 111
+  },
+  "base_experience": 261,
+  "flavor_text": "The lower half of its body is wrapped in a cloud of energy. It zooms through the sky at 200 mph.",
+  "flavor_text_ja": "雲のような　エネルギー体に 下半身が　包まれている。 時速３００キロで　空を　飛ぶ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/328/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/641.png",
+  "image_path": "pokemon_data\\images\\0641_tornadus-incarnate.png"
+}

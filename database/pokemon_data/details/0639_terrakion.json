@@ -1,0 +1,38 @@
+{
+  "id": 639,
+  "name": "Terrakion",
+  "name_ja": "テラキオン",
+  "name_zh": "代拉基翁",
+  "genus": "Cavern Pokémon",
+  "types": [
+    "Rock",
+    "Fighting"
+  ],
+  "abilities": [
+    "Justified"
+  ],
+  "hidden_ability": "",
+  "height": 1.9,
+  "weight": 260.0,
+  "base_stats": {
+    "Hp": 91,
+    "Attack": 129,
+    "Defense": 90,
+    "Special Attack": 72,
+    "Special Defense": 90,
+    "Speed": 108
+  },
+  "base_experience": 261,
+  "flavor_text": "This Pokémon came to the defense of Pokémon that had lost their homes in a war among humans.",
+  "flavor_text_ja": "巨大な　城壁を 一撃で　突破するほどの　突進力。 伝説で　語られる　ポケモン。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/326/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/639.png",
+  "image_path": "pokemon_data\\images\\0639_terrakion.png"
+}

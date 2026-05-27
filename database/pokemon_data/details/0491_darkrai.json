@@ -1,0 +1,37 @@
+{
+  "id": 491,
+  "name": "Darkrai",
+  "name_ja": "ダークライ",
+  "name_zh": "达克莱伊",
+  "genus": "Pitch-Black Pokémon",
+  "types": [
+    "Dark"
+  ],
+  "abilities": [
+    "Bad Dreams"
+  ],
+  "hidden_ability": "",
+  "height": 1.5,
+  "weight": 50.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 90,
+    "Defense": 90,
+    "Special Attack": 135,
+    "Special Defense": 90,
+    "Speed": 125
+  },
+  "base_experience": 270,
+  "flavor_text": "It can lull people to sleep and make them dream. It is active during nights of the new moon.",
+  "flavor_text_ja": "深い　眠りに　誘う　力で 人や　ポケモンに　悪夢を　見せて 自分の　縄張りから　追い出す。",
+  "generation": "GEN IV",
+  "color": "black",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/252/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/491.png",
+  "image_path": "pokemon_data\\images\\0491_darkrai.png"
+}

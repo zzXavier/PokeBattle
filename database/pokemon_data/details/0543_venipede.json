@@ -1,0 +1,39 @@
+{
+  "id": 543,
+  "name": "Venipede",
+  "name_ja": "フシデ",
+  "name_zh": "百足蜈蚣",
+  "genus": "Centipede Pokémon",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Swarm"
+  ],
+  "hidden_ability": "Speed Boost",
+  "height": 0.4,
+  "weight": 5.3,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 45,
+    "Defense": 59,
+    "Special Attack": 30,
+    "Special Defense": 39,
+    "Speed": 57
+  },
+  "base_experience": 52,
+  "flavor_text": "Its bite injects a potent poison, enough to paralyze large bird Pokémon that try to prey on it.",
+  "flavor_text_ja": "頭と　尻尾の　触角で まわりの　様子を　探る。 非常に　凶暴な　性格。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/277/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/543.png",
+  "image_path": "pokemon_data\\images\\0543_venipede.png"
+}

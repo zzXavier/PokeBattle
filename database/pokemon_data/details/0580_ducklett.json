@@ -1,0 +1,39 @@
+{
+  "id": 580,
+  "name": "Ducklett",
+  "name_ja": "コアルヒー",
+  "name_zh": "鸭宝宝",
+  "genus": "Water Bird Pokémon",
+  "types": [
+    "Water",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Big Pecks"
+  ],
+  "hidden_ability": "Hydration",
+  "height": 0.5,
+  "weight": 5.5,
+  "base_stats": {
+    "Hp": 62,
+    "Attack": 44,
+    "Defense": 50,
+    "Special Attack": 44,
+    "Special Defense": 50,
+    "Speed": 55
+  },
+  "base_experience": 61,
+  "flavor_text": "These bird Pokémon are excellent divers. They swim around in the water eating their favorite food--peat moss.",
+  "flavor_text_ja": "敵に　襲われると　全身の　羽毛から 水しぶきを　出す。 水煙に　紛れて　逃げるのだ。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/295/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/580.png",
+  "image_path": "pokemon_data\\images\\0580_ducklett.png"
+}

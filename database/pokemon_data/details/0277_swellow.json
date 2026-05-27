@@ -1,0 +1,38 @@
+{
+  "id": 277,
+  "name": "Swellow",
+  "name_ja": "オオスバメ",
+  "name_zh": "大王燕",
+  "genus": "Swallow Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Guts"
+  ],
+  "hidden_ability": "Scrappy",
+  "height": 0.7,
+  "weight": 19.8,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 85,
+    "Defense": 60,
+    "Special Attack": 75,
+    "Special Defense": 50,
+    "Speed": 125
+  },
+  "base_experience": 159,
+  "flavor_text": "SWELLOW flies high above our heads, making graceful arcs in the sky. This POKéMON dives at a steep angle as soon as it spots its prey. The hapless prey is tightly grasped by SWELLOW’s clawed feet, preventing escape.",
+  "flavor_text_ja": "２本の　尾羽が　ピンと　立って いれば　健康な　証拠。 優雅に　大空を　飛び回る。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "wings",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/138/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/277.png",
+  "image_path": "pokemon_data\\images\\0277_swellow.png"
+}

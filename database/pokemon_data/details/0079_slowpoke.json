@@ -1,0 +1,39 @@
+{
+  "id": 79,
+  "name": "Slowpoke",
+  "name_ja": "ヤドン",
+  "name_zh": "呆呆兽",
+  "genus": "Dopey Pokémon",
+  "types": [
+    "Water",
+    "Psychic"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 1.2,
+  "weight": 36.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 65,
+    "Defense": 65,
+    "Special Attack": 40,
+    "Special Defense": 40,
+    "Speed": 15
+  },
+  "base_experience": 63,
+  "flavor_text": "Incredibly slow and dopey. It takes 5 seconds for it to feel pain when under attack.",
+  "flavor_text_ja": "いつも　ボーッとしていて　なにを 考えているか　わからない。 尻尾で　エサを　釣るのが　得意。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "quadruped",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/33/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png",
+  "image_path": "pokemon_data\\images\\0079_slowpoke.png"
+}

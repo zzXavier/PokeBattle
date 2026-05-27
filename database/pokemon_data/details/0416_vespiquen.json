@@ -1,0 +1,38 @@
+{
+  "id": 416,
+  "name": "Vespiquen",
+  "name_ja": "ビークイン",
+  "name_zh": "蜂女王",
+  "genus": "Beehive Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 1.2,
+  "weight": 38.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 80,
+    "Defense": 102,
+    "Special Attack": 80,
+    "Special Defense": 102,
+    "Speed": 40
+  },
+  "base_experience": 166,
+  "flavor_text": "Its abdomen is a honeycomb for grubs. It raises its grubs on honey collected by COMBEE.",
+  "flavor_text_ja": "胴体は　子供たちの　巣穴。 いろんな　フェロモンを　だして 子供たちを　自由に　操る。",
+  "generation": "GEN IV",
+  "color": "yellow",
+  "shape": "bug-wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/214/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/416.png",
+  "image_path": "pokemon_data\\images\\0416_vespiquen.png"
+}

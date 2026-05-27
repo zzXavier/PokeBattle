@@ -1,0 +1,38 @@
+{
+  "id": 224,
+  "name": "Octillery",
+  "name_ja": "オクタン",
+  "name_zh": "章鱼桶",
+  "genus": "Jet Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Suction Cups",
+    "Sniper"
+  ],
+  "hidden_ability": "Moody",
+  "height": 0.9,
+  "weight": 28.5,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 105,
+    "Defense": 75,
+    "Special Attack": 105,
+    "Special Defense": 75,
+    "Speed": 45
+  },
+  "base_experience": 168,
+  "flavor_text": "It traps enemies with its suction- cupped tentacles then smashes them with its rock-hard head.",
+  "flavor_text_ja": "穴に　入りたがる　性質で 岩穴や　ツボを　好み　そこから 墨を　噴き出して　攻撃する。",
+  "generation": "GEN II",
+  "color": "red",
+  "shape": "tentacles",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/114/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/224.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/224.png",
+  "image_path": "pokemon_data\\images\\0224_octillery.png"
+}

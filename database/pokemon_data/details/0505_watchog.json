@@ -1,0 +1,38 @@
+{
+  "id": 505,
+  "name": "Watchog",
+  "name_ja": "ミルホッグ",
+  "name_zh": "步哨鼠",
+  "genus": "Lookout Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Illuminate",
+    "Keen Eye"
+  ],
+  "hidden_ability": "Analytic",
+  "height": 1.1,
+  "weight": 27.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 85,
+    "Defense": 69,
+    "Special Attack": 60,
+    "Special Defense": 69,
+    "Speed": 77
+  },
+  "base_experience": 147,
+  "flavor_text": "When they see an enemy, their tails stand high, and they spit the seeds of berries stored in their cheek pouches.",
+  "flavor_text_ja": "体内の　発光物質で 目玉や　体を　光らせ 襲ってきた　敵を　ひるませる。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/259/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/505.png",
+  "image_path": "pokemon_data\\images\\0505_watchog.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 390,
+  "name": "Chimchar",
+  "name_ja": "ヒコザル",
+  "name_zh": "小火焰猴",
+  "genus": "Chimp Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Iron Fist",
+  "height": 0.5,
+  "weight": 6.2,
+  "base_stats": {
+    "Hp": 44,
+    "Attack": 58,
+    "Defense": 44,
+    "Special Attack": 58,
+    "Special Defense": 44,
+    "Speed": 61
+  },
+  "base_experience": 62,
+  "flavor_text": "It agilely scales sheer cliffs to live atop craggy mountains. Its fire is put out when it sleeps.",
+  "flavor_text_ja": "お尻の　炎は お腹で　作られた　ガスが　燃料。 雨に　ぬれても　消えない。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/204/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/390.png",
+  "image_path": "pokemon_data\\images\\0390_chimchar.png"
+}

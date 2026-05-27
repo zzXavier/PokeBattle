@@ -1,0 +1,38 @@
+{
+  "id": 680,
+  "name": "Doublade",
+  "name_ja": "ニダンギル",
+  "name_zh": "双剑鞘",
+  "genus": "Sword Pokémon",
+  "types": [
+    "Steel",
+    "Ghost"
+  ],
+  "abilities": [
+    "No Guard"
+  ],
+  "hidden_ability": "",
+  "height": 0.8,
+  "weight": 4.5,
+  "base_stats": {
+    "Hp": 59,
+    "Attack": 110,
+    "Defense": 150,
+    "Special Attack": 45,
+    "Special Defense": 49,
+    "Speed": 35
+  },
+  "base_experience": 157,
+  "flavor_text": "When Honedge evolves, it divides into two swords, which cooperate via telepathy to coordinate attacks and slash their enemies to ribbons.",
+  "flavor_text_ja": "進化して　２本に　分裂した。 テレパシーで　会話して 連係攻撃で　敵を　切り刻む。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "heads",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/349/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/680.png",
+  "image_path": "pokemon_data\\images\\0680_doublade.png"
+}

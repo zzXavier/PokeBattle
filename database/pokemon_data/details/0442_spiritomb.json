@@ -1,0 +1,38 @@
+{
+  "id": 442,
+  "name": "Spiritomb",
+  "name_ja": "ミカルゲ",
+  "name_zh": "花岩怪",
+  "genus": "Forbidden Pokémon",
+  "types": [
+    "Ghost",
+    "Dark"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 1.0,
+  "weight": 108.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 92,
+    "Defense": 108,
+    "Special Attack": 92,
+    "Special Defense": 108,
+    "Speed": 35
+  },
+  "base_experience": 170,
+  "flavor_text": "A Pokémon that was formed by 108 spirits. It is bound to a fissure in an odd keystone.",
+  "flavor_text_ja": "１０８個の　魂が　集まって 生まれた　ポケモン。 要石の　ひび割れに　つながれている。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/229/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/442.png",
+  "image_path": "pokemon_data\\images\\0442_spiritomb.png"
+}

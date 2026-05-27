@@ -1,0 +1,39 @@
+{
+  "id": 537,
+  "name": "Seismitoad",
+  "name_ja": "ガマゲロゲ",
+  "name_zh": "蟾蜍王",
+  "genus": "Vibration Pokémon",
+  "types": [
+    "Water",
+    "Ground"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Poison Touch"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 1.5,
+  "weight": 62.0,
+  "base_stats": {
+    "Hp": 105,
+    "Attack": 95,
+    "Defense": 75,
+    "Special Attack": 85,
+    "Special Defense": 75,
+    "Speed": 74
+  },
+  "base_experience": 229,
+  "flavor_text": "They shoot paralyzing liquid from their head bumps. They use vibration to hurt their opponents.",
+  "flavor_text_ja": "こぶしの　コブを　振動させると パンチの　威力が　倍増する。 一撃で　大岩を　粉砕。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/273/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/537.png",
+  "image_path": "pokemon_data\\images\\0537_seismitoad.png"
+}

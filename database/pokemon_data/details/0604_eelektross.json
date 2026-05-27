@@ -1,0 +1,37 @@
+{
+  "id": 604,
+  "name": "Eelektross",
+  "name_ja": "シビルドン",
+  "name_zh": "麻麻鳗鱼王",
+  "genus": "EleFish Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 2.1,
+  "weight": 80.5,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 115,
+    "Defense": 80,
+    "Special Attack": 105,
+    "Special Defense": 80,
+    "Speed": 50
+  },
+  "base_experience": 232,
+  "flavor_text": "They crawl out of the ocean using their arms. They will attack prey on shore and immediately drag it into the ocean.",
+  "flavor_text_ja": "吸盤の　口で　獲物に　吸いつき 食いこませた　キバから 電気を　流して　感電させる。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/306/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/604.png",
+  "image_path": "pokemon_data\\images\\0604_eelektross.png"
+}

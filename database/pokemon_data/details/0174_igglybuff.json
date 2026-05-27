@@ -1,0 +1,39 @@
+{
+  "id": 174,
+  "name": "Igglybuff",
+  "name_ja": "ププリン",
+  "name_zh": "宝宝丁",
+  "genus": "Balloon Pokémon",
+  "types": [
+    "Normal",
+    "Fairy"
+  ],
+  "abilities": [
+    "Cute Charm",
+    "Competitive"
+  ],
+  "hidden_ability": "Friend Guard",
+  "height": 0.3,
+  "weight": 1.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 30,
+    "Defense": 15,
+    "Special Attack": 40,
+    "Special Defense": 20,
+    "Speed": 15
+  },
+  "base_experience": 42,
+  "flavor_text": "It has a very soft body. If it starts to roll, it will bounce all over and be impossible to stop.",
+  "flavor_text_ja": "短い　脚で　歩くより やわらかい　体を　使って 飛び跳ねながら　動き回る。",
+  "generation": "GEN II",
+  "color": "pink",
+  "shape": "humanoid",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/16/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/174.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/174.png",
+  "image_path": "pokemon_data\\images\\0174_igglybuff.png"
+}

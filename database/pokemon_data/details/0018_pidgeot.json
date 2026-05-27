@@ -1,0 +1,39 @@
+{
+  "id": 18,
+  "name": "Pidgeot",
+  "name_ja": "ピジョット",
+  "name_zh": "大比鸟",
+  "genus": "Bird Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Tangled Feet"
+  ],
+  "hidden_ability": "Big Pecks",
+  "height": 1.5,
+  "weight": 39.5,
+  "base_stats": {
+    "Hp": 83,
+    "Attack": 80,
+    "Defense": 75,
+    "Special Attack": 70,
+    "Special Defense": 70,
+    "Speed": 101
+  },
+  "base_experience": 216,
+  "flavor_text": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP.",
+  "flavor_text_ja": "エサを　探すとき　水面　すれすれを 滑るように　飛んで コイキングなどを　わしづかみにする。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/6/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png",
+  "image_path": "pokemon_data\\images\\0018_pidgeot.png"
+}

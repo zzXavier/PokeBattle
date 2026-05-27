@@ -1,0 +1,38 @@
+{
+  "id": 13,
+  "name": "Weedle",
+  "name_ja": "ビードル",
+  "name_zh": "独角虫",
+  "genus": "Hairy Bug Pokémon",
+  "types": [
+    "Bug",
+    "Poison"
+  ],
+  "abilities": [
+    "Shield Dust"
+  ],
+  "hidden_ability": "Run Away",
+  "height": 0.3,
+  "weight": 3.2,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 35,
+    "Defense": 30,
+    "Special Attack": 20,
+    "Special Defense": 20,
+    "Speed": 50
+  },
+  "base_experience": 39,
+  "flavor_text": "Often found in forests, eating leaves. It has a sharp venomous stinger on its head.",
+  "flavor_text_ja": "森や　草地に　多く　生息。 頭の　先に　５センチぐらいの 小さく　鋭い　毒針を持つ。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "armor",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/5/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png",
+  "image_path": "pokemon_data\\images\\0013_weedle.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 37,
+  "name": "Vulpix",
+  "name_ja": "ロコン",
+  "name_zh": "六尾",
+  "genus": "Fox Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Flash Fire"
+  ],
+  "hidden_ability": "Drought",
+  "height": 0.6,
+  "weight": 9.9,
+  "base_stats": {
+    "Hp": 38,
+    "Attack": 41,
+    "Defense": 40,
+    "Special Attack": 50,
+    "Special Defense": 65,
+    "Speed": 65
+  },
+  "base_experience": 60,
+  "flavor_text": "At the time of birth, it has just one tail. The tail splits from its tip as it grows older.",
+  "flavor_text_ja": "生まれたとき　尻尾は　真っ白で １本しかない。育つと　やがて 先が　分かれて　尻尾が　増える。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/15/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png",
+  "image_path": "pokemon_data\\images\\0037_vulpix.png"
+}

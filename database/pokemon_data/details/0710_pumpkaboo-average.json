@@ -1,0 +1,39 @@
+{
+  "id": 710,
+  "name": "Pumpkaboo-average",
+  "name_ja": "バケッチャ",
+  "name_zh": "南瓜精",
+  "genus": "Pumpkin Pokémon",
+  "types": [
+    "Ghost",
+    "Grass"
+  ],
+  "abilities": [
+    "Pickup",
+    "Frisk"
+  ],
+  "hidden_ability": "Insomnia",
+  "height": 0.4,
+  "weight": 5.0,
+  "base_stats": {
+    "Hp": 49,
+    "Attack": 66,
+    "Defense": 70,
+    "Special Attack": 44,
+    "Special Defense": 55,
+    "Speed": 51
+  },
+  "base_experience": 67,
+  "flavor_text": "The pumpkin body is inhabited by a spirit trapped in this world. As the sun sets, it becomes restless and active.",
+  "flavor_text_ja": "成仏できない　魂を カボチャの　体に　入れている。 日暮れと　ともに　動きはじめる。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/365/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/710.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/710.png",
+  "image_path": "pokemon_data\\images\\0710_pumpkaboo-average.png"
+}

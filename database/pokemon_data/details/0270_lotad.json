@@ -1,0 +1,39 @@
+{
+  "id": 270,
+  "name": "Lotad",
+  "name_ja": "ハスボー",
+  "name_zh": "莲叶童子",
+  "genus": "Water Weed Pokémon",
+  "types": [
+    "Water",
+    "Grass"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Rain Dish"
+  ],
+  "hidden_ability": "Own Tempo",
+  "height": 0.5,
+  "weight": 2.6,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 30,
+    "Defense": 30,
+    "Special Attack": 40,
+    "Special Defense": 50,
+    "Speed": 30
+  },
+  "base_experience": 44,
+  "flavor_text": "It searches about for clean water. If it does not drink water for too long, the leaf on its head wilts.",
+  "flavor_text_ja": "水草に　そっくりな　ポケモン。 泳げない　ポケモンを　葉っぱに 乗せて　向こう岸まで　運ぶ。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "armor",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/136/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/270.png",
+  "image_path": "pokemon_data\\images\\0270_lotad.png"
+}

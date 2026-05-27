@@ -1,0 +1,39 @@
+{
+  "id": 73,
+  "name": "Tentacruel",
+  "name_ja": "ドククラゲ",
+  "name_zh": "毒刺水母",
+  "genus": "Jellyfish Pokémon",
+  "types": [
+    "Water",
+    "Poison"
+  ],
+  "abilities": [
+    "Clear Body",
+    "Liquid Ooze"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 1.6,
+  "weight": 55.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 70,
+    "Defense": 65,
+    "Special Attack": 80,
+    "Special Defense": 120,
+    "Speed": 100
+  },
+  "base_experience": 180,
+  "flavor_text": "The tentacles are normally kept short. On hunts, they are extended to ensnare and immobilize prey.",
+  "flavor_text_ja": "触手は　普段　短くて 獲物を　刺すときに 長く　伸びて　絡みつくのだ。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "tentacles",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/30/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/73.png",
+  "image_path": "pokemon_data\\images\\0073_tentacruel.png"
+}

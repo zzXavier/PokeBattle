@@ -1,0 +1,38 @@
+{
+  "id": 535,
+  "name": "Tympole",
+  "name_ja": "オタマロ",
+  "name_zh": "圆蝌蚪",
+  "genus": "Tadpole Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Hydration"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 0.5,
+  "weight": 4.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 50,
+    "Defense": 40,
+    "Special Attack": 50,
+    "Special Defense": 40,
+    "Speed": 64
+  },
+  "base_experience": 59,
+  "flavor_text": "They warn others of danger by vibrating their cheeks to create a high-pitched sound.",
+  "flavor_text_ja": "ほほの　振動膜を　震わせ 人には　きこえない　音波を　だし 仲間たちに　危険を　伝える。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/273/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/535.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/535.png",
+  "image_path": "pokemon_data\\images\\0535_tympole.png"
+}

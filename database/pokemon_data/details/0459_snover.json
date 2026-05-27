@@ -1,0 +1,38 @@
+{
+  "id": 459,
+  "name": "Snover",
+  "name_ja": "ユキカブリ",
+  "name_zh": "雪笠怪",
+  "genus": "Frost Tree Pokémon",
+  "types": [
+    "Grass",
+    "Ice"
+  ],
+  "abilities": [
+    "Snow Warning"
+  ],
+  "hidden_ability": "Soundproof",
+  "height": 1.0,
+  "weight": 50.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 62,
+    "Defense": 50,
+    "Special Attack": 62,
+    "Special Defense": 60,
+    "Speed": 40
+  },
+  "base_experience": 67,
+  "flavor_text": "It lives on snowy mountains. Having had little contact with humans, it is boldly inquisitive.",
+  "flavor_text_ja": "寒い　季節は　山の　ふもとまで 降りてくるが　春に　なると 雪が　残る　山頂に　戻っていく。",
+  "generation": "GEN IV",
+  "color": "white",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/239/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/459.png",
+  "image_path": "pokemon_data\\images\\0459_snover.png"
+}

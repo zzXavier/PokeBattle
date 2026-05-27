@@ -1,0 +1,39 @@
+{
+  "id": 322,
+  "name": "Numel",
+  "name_ja": "ドンメル",
+  "name_zh": "呆火驼",
+  "genus": "Numb Pokémon",
+  "types": [
+    "Fire",
+    "Ground"
+  ],
+  "abilities": [
+    "Oblivious",
+    "Simple"
+  ],
+  "hidden_ability": "Own Tempo",
+  "height": 0.7,
+  "weight": 24.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 60,
+    "Defense": 40,
+    "Special Attack": 65,
+    "Special Defense": 45,
+    "Speed": 35
+  },
+  "base_experience": 61,
+  "flavor_text": "NUMEL is extremely dull witted - it doesn’t notice being hit. However, it can’t stand hunger for even a second. This POKéMON’s body is a seething cauldron of boiling magma.",
+  "flavor_text_ja": "灼熱の　マグマを　背中の コブに　ためている。雨に　当たると マグマが　冷えて　動きが　鈍る。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/162/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/322.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/322.png",
+  "image_path": "pokemon_data\\images\\0322_numel.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 447,
+  "name": "Riolu",
+  "name_ja": "リオル",
+  "name_zh": "利欧路",
+  "genus": "Emanation Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Steadfast",
+    "Inner Focus"
+  ],
+  "hidden_ability": "Prankster",
+  "height": 0.7,
+  "weight": 20.2,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 70,
+    "Defense": 40,
+    "Special Attack": 35,
+    "Special Defense": 40,
+    "Speed": 60
+  },
+  "base_experience": 57,
+  "flavor_text": "The aura that emanates from its body intensifies to alert others if it is afraid or sad.",
+  "flavor_text_ja": "感情で　形が　変わる 波動を　だしあって　仲間同士 コミュニケーションを　とっている。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/232/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/447.png",
+  "image_path": "pokemon_data\\images\\0447_riolu.png"
+}

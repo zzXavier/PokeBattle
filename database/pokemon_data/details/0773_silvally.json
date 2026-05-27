@@ -1,0 +1,37 @@
+{
+  "id": 773,
+  "name": "Silvally",
+  "name_ja": "シルヴァディ",
+  "name_zh": "银伴战兽",
+  "genus": "Synthetic Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Rks System"
+  ],
+  "hidden_ability": "",
+  "height": 2.3,
+  "weight": 100.5,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 95,
+    "Defense": 95,
+    "Special Attack": 95,
+    "Special Defense": 95,
+    "Speed": 95
+  },
+  "base_experience": 257,
+  "flavor_text": "Its trust in its partner is what awakens it. This Pokémon is capable of changing its type, a flexibility that is well displayed in battle.",
+  "flavor_text_ja": "パートナーとの　信頼で　覚醒。 自在に　タイプを　チェンジする 能力を　発揮し　戦う。",
+  "generation": "GEN VII",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/399/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/773.png",
+  "image_path": "pokemon_data\\images\\0773_silvally.png"
+}

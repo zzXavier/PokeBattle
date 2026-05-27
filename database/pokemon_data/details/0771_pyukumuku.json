@@ -1,0 +1,37 @@
+{
+  "id": 771,
+  "name": "Pyukumuku",
+  "name_ja": "ナマコブシ",
+  "name_zh": "拳海参",
+  "genus": "Sea Cucumber Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Innards Out"
+  ],
+  "hidden_ability": "Unaware",
+  "height": 0.3,
+  "weight": 1.2,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 60,
+    "Defense": 130,
+    "Special Attack": 30,
+    "Special Defense": 130,
+    "Speed": 5
+  },
+  "base_experience": 144,
+  "flavor_text": "It’s covered in a slime that keeps its skin moist, allowing it to stay on land for days without drying up.",
+  "flavor_text_ja": "ビーチなど　浅い　海に　棲む。 身体から　体内器官を　だして 餌を　捕ったり　敵と　戦う。",
+  "generation": "GEN VII",
+  "color": "black",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/398/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/771.png",
+  "image_path": "pokemon_data\\images\\0771_pyukumuku.png"
+}

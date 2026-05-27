@@ -1,0 +1,38 @@
+{
+  "id": 149,
+  "name": "Dragonite",
+  "name_ja": "カイリュー",
+  "name_zh": "快龙",
+  "genus": "Dragon Pokémon",
+  "types": [
+    "Dragon",
+    "Flying"
+  ],
+  "abilities": [
+    "Inner Focus"
+  ],
+  "hidden_ability": "Multiscale",
+  "height": 2.2,
+  "weight": 210.0,
+  "base_stats": {
+    "Hp": 91,
+    "Attack": 134,
+    "Defense": 95,
+    "Special Attack": 100,
+    "Special Defense": 100,
+    "Speed": 80
+  },
+  "base_experience": 270,
+  "flavor_text": "An extremely rarely seen marine POKéMON. Its intelligence is said to match that of humans.",
+  "flavor_text_ja": "大きな　体格で　空を　飛ぶ。 地球を　約１６時間で １周してしまう。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/76/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/149.png",
+  "image_path": "pokemon_data\\images\\0149_dragonite.png"
+}

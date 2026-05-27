@@ -1,0 +1,38 @@
+{
+  "id": 801,
+  "name": "Magearna",
+  "name_ja": "マギアナ",
+  "name_zh": "玛机雅娜",
+  "genus": "Artificial Pokémon",
+  "types": [
+    "Steel",
+    "Fairy"
+  ],
+  "abilities": [
+    "Soul Heart"
+  ],
+  "hidden_ability": "",
+  "height": 1.0,
+  "weight": 80.5,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 95,
+    "Defense": 115,
+    "Special Attack": 130,
+    "Special Defense": 115,
+    "Speed": 65
+  },
+  "base_experience": 270,
+  "flavor_text": "This artificial Pokémon, constructed more than 500 years ago, can understand human speech but cannot itself speak.",
+  "flavor_text_ja": "５００年以上前に　造られた 人造ポケモン。　人の　言葉を 理解するが　しゃべれない。",
+  "generation": "GEN VII",
+  "color": "gray",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/422/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/801.png",
+  "image_path": "pokemon_data\\images\\0801_magearna.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 147,
+  "name": "Dratini",
+  "name_ja": "ミニリュウ",
+  "name_zh": "迷你龙",
+  "genus": "Dragon Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Shed Skin"
+  ],
+  "hidden_ability": "Marvel Scale",
+  "height": 1.8,
+  "weight": 3.3,
+  "base_stats": {
+    "Hp": 41,
+    "Attack": 64,
+    "Defense": 45,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 50
+  },
+  "base_experience": 60,
+  "flavor_text": "Long considered a mythical POKéMON until recently when a small colony was found living underwater.",
+  "flavor_text_ja": "目撃者が　少ないために 幻のポケモンと　呼ばれていた。 脱皮した　皮が　見つかっている。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "squiggle",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/76/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/147.png",
+  "image_path": "pokemon_data\\images\\0147_dratini.png"
+}

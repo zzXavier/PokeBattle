@@ -1,0 +1,38 @@
+{
+  "id": 788,
+  "name": "Tapu-fini",
+  "name_ja": "カプ・レヒレ",
+  "name_zh": "卡璞・鳍鳍",
+  "genus": "Land Spirit Pokémon",
+  "types": [
+    "Water",
+    "Fairy"
+  ],
+  "abilities": [
+    "Misty Surge"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 1.3,
+  "weight": 21.2,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 75,
+    "Defense": 115,
+    "Special Attack": 95,
+    "Special Defense": 130,
+    "Speed": 85
+  },
+  "base_experience": 257,
+  "flavor_text": "The dense fog it creates brings the downfall and destruction of its confused enemies. Ocean currents are the source of its energy.",
+  "flavor_text_ja": "深い霧で　敵を　惑わせ 自滅させる　恐ろしさを　持つ。 海流が　エネルギーの　源。",
+  "generation": "GEN VII",
+  "color": "purple",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/412/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/788.png",
+  "image_path": "pokemon_data\\images\\0788_tapu-fini.png"
+}

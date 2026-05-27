@@ -1,0 +1,39 @@
+{
+  "id": 342,
+  "name": "Crawdaunt",
+  "name_ja": "シザリガー",
+  "name_zh": "铁螯龙虾",
+  "genus": "Rogue Pokémon",
+  "types": [
+    "Water",
+    "Dark"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Adaptability",
+  "height": 1.1,
+  "weight": 32.8,
+  "base_stats": {
+    "Hp": 63,
+    "Attack": 120,
+    "Defense": 85,
+    "Special Attack": 90,
+    "Special Defense": 55,
+    "Speed": 55
+  },
+  "base_experience": 164,
+  "flavor_text": "CRAWDAUNT has an extremely violent nature that compels it to challenge other living things to battle. Other life-forms refuse to live in ponds inhabited by this POKéMON, making them desolate places.",
+  "flavor_text_ja": "池に　住む　ほかの　ポケモンを ハサミで　つまみ上げ　池の　外へ 放り出してしまう　暴れん坊。",
+  "generation": "GEN III",
+  "color": "red",
+  "shape": "armor",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/174/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/342.png",
+  "image_path": "pokemon_data\\images\\0342_crawdaunt.png"
+}

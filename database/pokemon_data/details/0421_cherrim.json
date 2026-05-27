@@ -1,0 +1,37 @@
+{
+  "id": 421,
+  "name": "Cherrim",
+  "name_ja": "チェリム",
+  "name_zh": "樱花儿",
+  "genus": "Blossom Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Flower Gift"
+  ],
+  "hidden_ability": "",
+  "height": 0.5,
+  "weight": 9.3,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 60,
+    "Defense": 70,
+    "Special Attack": 87,
+    "Special Defense": 78,
+    "Speed": 85
+  },
+  "base_experience": 158,
+  "flavor_text": "It blooms during times of strong sunlight. It tries to make up for everything it endured as a bud.",
+  "flavor_text_ja": "つぼみが　太陽の　光を　浴びて 花びらを　広げると 活発に　動くように　なる。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "legs",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/217/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/421.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/421.png",
+  "image_path": "pokemon_data\\images\\0421_cherrim.png"
+}

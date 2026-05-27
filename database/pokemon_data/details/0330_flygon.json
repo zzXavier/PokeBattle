@@ -1,0 +1,38 @@
+{
+  "id": 330,
+  "name": "Flygon",
+  "name_ja": "フライゴン",
+  "name_zh": "沙漠蜻蜓",
+  "genus": "Mystic Pokémon",
+  "types": [
+    "Ground",
+    "Dragon"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 2.0,
+  "weight": 82.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 100,
+    "Defense": 80,
+    "Special Attack": 80,
+    "Special Defense": 80,
+    "Speed": 100
+  },
+  "base_experience": 234,
+  "flavor_text": "FLYGON is nicknamed “the elemental  spirit of the desert.” Because its flapping wings whip up a cloud of sand, this POKéMON is always enveloped in a sandstorm while flying.",
+  "flavor_text_ja": "羽の　羽ばたきで　砂漠の　砂を 巻き上げて　姿を　隠す。 赤い　カバーが　砂から　目を　守る。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "wings",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/166/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/330.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/330.png",
+  "image_path": "pokemon_data\\images\\0330_flygon.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 542,
+  "name": "Leavanny",
+  "name_ja": "ハハコモリ",
+  "name_zh": "保姆虫",
+  "genus": "Nurturing Pokémon",
+  "types": [
+    "Bug",
+    "Grass"
+  ],
+  "abilities": [
+    "Swarm",
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 1.2,
+  "weight": 20.5,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 103,
+    "Defense": 80,
+    "Special Attack": 70,
+    "Special Defense": 80,
+    "Speed": 92
+  },
+  "base_experience": 225,
+  "flavor_text": "Upon finding a small Pokémon, it weaves clothing for it from leaves, using the cutters on its arms and sticky silk.",
+  "flavor_text_ja": "幼い　ポケモンを　みつけると 口から　出す　粘着糸で 葉っぱの　服を　縫ってあげる。",
+  "generation": "GEN V",
+  "color": "yellow",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/276/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/542.png",
+  "image_path": "pokemon_data\\images\\0542_leavanny.png"
+}

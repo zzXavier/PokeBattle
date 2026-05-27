@@ -1,0 +1,39 @@
+{
+  "id": 585,
+  "name": "Deerling",
+  "name_ja": "シキジカ",
+  "name_zh": "四季鹿",
+  "genus": "Season Pokémon",
+  "types": [
+    "Normal",
+    "Grass"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Sap Sipper"
+  ],
+  "hidden_ability": "Serene Grace",
+  "height": 0.6,
+  "weight": 19.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 60,
+    "Defense": 50,
+    "Special Attack": 40,
+    "Special Defense": 50,
+    "Speed": 75
+  },
+  "base_experience": 67,
+  "flavor_text": "The color and scent of their fur changes to match the mountain grass. When they sense hostility, they hide in the grass.",
+  "flavor_text_ja": "季節が　変わったとき　だけでなく 気温や　湿度に　よっても 体の色は　少し　変化する。",
+  "generation": "GEN V",
+  "color": "pink",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/297/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/585.png",
+  "image_path": "pokemon_data\\images\\0585_deerling.png"
+}

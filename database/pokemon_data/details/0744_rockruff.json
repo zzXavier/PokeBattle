@@ -1,0 +1,38 @@
+{
+  "id": 744,
+  "name": "Rockruff",
+  "name_ja": "イワンコ",
+  "name_zh": "岩狗狗",
+  "genus": "Puppy Pokémon",
+  "types": [
+    "Rock"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Vital Spirit"
+  ],
+  "hidden_ability": "Steadfast",
+  "height": 0.5,
+  "weight": 9.2,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 65,
+    "Defense": 40,
+    "Special Attack": 30,
+    "Special Defense": 40,
+    "Speed": 60
+  },
+  "base_experience": 56,
+  "flavor_text": "It’s considered to be a good Pokémon for beginners because of its friendliness, but its disposition grows rougher as it grows up.",
+  "flavor_text_ja": "よく　なつくので　初心者に お勧めのポケモンと　いわれるが 育つと　気性は　荒くなる。",
+  "generation": "GEN VII",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/383/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/744.png",
+  "image_path": "pokemon_data\\images\\0744_rockruff.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 10,
+  "name": "Caterpie",
+  "name_ja": "キャタピー",
+  "name_zh": "绿毛虫",
+  "genus": "Worm Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Shield Dust"
+  ],
+  "hidden_ability": "Run Away",
+  "height": 0.3,
+  "weight": 2.9,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 30,
+    "Defense": 35,
+    "Special Attack": 20,
+    "Special Defense": 20,
+    "Speed": 45
+  },
+  "base_experience": 39,
+  "flavor_text": "Its short feet are tipped with suction pads that enable it to tirelessly climb slopes and walls.",
+  "flavor_text_ja": "頭の　触覚から 強烈な　においを　出して 敵を　追い払い　身を守る。",
+  "generation": "GEN I",
+  "color": "green",
+  "shape": "armor",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/4/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png",
+  "image_path": "pokemon_data\\images\\0010_caterpie.png"
+}

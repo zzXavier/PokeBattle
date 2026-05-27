@@ -1,0 +1,38 @@
+{
+  "id": 611,
+  "name": "Fraxure",
+  "name_ja": "オノンド",
+  "name_zh": "斧牙龙",
+  "genus": "Axe Jaw Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Rivalry",
+    "Mold Breaker"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 1.0,
+  "weight": 36.0,
+  "base_stats": {
+    "Hp": 66,
+    "Attack": 117,
+    "Defense": 70,
+    "Special Attack": 40,
+    "Special Defense": 50,
+    "Speed": 67
+  },
+  "base_experience": 144,
+  "flavor_text": "Since a broken tusk will not grow back, they diligently sharpen their tusks on river rocks after they’ve been fighting.",
+  "flavor_text_ja": "大岩を　砕く　キバを　持つ。 縄張りを　巡る　オノンドたちの 争いは　非常に　激しい。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/309/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/611.png",
+  "image_path": "pokemon_data\\images\\0611_fraxure.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 562,
+  "name": "Yamask",
+  "name_ja": "デスマス",
+  "name_zh": "哭哭面具",
+  "genus": "Spirit Pokémon",
+  "types": [
+    "Ghost"
+  ],
+  "abilities": [
+    "Mummy"
+  ],
+  "hidden_ability": "",
+  "height": 0.5,
+  "weight": 1.5,
+  "base_stats": {
+    "Hp": 38,
+    "Attack": 30,
+    "Defense": 85,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 30
+  },
+  "base_experience": 61,
+  "flavor_text": "Each of them carries a mask that used to be its face when it was human. Sometimes they look at it and cry.",
+  "flavor_text_ja": "お墓に　埋葬された　人の 魂が　ポケモンに　変化した。 死ぬ前の　記憶が　残っている。",
+  "generation": "GEN V",
+  "color": "black",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/287/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/562.png",
+  "image_path": "pokemon_data\\images\\0562_yamask.png"
+}

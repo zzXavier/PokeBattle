@@ -1,0 +1,38 @@
+{
+  "id": 573,
+  "name": "Cinccino",
+  "name_ja": "チラチーノ",
+  "name_zh": "奇诺栗鼠",
+  "genus": "Scarf Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Cute Charm",
+    "Technician"
+  ],
+  "hidden_ability": "Skill Link",
+  "height": 0.5,
+  "weight": 7.5,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 95,
+    "Defense": 60,
+    "Special Attack": 65,
+    "Special Defense": 60,
+    "Speed": 115
+  },
+  "base_experience": 165,
+  "flavor_text": "Their white fur is coated in a special oil that makes it easy for them to deflect attacks.",
+  "flavor_text_ja": "白い　体毛は　肌触りが　抜群。 ほこりや　静電気を まったく　寄せつけないのだ。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/292/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/573.png",
+  "image_path": "pokemon_data\\images\\0573_cinccino.png"
+}

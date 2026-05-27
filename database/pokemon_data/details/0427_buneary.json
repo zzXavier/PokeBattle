@@ -1,0 +1,38 @@
+{
+  "id": 427,
+  "name": "Buneary",
+  "name_ja": "ミミロル",
+  "name_zh": "卷卷耳",
+  "genus": "Rabbit Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Run Away",
+    "Klutz"
+  ],
+  "hidden_ability": "Limber",
+  "height": 0.4,
+  "weight": 5.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 66,
+    "Defense": 44,
+    "Special Attack": 44,
+    "Special Defense": 56,
+    "Speed": 85
+  },
+  "base_experience": 70,
+  "flavor_text": "It slams foes by sharply uncoiling its rolled ears. It stings enough to make a grown-up cry in pain.",
+  "flavor_text_ja": "いつも　まるめている　耳を 勢いよく　伸ばすと　大きな 岩も　簡単に　壊せる。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/220/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/427.png",
+  "image_path": "pokemon_data\\images\\0427_buneary.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 278,
+  "name": "Wingull",
+  "name_ja": "キャモメ",
+  "name_zh": "长翅鸥",
+  "genus": "Seagull Pokémon",
+  "types": [
+    "Water",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Hydration"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 0.6,
+  "weight": 9.5,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 30,
+    "Defense": 30,
+    "Special Attack": 55,
+    "Special Defense": 30,
+    "Speed": 85
+  },
+  "base_experience": 54,
+  "flavor_text": "WINGULL has the habit of carrying prey and valuables in its beak and hiding them in all sorts of locations. This POKéMON rides the winds and flies as if it were skating across the sky.",
+  "flavor_text_ja": "長い　翼で　海風を　受けて グライダーのように　滑空する。 休むときは　翼を　折り畳む。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "wings",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/139/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/278.png",
+  "image_path": "pokemon_data\\images\\0278_wingull.png"
+}

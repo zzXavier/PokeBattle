@@ -1,0 +1,37 @@
+{
+  "id": 366,
+  "name": "Clamperl",
+  "name_ja": "パールル",
+  "name_zh": "珍珠贝",
+  "genus": "Bivalve Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Shell Armor"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 0.4,
+  "weight": 52.5,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 64,
+    "Defense": 85,
+    "Special Attack": 74,
+    "Special Defense": 55,
+    "Speed": 32
+  },
+  "base_experience": 69,
+  "flavor_text": "CLAMPERL’s sturdy shell is not only good for protection - it is also used for clamping and catching prey. A fully grown CLAMPERL’s shell will be scored with nicks and scratches all over.",
+  "flavor_text_ja": "一生に　１回　進化の　とき サイコパワーを　増幅する 不思議な　真珠を　作るのだ。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "ball",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/188/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/366.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/366.png",
+  "image_path": "pokemon_data\\images\\0366_clamperl.png"
+}

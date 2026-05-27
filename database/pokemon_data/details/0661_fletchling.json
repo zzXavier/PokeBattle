@@ -1,0 +1,38 @@
+{
+  "id": 661,
+  "name": "Fletchling",
+  "name_ja": "ヤヤコマ",
+  "name_zh": "小箭雀",
+  "genus": "Tiny Robin Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Big Pecks"
+  ],
+  "hidden_ability": "Gale Wings",
+  "height": 0.3,
+  "weight": 1.7,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 50,
+    "Defense": 43,
+    "Special Attack": 40,
+    "Special Defense": 38,
+    "Speed": 62
+  },
+  "base_experience": 56,
+  "flavor_text": "These friendly Pokémon send signals to one another with beautiful chirps and tail-feather movements.",
+  "flavor_text_ja": "人懐っこい　性格。美しい　さえずりと 尾羽を　振る　動きで 仲間に　合図を　送る。",
+  "generation": "GEN VI",
+  "color": "red",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/341/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/661.png",
+  "image_path": "pokemon_data\\images\\0661_fletchling.png"
+}

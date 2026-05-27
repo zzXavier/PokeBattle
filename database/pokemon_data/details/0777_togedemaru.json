@@ -1,0 +1,39 @@
+{
+  "id": 777,
+  "name": "Togedemaru",
+  "name_ja": "トゲデマル",
+  "name_zh": "托戈德玛尔",
+  "genus": "Roly-Poly Pokémon",
+  "types": [
+    "Electric",
+    "Steel"
+  ],
+  "abilities": [
+    "Iron Barbs",
+    "Lightning Rod"
+  ],
+  "hidden_ability": "Sturdy",
+  "height": 0.3,
+  "weight": 3.3,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 98,
+    "Defense": 63,
+    "Special Attack": 40,
+    "Special Defense": 73,
+    "Speed": 96
+  },
+  "base_experience": 152,
+  "flavor_text": "The spiny fur on its back is normally at rest. When this Pokémon becomes agitated, its fur stands on end and stabs into its attackers.",
+  "flavor_text_ja": "背中の　ハリの　毛は　普段は 寝ている。　興奮すると　逆立ち 襲ってくる　敵を　突き刺すのだ。",
+  "generation": "GEN VII",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/403/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/777.png",
+  "image_path": "pokemon_data\\images\\0777_togedemaru.png"
+}

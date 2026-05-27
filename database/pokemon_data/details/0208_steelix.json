@@ -1,0 +1,39 @@
+{
+  "id": 208,
+  "name": "Steelix",
+  "name_ja": "ハガネール",
+  "name_zh": "大钢蛇",
+  "genus": "Iron Snake Pokémon",
+  "types": [
+    "Steel",
+    "Ground"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Sturdy"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 9.2,
+  "weight": 400.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 85,
+    "Defense": 200,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 30
+  },
+  "base_experience": 179,
+  "flavor_text": "It is thought its body transformed as a result of iron accumulating internally from swallowing soil.",
+  "flavor_text_ja": "地中の　高い　圧力と　熱で 鍛えられた　体は あらゆる　金属よりも　硬い。",
+  "generation": "GEN II",
+  "color": "gray",
+  "shape": "squiggle",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/41/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/208.png",
+  "image_path": "pokemon_data\\images\\0208_steelix.png"
+}

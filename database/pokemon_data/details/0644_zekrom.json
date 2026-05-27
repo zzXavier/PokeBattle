@@ -1,0 +1,38 @@
+{
+  "id": 644,
+  "name": "Zekrom",
+  "name_ja": "ゼクロム",
+  "name_zh": "捷克罗姆",
+  "genus": "Deep Black Pokémon",
+  "types": [
+    "Dragon",
+    "Electric"
+  ],
+  "abilities": [
+    "Teravolt"
+  ],
+  "hidden_ability": "",
+  "height": 2.9,
+  "weight": 345.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 150,
+    "Defense": 120,
+    "Special Attack": 120,
+    "Special Defense": 100,
+    "Speed": 90
+  },
+  "base_experience": 306,
+  "flavor_text": "Concealing itself in lightning clouds, it flies throughout the Unova region. It creates electricity in its tail.",
+  "flavor_text_ja": "稲妻で　世界を　焼きつくせる 伝説の　ポケモン。理想の 世界を　つくる　人を　補佐する。",
+  "generation": "GEN V",
+  "color": "black",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/331/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/644.png",
+  "image_path": "pokemon_data\\images\\0644_zekrom.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 528,
+  "name": "Swoobat",
+  "name_ja": "ココロモリ",
+  "name_zh": "心蝙蝠",
+  "genus": "Courting Pokémon",
+  "types": [
+    "Psychic",
+    "Flying"
+  ],
+  "abilities": [
+    "Unaware",
+    "Klutz"
+  ],
+  "hidden_ability": "Simple",
+  "height": 0.9,
+  "weight": 10.5,
+  "base_stats": {
+    "Hp": 67,
+    "Attack": 57,
+    "Defense": 55,
+    "Special Attack": 77,
+    "Special Defense": 55,
+    "Speed": 114
+  },
+  "base_experience": 149,
+  "flavor_text": "It emits sound waves of various frequencies from its nose, including some powerful enough to destroy rocks.",
+  "flavor_text_ja": "コンクリートも　壊せるほどの 強い　超音波を　出すとき 尻尾が　激しく　震える。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/269/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/528.png",
+  "image_path": "pokemon_data\\images\\0528_swoobat.png"
+}

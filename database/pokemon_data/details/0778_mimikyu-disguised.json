@@ -1,0 +1,38 @@
+{
+  "id": 778,
+  "name": "Mimikyu-disguised",
+  "name_ja": "ミミッキュ",
+  "name_zh": "谜拟丘",
+  "genus": "Disguise Pokémon",
+  "types": [
+    "Ghost",
+    "Fairy"
+  ],
+  "abilities": [
+    "Disguise"
+  ],
+  "hidden_ability": "",
+  "height": 0.2,
+  "weight": 0.7,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 90,
+    "Defense": 80,
+    "Special Attack": 50,
+    "Special Defense": 105,
+    "Speed": 96
+  },
+  "base_experience": 167,
+  "flavor_text": "Its actual appearance is unknown. A scholar who saw what was under its rag was overwhelmed by terror and died from the shock.",
+  "flavor_text_ja": "正体不明。　ボロ布の 中身を　みた　とある　学者は 恐怖の　あまり　ショック死した。",
+  "generation": "GEN VII",
+  "color": "yellow",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/404/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/778.png",
+  "image_path": "pokemon_data\\images\\0778_mimikyu-disguised.png"
+}

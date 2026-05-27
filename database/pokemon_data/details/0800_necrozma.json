@@ -1,0 +1,37 @@
+{
+  "id": 800,
+  "name": "Necrozma",
+  "name_ja": "ネクロズマ",
+  "name_zh": "奈克洛兹玛",
+  "genus": "Prism Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Prism Armor"
+  ],
+  "hidden_ability": "",
+  "height": 2.4,
+  "weight": 230.0,
+  "base_stats": {
+    "Hp": 97,
+    "Attack": 107,
+    "Defense": 101,
+    "Special Attack": 127,
+    "Special Defense": 89,
+    "Speed": 79
+  },
+  "base_experience": 270,
+  "flavor_text": "Reminiscent of the Ultra Beasts, this life-form, apparently asleep underground, is thought to have come from another world in ancient times.",
+  "flavor_text_ja": "地下で　眠りに　ついていたようだ。 太古に　別世界から　やってきたと おもわれる　ＵＢらしき　生物。",
+  "generation": "GEN VII",
+  "color": "black",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/421/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/800.png",
+  "image_path": "pokemon_data\\images\\0800_necrozma.png"
+}

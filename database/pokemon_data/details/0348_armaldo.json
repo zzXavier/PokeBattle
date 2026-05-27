@@ -1,0 +1,38 @@
+{
+  "id": 348,
+  "name": "Armaldo",
+  "name_ja": "アーマルド",
+  "name_zh": "太古盔甲",
+  "genus": "Plate Pokémon",
+  "types": [
+    "Rock",
+    "Bug"
+  ],
+  "abilities": [
+    "Battle Armor"
+  ],
+  "hidden_ability": "Swift Swim",
+  "height": 1.5,
+  "weight": 68.2,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 125,
+    "Defense": 100,
+    "Special Attack": 70,
+    "Special Defense": 80,
+    "Speed": 45
+  },
+  "base_experience": 173,
+  "flavor_text": "ARMALDO’s tough armor makes all attacks bounce off. This POKéMON’s two enormous claws can be freely extended or contracted. They have the power to punch right through a steel slab.",
+  "flavor_text_ja": "伸び縮みする　巨大な　ツメで 獲物を　くし刺しにして　捕らえる。 丈夫な　よろいを　身に　まとう。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/177/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/348.png",
+  "image_path": "pokemon_data\\images\\0348_armaldo.png"
+}

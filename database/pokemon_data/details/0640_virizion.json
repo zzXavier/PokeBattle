@@ -1,0 +1,38 @@
+{
+  "id": 640,
+  "name": "Virizion",
+  "name_ja": "ビリジオン",
+  "name_zh": "毕力吉翁",
+  "genus": "Grassland Pokémon",
+  "types": [
+    "Grass",
+    "Fighting"
+  ],
+  "abilities": [
+    "Justified"
+  ],
+  "hidden_ability": "",
+  "height": 2.0,
+  "weight": 200.0,
+  "base_stats": {
+    "Hp": 91,
+    "Attack": 90,
+    "Defense": 72,
+    "Special Attack": 90,
+    "Special Defense": 129,
+    "Speed": 108
+  },
+  "base_experience": 261,
+  "flavor_text": "This Pokémon fought humans in order to protect its friends. Legends about it continue to be passed down.",
+  "flavor_text_ja": "頭の　ツノは　鋭い　刃。 旋風のような　動きで　敵を 翻弄して　素早く　切りつける。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/327/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/640.png",
+  "image_path": "pokemon_data\\images\\0640_virizion.png"
+}

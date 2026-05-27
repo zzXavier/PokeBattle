@@ -1,0 +1,39 @@
+{
+  "id": 740,
+  "name": "Crabominable",
+  "name_ja": "ケケンカニ",
+  "name_zh": "好胜毛蟹",
+  "genus": "Woolly Crab Pokémon",
+  "types": [
+    "Fighting",
+    "Ice"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Iron Fist"
+  ],
+  "hidden_ability": "Anger Point",
+  "height": 1.7,
+  "weight": 180.0,
+  "base_stats": {
+    "Hp": 97,
+    "Attack": 132,
+    "Defense": 77,
+    "Special Attack": 62,
+    "Special Defense": 67,
+    "Speed": 43
+  },
+  "base_experience": 167,
+  "flavor_text": "It aimed for the top but got lost and ended up on a snowy mountain. Being forced to endure the cold, this Pokémon evolved and grew fur.",
+  "flavor_text_ja": "トップを　目指すはずが　雪山に 迷い登り　寒さに　耐えるうちに 毛が　生えてきて　進化していた。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/380/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/740.png",
+  "image_path": "pokemon_data\\images\\0740_crabominable.png"
+}

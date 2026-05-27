@@ -1,0 +1,37 @@
+{
+  "id": 789,
+  "name": "Cosmog",
+  "name_ja": "コスモッグ",
+  "name_zh": "科斯莫古",
+  "genus": "Nebula Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Unaware"
+  ],
+  "hidden_ability": "",
+  "height": 0.2,
+  "weight": 0.1,
+  "base_stats": {
+    "Hp": 43,
+    "Attack": 29,
+    "Defense": 31,
+    "Special Attack": 29,
+    "Special Defense": 31,
+    "Speed": 37
+  },
+  "base_experience": 40,
+  "flavor_text": "Its body is gaseous and frail. It slowly grows as it collects dust from the atmosphere.",
+  "flavor_text_ja": "はかない　ガス状の　身体。 大気の　チリを　集めながら ゆっくりと　成長していく。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/413/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/789.png",
+  "image_path": "pokemon_data\\images\\0789_cosmog.png"
+}

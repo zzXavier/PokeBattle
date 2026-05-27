@@ -1,0 +1,38 @@
+{
+  "id": 590,
+  "name": "Foongus",
+  "name_ja": "タマゲタケ",
+  "name_zh": "哎呀球菇",
+  "genus": "Mushroom Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Effect Spore"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 0.2,
+  "weight": 1.0,
+  "base_stats": {
+    "Hp": 69,
+    "Attack": 55,
+    "Defense": 45,
+    "Special Attack": 55,
+    "Special Defense": 55,
+    "Speed": 15
+  },
+  "base_experience": 59,
+  "flavor_text": "It lures people in with its Poké Ball pattern, then releases poison spores. Why it resembles a Poké Ball is unknown.",
+  "flavor_text_ja": "モンスターボールに　似た　模様で 誘い　毒胞子を　吹きかける。 なぜ　似ているかは　ナゾである。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/300/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/590.png",
+  "image_path": "pokemon_data\\images\\0590_foongus.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 201,
+  "name": "Unown",
+  "name_ja": "アンノーン",
+  "name_zh": "未知图腾",
+  "genus": "Symbol Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.5,
+  "weight": 5.0,
+  "base_stats": {
+    "Hp": 48,
+    "Attack": 72,
+    "Defense": 48,
+    "Special Attack": 72,
+    "Special Defense": 48,
+    "Speed": 48
+  },
+  "base_experience": 118,
+  "flavor_text": "Their shapes look like hieroglyphs on ancient tab­ lets. It is said that the two are somehow related.",
+  "flavor_text_ja": "体自体は　薄っぺらく いつも　壁に　張りついている。 形に　なにか　意味があるらしい。",
+  "generation": "GEN II",
+  "color": "black",
+  "shape": "ball",
+  "habitat": "rare",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/99/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/201.png",
+  "image_path": "pokemon_data\\images\\0201_unown.png"
+}

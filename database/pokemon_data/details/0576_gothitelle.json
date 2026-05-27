@@ -1,0 +1,38 @@
+{
+  "id": 576,
+  "name": "Gothitelle",
+  "name_ja": "ゴチルゼル",
+  "name_zh": "哥德小姐",
+  "genus": "Astral Body Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Frisk",
+    "Competitive"
+  ],
+  "hidden_ability": "Shadow Tag",
+  "height": 1.5,
+  "weight": 44.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 55,
+    "Defense": 95,
+    "Special Attack": 95,
+    "Special Defense": 110,
+    "Speed": 65
+  },
+  "base_experience": 221,
+  "flavor_text": "Starry skies thousands of light-years away are visible in the space distorted by their intense psychic power.",
+  "flavor_text_ja": "強力な　サイコパワーの　影響で ゴチルゼルの　周囲の　空間が　ねじれ 何万光年も　遠くの　星空が　映る。",
+  "generation": "GEN V",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/293/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/576.png",
+  "image_path": "pokemon_data\\images\\0576_gothitelle.png"
+}

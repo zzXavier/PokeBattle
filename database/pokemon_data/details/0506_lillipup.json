@@ -1,0 +1,38 @@
+{
+  "id": 506,
+  "name": "Lillipup",
+  "name_ja": "ヨーテリー",
+  "name_zh": "小约克",
+  "genus": "Puppy Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Vital Spirit",
+    "Pickup"
+  ],
+  "hidden_ability": "Run Away",
+  "height": 0.4,
+  "weight": 4.1,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 60,
+    "Defense": 45,
+    "Special Attack": 25,
+    "Special Defense": 45,
+    "Speed": 55
+  },
+  "base_experience": 55,
+  "flavor_text": "It faces strong opponents with great courage. But, when at a disadvantage in a fight, this intelligent Pokémon flees.",
+  "flavor_text_ja": "顔を　覆う　長い　毛は 優れた　レーダー。周囲の　様子を 敏感に　察知する。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/260/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/506.png",
+  "image_path": "pokemon_data\\images\\0506_lillipup.png"
+}

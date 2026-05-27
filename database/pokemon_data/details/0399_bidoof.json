@@ -1,0 +1,38 @@
+{
+  "id": 399,
+  "name": "Bidoof",
+  "name_ja": "ビッパ",
+  "name_zh": "大牙狸",
+  "genus": "Plump Mouse Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Simple",
+    "Unaware"
+  ],
+  "hidden_ability": "Moody",
+  "height": 0.5,
+  "weight": 20.0,
+  "base_stats": {
+    "Hp": 59,
+    "Attack": 45,
+    "Defense": 40,
+    "Special Attack": 35,
+    "Special Defense": 40,
+    "Speed": 31
+  },
+  "base_experience": 50,
+  "flavor_text": "With nerves of steel, nothing can perturb it. It is more agile and active than it appears.",
+  "flavor_text_ja": "なにごとにも　動じない 図太い　神経の　持ち主。 見かけの　割には　機敏に　活動する。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/207/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/399.png",
+  "image_path": "pokemon_data\\images\\0399_bidoof.png"
+}

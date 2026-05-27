@@ -1,0 +1,38 @@
+{
+  "id": 216,
+  "name": "Teddiursa",
+  "name_ja": "ヒメグマ",
+  "name_zh": "熊宝宝",
+  "genus": "Little Bear Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Pickup",
+    "Quick Feet"
+  ],
+  "hidden_ability": "Honey Gather",
+  "height": 0.6,
+  "weight": 8.8,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 80,
+    "Defense": 50,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 40
+  },
+  "base_experience": 66,
+  "flavor_text": "If it finds honey, its crescent mark glows. It always licks its paws because they are soaked with honey.",
+  "flavor_text_ja": "ミツを見つけると　三日月模様が 輝く。甘いミツが　染みこんだ 手のひらを　いつも　なめている。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/110/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/216.png",
+  "image_path": "pokemon_data\\images\\0216_teddiursa.png"
+}

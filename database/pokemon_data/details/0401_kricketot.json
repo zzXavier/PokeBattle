@@ -1,0 +1,37 @@
+{
+  "id": 401,
+  "name": "Kricketot",
+  "name_ja": "コロボーシ",
+  "name_zh": "圆法师",
+  "genus": "Cricket Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Shed Skin"
+  ],
+  "hidden_ability": "Run Away",
+  "height": 0.3,
+  "weight": 2.2,
+  "base_stats": {
+    "Hp": 37,
+    "Attack": 25,
+    "Defense": 41,
+    "Special Attack": 25,
+    "Special Defense": 41,
+    "Speed": 25
+  },
+  "base_experience": 39,
+  "flavor_text": "It shakes its head back to front, causing its antennae to hit each other and sound like a xylophone.",
+  "flavor_text_ja": "触覚を　ぶつけ合って　鳴らす　音で 仲間と　会話をする。 音色は　秋の　夜の　風物詩。",
+  "generation": "GEN IV",
+  "color": "red",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/208/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/401.png",
+  "image_path": "pokemon_data\\images\\0401_kricketot.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 782,
+  "name": "Jangmo-o",
+  "name_ja": "ジャラコ",
+  "name_zh": "心鳞宝",
+  "genus": "Scaly Pokémon",
+  "types": [
+    "Dragon"
+  ],
+  "abilities": [
+    "Bulletproof",
+    "Soundproof"
+  ],
+  "hidden_ability": "Overcoat",
+  "height": 0.6,
+  "weight": 29.7,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 55,
+    "Defense": 65,
+    "Special Attack": 45,
+    "Special Defense": 45,
+    "Speed": 45
+  },
+  "base_experience": 60,
+  "flavor_text": "It expresses its feelings by smacking its scales. Metallic sounds echo through the tall mountains where Jangmo-o lives.",
+  "flavor_text_ja": "ウロコを　叩き　気持ちを　伝える。 ジャラコの　棲む　高山では 金属音が　木霊する。",
+  "generation": "GEN VII",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/408/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/782.png",
+  "image_path": "pokemon_data\\images\\0782_jangmo-o.png"
+}

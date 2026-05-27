@@ -1,0 +1,39 @@
+{
+  "id": 668,
+  "name": "Pyroar-male",
+  "name_ja": "カエンジシ",
+  "name_zh": "火炎狮",
+  "genus": "Royal Pokémon",
+  "types": [
+    "Fire",
+    "Normal"
+  ],
+  "abilities": [
+    "Rivalry",
+    "Unnerve"
+  ],
+  "hidden_ability": "Moxie",
+  "height": 1.5,
+  "weight": 81.5,
+  "base_stats": {
+    "Hp": 86,
+    "Attack": 68,
+    "Defense": 72,
+    "Special Attack": 109,
+    "Special Defense": 66,
+    "Speed": 106
+  },
+  "base_experience": 177,
+  "flavor_text": "The male with the largest mane of fire is the leader of the pride.",
+  "flavor_text_ja": "群れの　中で　一番　大きな　炎の たてがみを　持つ　オスが リーダーとして　仲間を　率いる。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/343/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/668.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/668.png",
+  "image_path": "pokemon_data\\images\\0668_pyroar-male.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 114,
+  "name": "Tangela",
+  "name_ja": "モンジャラ",
+  "name_zh": "蔓藤怪",
+  "genus": "Vine Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Chlorophyll",
+    "Leaf Guard"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 1.0,
+  "weight": 35.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 55,
+    "Defense": 115,
+    "Special Attack": 100,
+    "Special Defense": 40,
+    "Speed": 60
+  },
+  "base_experience": 87,
+  "flavor_text": "The whole body is swathed with wide vines that are similar to sea­ weed. Its vines shake as it walks.",
+  "flavor_text_ja": "たくさんの　うごめく　ツルに 覆われて　正体不明。 青いツルは　一生　伸びる。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "legs",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/52/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/114.png",
+  "image_path": "pokemon_data\\images\\0114_tangela.png"
+}

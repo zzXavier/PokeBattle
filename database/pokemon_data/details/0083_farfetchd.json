@@ -1,0 +1,39 @@
+{
+  "id": 83,
+  "name": "Farfetchd",
+  "name_ja": "カモネギ",
+  "name_zh": "大葱鸭",
+  "genus": "Wild Duck Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Inner Focus"
+  ],
+  "hidden_ability": "Defiant",
+  "height": 0.8,
+  "weight": 15.0,
+  "base_stats": {
+    "Hp": 52,
+    "Attack": 90,
+    "Defense": 55,
+    "Special Attack": 58,
+    "Special Defense": 62,
+    "Speed": 60
+  },
+  "base_experience": 132,
+  "flavor_text": "The sprig of green onions it holds is its weapon. It is used much like a metal sword.",
+  "flavor_text_ja": "持っている　茎は　大切な 武器でもあり　刀を　振るように いろんな　ものを　切ることができる。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/35/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png",
+  "image_path": "pokemon_data\\images\\0083_farfetchd.png"
+}

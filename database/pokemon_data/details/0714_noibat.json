@@ -1,0 +1,39 @@
+{
+  "id": 714,
+  "name": "Noibat",
+  "name_ja": "オンバット",
+  "name_zh": "嗡蝠",
+  "genus": "Sound Wave Pokémon",
+  "types": [
+    "Flying",
+    "Dragon"
+  ],
+  "abilities": [
+    "Frisk",
+    "Infiltrator"
+  ],
+  "hidden_ability": "Telepathy",
+  "height": 0.5,
+  "weight": 8.0,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 30,
+    "Defense": 35,
+    "Special Attack": 45,
+    "Special Defense": 40,
+    "Speed": 55
+  },
+  "base_experience": 49,
+  "flavor_text": "They live in pitch-black caves. Their enormous ears can emit ultrasonic waves of 200,000 hertz.",
+  "flavor_text_ja": "真っ暗な　洞窟で　暮らす。 ２０万ヘルツの　超音波を 大きな　耳から　発射する。",
+  "generation": "GEN VI",
+  "color": "purple",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/367/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/714.png",
+  "image_path": "pokemon_data\\images\\0714_noibat.png"
+}

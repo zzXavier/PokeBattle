@@ -1,0 +1,39 @@
+{
+  "id": 748,
+  "name": "Toxapex",
+  "name_ja": "ドヒドイデ",
+  "name_zh": "超坏星",
+  "genus": "Brutal Star Pokémon",
+  "types": [
+    "Poison",
+    "Water"
+  ],
+  "abilities": [
+    "Merciless",
+    "Limber"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 0.7,
+  "weight": 14.5,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 63,
+    "Defense": 152,
+    "Special Attack": 53,
+    "Special Defense": 142,
+    "Speed": 35
+  },
+  "base_experience": 173,
+  "flavor_text": "Toxapex crawls along the ocean floor on its 12 legs. It leaves a trail of Corsola bits scattered in its wake.",
+  "flavor_text_ja": "１２本の足で　海底を　はう。 ドヒドイデの　はったあとには サニーゴのカスが　散らばっている。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/385/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/748.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/748.png",
+  "image_path": "pokemon_data\\images\\0748_toxapex.png"
+}

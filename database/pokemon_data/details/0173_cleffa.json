@@ -1,0 +1,38 @@
+{
+  "id": 173,
+  "name": "Cleffa",
+  "name_ja": "ピィ",
+  "name_zh": "皮宝宝",
+  "genus": "Star Shape Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Cute Charm",
+    "Magic Guard"
+  ],
+  "hidden_ability": "Friend Guard",
+  "height": 0.3,
+  "weight": 3.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 25,
+    "Defense": 28,
+    "Special Attack": 45,
+    "Special Defense": 55,
+    "Speed": 15
+  },
+  "base_experience": 44,
+  "flavor_text": "Because of its unusual, star-like silhouette, people believe that it came here on a meteor.",
+  "flavor_text_ja": "お星さまのような　シルエット。 その姿から　流れ星に乗って やって来ると　信じられている。",
+  "generation": "GEN II",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/14/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/173.png",
+  "image_path": "pokemon_data\\images\\0173_cleffa.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 369,
+  "name": "Relicanth",
+  "name_ja": "ジーランス",
+  "name_zh": "古空棘鱼",
+  "genus": "Longevity Pokémon",
+  "types": [
+    "Water",
+    "Rock"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Rock Head"
+  ],
+  "hidden_ability": "Sturdy",
+  "height": 1.0,
+  "weight": 23.4,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 90,
+    "Defense": 130,
+    "Special Attack": 45,
+    "Special Defense": 65,
+    "Speed": 55
+  },
+  "base_experience": 170,
+  "flavor_text": "RELICANTH is a POKéMON species that existed for a hundred million years without ever changing its form. This ancient POKéMON feeds on microscopic organisms with its toothless mouth.",
+  "flavor_text_ja": "１億年前から 姿が　変わらない　ポケモン。 深海を　調査中に　発見された。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/189/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/369.png",
+  "image_path": "pokemon_data\\images\\0369_relicanth.png"
+}

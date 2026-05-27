@@ -1,0 +1,38 @@
+{
+  "id": 456,
+  "name": "Finneon",
+  "name_ja": "ケイコウオ",
+  "name_zh": "荧光鱼",
+  "genus": "Wing Fish Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Storm Drain"
+  ],
+  "hidden_ability": "Water Veil",
+  "height": 0.4,
+  "weight": 7.0,
+  "base_stats": {
+    "Hp": 49,
+    "Attack": 49,
+    "Defense": 56,
+    "Special Attack": 49,
+    "Special Defense": 61,
+    "Speed": 66
+  },
+  "base_experience": 66,
+  "flavor_text": "After long exposure to sunlight, the patterns on its tail fins shine vividly when darkness arrives.",
+  "flavor_text_ja": "体の　横側にある　ラインは 太陽の光を　ためておける。 夜になると　鮮やかに　輝く。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/237/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/456.png",
+  "image_path": "pokemon_data\\images\\0456_finneon.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 76,
+  "name": "Golem",
+  "name_ja": "ゴローニャ",
+  "name_zh": "隆隆岩",
+  "genus": "Megaton Pokémon",
+  "types": [
+    "Rock",
+    "Ground"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Sturdy"
+  ],
+  "hidden_ability": "Sand Veil",
+  "height": 1.4,
+  "weight": 300.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 120,
+    "Defense": 130,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 45
+  },
+  "base_experience": 223,
+  "flavor_text": "Its boulder-like body is extremely hard. It can easily withstand dynamite blasts without damage.",
+  "flavor_text_ja": "山頂から　ふもとまで　続く　溝は ゴローニャが　転がり落ちる 通り道なので　要注意。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/31/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png",
+  "image_path": "pokemon_data\\images\\0076_golem.png"
+}

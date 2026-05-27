@@ -1,0 +1,38 @@
+{
+  "id": 431,
+  "name": "Glameow",
+  "name_ja": "ニャルマー",
+  "name_zh": "魅力喵",
+  "genus": "Catty Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Limber",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Keen Eye",
+  "height": 0.5,
+  "weight": 3.9,
+  "base_stats": {
+    "Hp": 49,
+    "Attack": 55,
+    "Defense": 42,
+    "Special Attack": 42,
+    "Special Defense": 37,
+    "Speed": 85
+  },
+  "base_experience": 62,
+  "flavor_text": "It claws if displeased and purrs when affectionate. Its fickleness is very popular among some.",
+  "flavor_text_ja": "気に入らないと　ツメを　立てるが たまに　のどを　鳴らして 甘える　性格が　一部に　大人気だ。",
+  "generation": "GEN IV",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/221/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/431.png",
+  "image_path": "pokemon_data\\images\\0431_glameow.png"
+}

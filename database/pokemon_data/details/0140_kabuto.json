@@ -1,0 +1,39 @@
+{
+  "id": 140,
+  "name": "Kabuto",
+  "name_ja": "カブト",
+  "name_zh": "化石盔",
+  "genus": "Shellfish Pokémon",
+  "types": [
+    "Rock",
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Battle Armor"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 0.5,
+  "weight": 11.5,
+  "base_stats": {
+    "Hp": 30,
+    "Attack": 80,
+    "Defense": 90,
+    "Special Attack": 55,
+    "Special Defense": 45,
+    "Speed": 55
+  },
+  "base_experience": 71,
+  "flavor_text": "A POKéMON that was resurrected from a fossil found in what was once the ocean floor eons ago.",
+  "flavor_text_ja": "３億年前の　砂浜で 暮らしていたと　考えられている。 硬い　殻が　身を　守る。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "armor",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/70/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/140.png",
+  "image_path": "pokemon_data\\images\\0140_kabuto.png"
+}

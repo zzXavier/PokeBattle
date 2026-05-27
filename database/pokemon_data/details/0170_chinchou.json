@@ -1,0 +1,39 @@
+{
+  "id": 170,
+  "name": "Chinchou",
+  "name_ja": "チョンチー",
+  "name_zh": "灯笼鱼",
+  "genus": "Angler Pokémon",
+  "types": [
+    "Water",
+    "Electric"
+  ],
+  "abilities": [
+    "Volt Absorb",
+    "Illuminate"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 0.5,
+  "weight": 12.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 38,
+    "Defense": 38,
+    "Special Attack": 56,
+    "Special Defense": 56,
+    "Speed": 67
+  },
+  "base_experience": 66,
+  "flavor_text": "Chinchou blink their shining antennae at one another to claim their respective turf.",
+  "flavor_text_ja": "暗い　海底では　いつも 点滅している　触手の 明かり　だけが　通信手段。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/86/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/170.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/170.png",
+  "image_path": "pokemon_data\\images\\0170_chinchou.png"
+}

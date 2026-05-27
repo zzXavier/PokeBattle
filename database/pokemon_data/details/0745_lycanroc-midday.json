@@ -1,0 +1,38 @@
+{
+  "id": 745,
+  "name": "Lycanroc-midday",
+  "name_ja": "ルガルガン",
+  "name_zh": "鬃岩狼人",
+  "genus": "Wolf Pokémon",
+  "types": [
+    "Rock"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Sand Rush"
+  ],
+  "hidden_ability": "Steadfast",
+  "height": 0.8,
+  "weight": 25.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 115,
+    "Defense": 65,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 112
+  },
+  "base_experience": 170,
+  "flavor_text": "Its quick movements confuse its enemies. Well equipped with claws and fangs, it also uses the sharp rocks in its mane as weapons.",
+  "flavor_text_ja": "素早く　動き　敵を　惑わす。 ツメや　キバの　ほか　タテガミの とがった　岩も　武器の　ひとつ。",
+  "generation": "GEN VII",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/383/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/745.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/745.png",
+  "image_path": "pokemon_data\\images\\0745_lycanroc-midday.png"
+}

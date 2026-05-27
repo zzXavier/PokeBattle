@@ -1,0 +1,37 @@
+{
+  "id": 125,
+  "name": "Electabuzz",
+  "name_ja": "エレブー",
+  "name_zh": "电击兽",
+  "genus": "Electric Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static"
+  ],
+  "hidden_ability": "Vital Spirit",
+  "height": 1.1,
+  "weight": 30.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 83,
+    "Defense": 57,
+    "Special Attack": 95,
+    "Special Defense": 85,
+    "Speed": 105
+  },
+  "base_experience": 172,
+  "flavor_text": "Normally found near power plants, they can wander away and cause major blackouts in cities.",
+  "flavor_text_ja": "体の　表面には　電気が 流れている。あたりが　暗いと 全身が　青白く　光るのだ。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/60/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/125.png",
+  "image_path": "pokemon_data\\images\\0125_electabuzz.png"
+}

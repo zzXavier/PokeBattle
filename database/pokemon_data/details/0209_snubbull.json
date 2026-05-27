@@ -1,0 +1,38 @@
+{
+  "id": 209,
+  "name": "Snubbull",
+  "name_ja": "ブルー",
+  "name_zh": "布鲁",
+  "genus": "Fairy Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Run Away"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 0.6,
+  "weight": 7.8,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 80,
+    "Defense": 50,
+    "Special Attack": 40,
+    "Special Defense": 40,
+    "Speed": 30
+  },
+  "base_experience": 60,
+  "flavor_text": "Although it looks frightening, it is actually kind and affectionate. It is very popular among women.",
+  "flavor_text_ja": "活発で　遊び好きな　性格。 懐いてくれるので　一緒に 遊びたがる　女性も　多い。",
+  "generation": "GEN II",
+  "color": "pink",
+  "shape": "humanoid",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/105/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/209.png",
+  "image_path": "pokemon_data\\images\\0209_snubbull.png"
+}

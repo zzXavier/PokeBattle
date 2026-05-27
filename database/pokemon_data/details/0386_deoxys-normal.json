@@ -1,0 +1,37 @@
+{
+  "id": 386,
+  "name": "Deoxys-normal",
+  "name_ja": "デオキシス",
+  "name_zh": "代欧奇希斯",
+  "genus": "DNA Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "",
+  "height": 1.7,
+  "weight": 60.8,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 150,
+    "Defense": 50,
+    "Special Attack": 150,
+    "Special Defense": 50,
+    "Speed": 150
+  },
+  "base_experience": 270,
+  "flavor_text": "The DNA of a space virus underwent a sudden mutation upon exposure to a laser beam and resulted in DEOXYS. The crystalline organ on this POKéMON’s chest appears to be its brain.",
+  "flavor_text_ja": "隕石に　付着していた 宇宙ウイルスの　ＤＮＡが 変異して　生まれた　ポケモン。",
+  "generation": "GEN III",
+  "color": "red",
+  "shape": "humanoid",
+  "habitat": "rare",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/202/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/386.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/386.png",
+  "image_path": "pokemon_data\\images\\0386_deoxys-normal.png"
+}

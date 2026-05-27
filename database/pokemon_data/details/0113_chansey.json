@@ -1,0 +1,38 @@
+{
+  "id": 113,
+  "name": "Chansey",
+  "name_ja": "ラッキー",
+  "name_zh": "吉利蛋",
+  "genus": "Egg Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Natural Cure",
+    "Serene Grace"
+  ],
+  "hidden_ability": "Healer",
+  "height": 1.1,
+  "weight": 34.6,
+  "base_stats": {
+    "Hp": 250,
+    "Attack": 5,
+    "Defense": 5,
+    "Special Attack": 35,
+    "Special Defense": 105,
+    "Speed": 50
+  },
+  "base_experience": 395,
+  "flavor_text": "A rare and elusive POKéMON that is said to bring happiness to those who manage to get it.",
+  "flavor_text_ja": "幸せを　運ぶと　いわれている。 傷ついた　人に　タマゴを 分けてあげる　優しい　ポケモン。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/51/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/113.png",
+  "image_path": "pokemon_data\\images\\0113_chansey.png"
+}

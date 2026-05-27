@@ -1,0 +1,37 @@
+{
+  "id": 482,
+  "name": "Azelf",
+  "name_ja": "アグノム",
+  "name_zh": "亚克诺姆",
+  "genus": "Willpower Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.3,
+  "weight": 0.3,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 125,
+    "Defense": 70,
+    "Special Attack": 125,
+    "Special Defense": 70,
+    "Speed": 115
+  },
+  "base_experience": 261,
+  "flavor_text": "Known as “The Being of Willpower.” It sleeps at the bottom of a lake to keep the world in balance.",
+  "flavor_text_ja": "意思の神と　呼ばれている。 湖の　底で　眠り続け 世界の　バランスを　とっている。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/243/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/482.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/482.png",
+  "image_path": "pokemon_data\\images\\0482_azelf.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 29,
+  "name": "Nidoran-f",
+  "name_ja": "ニドラン♀",
+  "name_zh": "尼多兰",
+  "genus": "Poison Pin Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Rivalry"
+  ],
+  "hidden_ability": "Hustle",
+  "height": 0.4,
+  "weight": 7.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 47,
+    "Defense": 52,
+    "Special Attack": 40,
+    "Special Defense": 40,
+    "Speed": 41
+  },
+  "base_experience": 55,
+  "flavor_text": "Although small, its venomous barbs render this POKéMON dangerous. The female has smaller horns.",
+  "flavor_text_ja": "体は　小さくても　毒針を 持つため　注意が　必要だ。 メスのほうが　ツノが　小さい。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/12/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/29.png",
+  "image_path": "pokemon_data\\images\\0029_nidoran-f.png"
+}

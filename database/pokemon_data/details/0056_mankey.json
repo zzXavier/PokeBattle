@@ -1,0 +1,38 @@
+{
+  "id": 56,
+  "name": "Mankey",
+  "name_ja": "マンキー",
+  "name_zh": "猴怪",
+  "genus": "Pig Monkey Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Vital Spirit",
+    "Anger Point"
+  ],
+  "hidden_ability": "Defiant",
+  "height": 0.5,
+  "weight": 28.0,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 80,
+    "Defense": 35,
+    "Special Attack": 35,
+    "Special Defense": 45,
+    "Speed": 70
+  },
+  "base_experience": 61,
+  "flavor_text": "Extremely quick to anger. It could be docile one moment then thrashing away the next instant.",
+  "flavor_text_ja": "意味もなく　怒って　暴れ出すと 仲間の　区別も　つかなくなるので 近寄るのは　非常に　危険だ。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/24/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/56.png",
+  "image_path": "pokemon_data\\images\\0056_mankey.png"
+}

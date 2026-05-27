@@ -1,0 +1,38 @@
+{
+  "id": 185,
+  "name": "Sudowoodo",
+  "name_ja": "ウソッキー",
+  "name_zh": "树才怪",
+  "genus": "Imitation Pokémon",
+  "types": [
+    "Rock"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Rock Head"
+  ],
+  "hidden_ability": "Rattled",
+  "height": 1.2,
+  "weight": 38.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 100,
+    "Defense": 115,
+    "Special Attack": 30,
+    "Special Defense": 65,
+    "Speed": 30
+  },
+  "base_experience": 144,
+  "flavor_text": "Although it always pretends to be a tree, its composi­ tion appears to be closer to a rock than a plant.",
+  "flavor_text_ja": "いつも　木のふりを　している。 体の　つくりは　植物より 石や　岩などに　近いようだ。",
+  "generation": "GEN II",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/91/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/185.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/185.png",
+  "image_path": "pokemon_data\\images\\0185_sudowoodo.png"
+}

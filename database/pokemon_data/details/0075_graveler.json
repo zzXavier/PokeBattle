@@ -1,0 +1,39 @@
+{
+  "id": 75,
+  "name": "Graveler",
+  "name_ja": "ゴローン",
+  "name_zh": "隆隆石",
+  "genus": "Rock Pokémon",
+  "types": [
+    "Rock",
+    "Ground"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Sturdy"
+  ],
+  "hidden_ability": "Sand Veil",
+  "height": 1.0,
+  "weight": 105.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 95,
+    "Defense": 115,
+    "Special Attack": 45,
+    "Special Defense": 45,
+    "Speed": 35
+  },
+  "base_experience": 137,
+  "flavor_text": "Rolls down slopes to move. It rolls over any obstacle without slowing or changing its direction.",
+  "flavor_text_ja": "山から　転がり　落ちるとき 体の　あちこちが　取れても 気にしない　豪快な　性格。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/31/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png",
+  "image_path": "pokemon_data\\images\\0075_graveler.png"
+}

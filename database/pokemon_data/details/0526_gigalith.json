@@ -1,0 +1,38 @@
+{
+  "id": 526,
+  "name": "Gigalith",
+  "name_ja": "ギガイアス",
+  "name_zh": "庞岩怪",
+  "genus": "Compressed Pokémon",
+  "types": [
+    "Rock"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Sand Stream"
+  ],
+  "hidden_ability": "Sand Force",
+  "height": 1.7,
+  "weight": 260.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 135,
+    "Defense": 130,
+    "Special Attack": 60,
+    "Special Defense": 80,
+    "Speed": 25
+  },
+  "base_experience": 232,
+  "flavor_text": "Compressing the energy from its internal core lets it fire off an attack capable of blowing away a mountain.",
+  "flavor_text_ja": "取りこんだ　太陽光線を エネルギーコアで　反応　させて 光の玉として　撃ちだしてくる。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "tentacles",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/268/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/526.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/526.png",
+  "image_path": "pokemon_data\\images\\0526_gigalith.png"
+}

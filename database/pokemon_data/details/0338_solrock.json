@@ -1,0 +1,38 @@
+{
+  "id": 338,
+  "name": "Solrock",
+  "name_ja": "ソルロック",
+  "name_zh": "太阳岩",
+  "genus": "Meteorite Pokémon",
+  "types": [
+    "Rock",
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.2,
+  "weight": 154.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 95,
+    "Defense": 85,
+    "Special Attack": 55,
+    "Special Defense": 65,
+    "Speed": 70
+  },
+  "base_experience": 161,
+  "flavor_text": "Solar energy is the source of its power, so it is strong during the daytime. When it spins, its body shines.",
+  "flavor_text_ja": "太陽エネルギーが　パワーの 源　なので　昼間は　強い。 回転すると　体が　光る。",
+  "generation": "GEN III",
+  "color": "red",
+  "shape": "ball",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/172/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/338.png",
+  "image_path": "pokemon_data\\images\\0338_solrock.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 776,
+  "name": "Turtonator",
+  "name_ja": "バクガメス",
+  "name_zh": "爆焰龟兽",
+  "genus": "Blast Turtle Pokémon",
+  "types": [
+    "Fire",
+    "Dragon"
+  ],
+  "abilities": [
+    "Shell Armor"
+  ],
+  "hidden_ability": "",
+  "height": 2.0,
+  "weight": 212.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 78,
+    "Defense": 135,
+    "Special Attack": 91,
+    "Special Defense": 85,
+    "Speed": 36
+  },
+  "base_experience": 170,
+  "flavor_text": "The shell on its back is chemically unstable and explodes violently if struck. The hole in its stomach is its weak point.",
+  "flavor_text_ja": "背中の　甲羅は　爆発物。 うっかり　殴れば　大爆発。 お腹の　穴が　弱点。",
+  "generation": "GEN VII",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/402/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/776.png",
+  "image_path": "pokemon_data\\images\\0776_turtonator.png"
+}

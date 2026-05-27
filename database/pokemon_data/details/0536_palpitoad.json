@@ -1,0 +1,39 @@
+{
+  "id": 536,
+  "name": "Palpitoad",
+  "name_ja": "ガマガル",
+  "name_zh": "蓝蟾蜍",
+  "genus": "Vibration Pokémon",
+  "types": [
+    "Water",
+    "Ground"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Hydration"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 0.8,
+  "weight": 17.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 65,
+    "Defense": 55,
+    "Special Attack": 65,
+    "Special Defense": 55,
+    "Speed": 69
+  },
+  "base_experience": 134,
+  "flavor_text": "When they vibrate the bumps on their heads, they can make waves in water or earthquake-like vibrations on land.",
+  "flavor_text_ja": "頭の　コブを　振動させると 水中が　波立つ　だけでなく 地面も　地震のように　揺れる。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/273/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/536.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/536.png",
+  "image_path": "pokemon_data\\images\\0536_palpitoad.png"
+}

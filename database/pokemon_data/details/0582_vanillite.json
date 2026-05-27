@@ -1,0 +1,38 @@
+{
+  "id": 582,
+  "name": "Vanillite",
+  "name_ja": "バニプッチ",
+  "name_zh": "迷你冰",
+  "genus": "Fresh Snow Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Ice Body",
+    "Snow Cloak"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 0.4,
+  "weight": 5.7,
+  "base_stats": {
+    "Hp": 36,
+    "Attack": 50,
+    "Defense": 50,
+    "Special Attack": 65,
+    "Special Defense": 60,
+    "Speed": 44
+  },
+  "base_experience": 61,
+  "flavor_text": "The temperature of their breath is -58° F. They create snow crystals and make snow fall in the areas around them.",
+  "flavor_text_ja": "マイナス５０度の　息を　吐く。 雪の　結晶を　作って あたりに　雪を　降らせる。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/296/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/582.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/582.png",
+  "image_path": "pokemon_data\\images\\0582_vanillite.png"
+}

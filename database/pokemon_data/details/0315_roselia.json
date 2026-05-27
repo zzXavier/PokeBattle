@@ -1,0 +1,39 @@
+{
+  "id": 315,
+  "name": "Roselia",
+  "name_ja": "ロゼリア",
+  "name_zh": "毒蔷薇",
+  "genus": "Thorn Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Natural Cure",
+    "Poison Point"
+  ],
+  "hidden_ability": "Leaf Guard",
+  "height": 0.3,
+  "weight": 2.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 60,
+    "Defense": 45,
+    "Special Attack": 100,
+    "Special Defense": 80,
+    "Speed": 65
+  },
+  "base_experience": 140,
+  "flavor_text": "ROSELIA shoots sharp thorns as projectiles at any opponent that tries to steal the flowers on its arms. The aroma of this POKéMON brings serenity to living things.",
+  "flavor_text_ja": "右手と　左手で　２種類の 毒を　使いわけて　攻撃する。 香りが　強いほど　元気だ。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/158/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/315.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/315.png",
+  "image_path": "pokemon_data\\images\\0315_roselia.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 78,
+  "name": "Rapidash",
+  "name_ja": "ギャロップ",
+  "name_zh": "烈焰马",
+  "genus": "Fire Horse Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Run Away",
+    "Flash Fire"
+  ],
+  "hidden_ability": "Flame Body",
+  "height": 1.7,
+  "weight": 95.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 100,
+    "Defense": 70,
+    "Special Attack": 80,
+    "Special Defense": 80,
+    "Speed": 105
+  },
+  "base_experience": 175,
+  "flavor_text": "Very competitive, this POKéMON will chase anything that moves fast in the hopes of racing it.",
+  "flavor_text_ja": "速く　動く　物体を　見ると 競争したくなり　猛烈な スピードで　追いかけはじめる。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/32/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/78.png",
+  "image_path": "pokemon_data\\images\\0078_rapidash.png"
+}

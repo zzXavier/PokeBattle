@@ -1,0 +1,39 @@
+{
+  "id": 87,
+  "name": "Dewgong",
+  "name_ja": "ジュゴン",
+  "name_zh": "白海狮",
+  "genus": "Sea Lion Pokémon",
+  "types": [
+    "Water",
+    "Ice"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Hydration"
+  ],
+  "hidden_ability": "Ice Body",
+  "height": 1.7,
+  "weight": 120.0,
+  "base_stats": {
+    "Hp": 90,
+    "Attack": 70,
+    "Defense": 80,
+    "Special Attack": 70,
+    "Special Defense": 95,
+    "Speed": 70
+  },
+  "base_experience": 166,
+  "flavor_text": "Stores thermal energy in its body. Swims at a steady 8 knots even in intensely cold waters.",
+  "flavor_text_ja": "全身が　真っ白な　毛で 覆われている。寒さに　強く むしろ　寒いほど　元気になる。",
+  "generation": "GEN I",
+  "color": "white",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/37/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png",
+  "image_path": "pokemon_data\\images\\0087_dewgong.png"
+}

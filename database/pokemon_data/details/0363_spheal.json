@@ -1,0 +1,39 @@
+{
+  "id": 363,
+  "name": "Spheal",
+  "name_ja": "タマザラシ",
+  "name_zh": "海豹球",
+  "genus": "Clap Pokémon",
+  "types": [
+    "Ice",
+    "Water"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Ice Body"
+  ],
+  "hidden_ability": "Oblivious",
+  "height": 0.8,
+  "weight": 39.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 40,
+    "Defense": 50,
+    "Special Attack": 55,
+    "Special Defense": 50,
+    "Speed": 25
+  },
+  "base_experience": 58,
+  "flavor_text": "SPHEAL is much faster rolling than  walking to get around. When groups of this POKéMON eat, they all clap at once to show their pleasure. Because of this, their mealtimes are noisy.",
+  "flavor_text_ja": "まだ　上手に　泳げず 転がったほうが　速く　動ける。 うれしいと　みんなで　手をたたく。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/187/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/363.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/363.png",
+  "image_path": "pokemon_data\\images\\0363_spheal.png"
+}

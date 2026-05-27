@@ -1,0 +1,38 @@
+{
+  "id": 300,
+  "name": "Skitty",
+  "name_ja": "エネコ",
+  "name_zh": "向尾喵",
+  "genus": "Kitten Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Cute Charm",
+    "Normalize"
+  ],
+  "hidden_ability": "Wonder Skin",
+  "height": 0.6,
+  "weight": 11.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 45,
+    "Defense": 45,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 50
+  },
+  "base_experience": 52,
+  "flavor_text": "SKITTY has the habit of becoming fascinated by moving objects and chasing them around. This POKéMON is known to chase after its own tail and become dizzy.",
+  "flavor_text_ja": "動くものを　つい　追ってしまう。 自分の　尻尾を　追いかけて 同じ　場所を　グルグル　回る。",
+  "generation": "GEN III",
+  "color": "pink",
+  "shape": "quadruped",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/148/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/300.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/300.png",
+  "image_path": "pokemon_data\\images\\0300_skitty.png"
+}

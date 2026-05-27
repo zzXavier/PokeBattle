@@ -1,0 +1,38 @@
+{
+  "id": 190,
+  "name": "Aipom",
+  "name_ja": "エイパム",
+  "name_zh": "长尾怪手",
+  "genus": "Long Tail Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Run Away",
+    "Pickup"
+  ],
+  "hidden_ability": "Skill Link",
+  "height": 0.8,
+  "weight": 11.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 70,
+    "Defense": 55,
+    "Special Attack": 40,
+    "Special Defense": 55,
+    "Speed": 85
+  },
+  "base_experience": 72,
+  "flavor_text": "Its tail is so powerful that it can use it to grab a tree branch and hold itself up in the air.",
+  "flavor_text_ja": "高い　木の上で　暮らしている。 枝から　枝へ　飛び移るとき 尻尾で　巧みに　バランスをとる。",
+  "generation": "GEN II",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/93/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/190.png",
+  "image_path": "pokemon_data\\images\\0190_aipom.png"
+}

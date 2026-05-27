@@ -1,0 +1,39 @@
+{
+  "id": 407,
+  "name": "Roserade",
+  "name_ja": "ロズレイド",
+  "name_zh": "罗丝雷朵",
+  "genus": "Bouquet Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Natural Cure",
+    "Poison Point"
+  ],
+  "hidden_ability": "Technician",
+  "height": 0.9,
+  "weight": 14.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 70,
+    "Defense": 65,
+    "Special Attack": 125,
+    "Special Defense": 105,
+    "Speed": 90
+  },
+  "base_experience": 232,
+  "flavor_text": "It attracts prey with a sweet aroma, then downs it with thorny whips hidden in its arms.",
+  "flavor_text_ja": "甘い　香りで　獲物を　誘い 両腕の　毒のムチを　使って 刺したり　締めたりして　しとめる。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/158/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/407.png",
+  "image_path": "pokemon_data\\images\\0407_roserade.png"
+}

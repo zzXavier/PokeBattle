@@ -1,0 +1,39 @@
+{
+  "id": 74,
+  "name": "Geodude",
+  "name_ja": "イシツブテ",
+  "name_zh": "小拳石",
+  "genus": "Rock Pokémon",
+  "types": [
+    "Rock",
+    "Ground"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Sturdy"
+  ],
+  "hidden_ability": "Sand Veil",
+  "height": 0.4,
+  "weight": 20.0,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 80,
+    "Defense": 100,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 20
+  },
+  "base_experience": 60,
+  "flavor_text": "Found in fields and mountains. Mistaking them for boulders, people often step or trip on them.",
+  "flavor_text_ja": "草原や　山に　生息する。 石ころに　似ていて　気がつかず 踏んだり　つまずいたりしてしまう。",
+  "generation": "GEN I",
+  "color": "brown",
+  "shape": "arms",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/31/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/74.png",
+  "image_path": "pokemon_data\\images\\0074_geodude.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 175,
+  "name": "Togepi",
+  "name_ja": "トゲピー",
+  "name_zh": "波克比",
+  "genus": "Spike Ball Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Hustle",
+    "Serene Grace"
+  ],
+  "hidden_ability": "Super Luck",
+  "height": 0.3,
+  "weight": 1.5,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 20,
+    "Defense": 65,
+    "Special Attack": 40,
+    "Special Defense": 65,
+    "Speed": 20
+  },
+  "base_experience": 49,
+  "flavor_text": "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+  "flavor_text_ja": "殻の中に　幸せが　たくさん つまっているらしく　優しくされると 幸運を　分け与える　という。",
+  "generation": "GEN II",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/87/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/175.png",
+  "image_path": "pokemon_data\\images\\0175_togepi.png"
+}

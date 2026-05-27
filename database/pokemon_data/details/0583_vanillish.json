@@ -1,0 +1,38 @@
+{
+  "id": 583,
+  "name": "Vanillish",
+  "name_ja": "バニリッチ",
+  "name_zh": "多多冰",
+  "genus": "Icy Snow Pokémon",
+  "types": [
+    "Ice"
+  ],
+  "abilities": [
+    "Ice Body",
+    "Snow Cloak"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 1.1,
+  "weight": 41.0,
+  "base_stats": {
+    "Hp": 51,
+    "Attack": 65,
+    "Defense": 65,
+    "Special Attack": 80,
+    "Special Defense": 75,
+    "Speed": 59
+  },
+  "base_experience": 138,
+  "flavor_text": "Snowy mountains are this Pokémon’s habitat. During an ancient ice age, they moved to southern areas.",
+  "flavor_text_ja": "辺りの　空気を　冷やして 氷の　粒を　発生　させて 敵の　体を　凍りつかせる。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/296/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/583.png",
+  "image_path": "pokemon_data\\images\\0583_vanillish.png"
+}

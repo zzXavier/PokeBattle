@@ -1,0 +1,39 @@
+{
+  "id": 183,
+  "name": "Marill",
+  "name_ja": "マリル",
+  "name_zh": "玛力露",
+  "genus": "Aqua Mouse Pokémon",
+  "types": [
+    "Water",
+    "Fairy"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Huge Power"
+  ],
+  "hidden_ability": "Sap Sipper",
+  "height": 0.4,
+  "weight": 8.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 20,
+    "Defense": 50,
+    "Special Attack": 20,
+    "Special Defense": 50,
+    "Speed": 40
+  },
+  "base_experience": 88,
+  "flavor_text": "The tip of its tail, which con­ tains oil that is lighter than wa­ ter, lets it swim without drowning.",
+  "flavor_text_ja": "全身の　体毛は 水を　弾く　性質を　持ち 水浴び　しても　乾いている。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/90/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/183.png",
+  "image_path": "pokemon_data\\images\\0183_marill.png"
+}

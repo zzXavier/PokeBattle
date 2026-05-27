@@ -1,0 +1,39 @@
+{
+  "id": 211,
+  "name": "Qwilfish",
+  "name_ja": "ハリーセン",
+  "name_zh": "千针鱼",
+  "genus": "Balloon Pokémon",
+  "types": [
+    "Water",
+    "Poison"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Swift Swim"
+  ],
+  "hidden_ability": "Intimidate",
+  "height": 0.5,
+  "weight": 3.9,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 95,
+    "Defense": 85,
+    "Special Attack": 55,
+    "Special Defense": 55,
+    "Speed": 85
+  },
+  "base_experience": 88,
+  "flavor_text": "To fire its poison spikes, it must inflate its body by drinking over 2.6 gallons of water all at once.",
+  "flavor_text_ja": "全身の　毒針を　飛ばすため １０リットルの　水を　一気に 飲みこみ　体を　ふくらませる。",
+  "generation": "GEN II",
+  "color": "gray",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/106/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/211.png",
+  "image_path": "pokemon_data\\images\\0211_qwilfish.png"
+}

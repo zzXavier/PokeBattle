@@ -1,0 +1,39 @@
+{
+  "id": 632,
+  "name": "Durant",
+  "name_ja": "アイアント",
+  "name_zh": "铁蚁",
+  "genus": "Iron Ant Pokémon",
+  "types": [
+    "Bug",
+    "Steel"
+  ],
+  "abilities": [
+    "Swarm",
+    "Hustle"
+  ],
+  "hidden_ability": "Truant",
+  "height": 0.3,
+  "weight": 33.0,
+  "base_stats": {
+    "Hp": 58,
+    "Attack": 109,
+    "Defense": 112,
+    "Special Attack": 48,
+    "Special Defense": 48,
+    "Speed": 109
+  },
+  "base_experience": 169,
+  "flavor_text": "They attack in groups, covering themselves in steel armor to protect themselves from Heatmor.",
+  "flavor_text_ja": "天敵の　クイタランに　対して みんなで　役割分担　しながら 反撃して　巣から　追い払う。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/322/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/632.png",
+  "image_path": "pokemon_data\\images\\0632_durant.png"
+}

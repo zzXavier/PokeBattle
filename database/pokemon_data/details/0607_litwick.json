@@ -1,0 +1,39 @@
+{
+  "id": 607,
+  "name": "Litwick",
+  "name_ja": "ヒトモシ",
+  "name_zh": "烛光灵",
+  "genus": "Candle Pokémon",
+  "types": [
+    "Ghost",
+    "Fire"
+  ],
+  "abilities": [
+    "Flash Fire",
+    "Flame Body"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 0.3,
+  "weight": 3.1,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 30,
+    "Defense": 55,
+    "Special Attack": 65,
+    "Special Defense": 55,
+    "Speed": 20
+  },
+  "base_experience": 55,
+  "flavor_text": "Litwick shines a light that absorbs the life energy of people and Pokémon, which becomes the fuel that it burns.",
+  "flavor_text_ja": "明かりを　灯して　道案内を するように　見せかけながら 生命力を　吸い取っている。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/308/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/607.png",
+  "image_path": "pokemon_data\\images\\0607_litwick.png"
+}

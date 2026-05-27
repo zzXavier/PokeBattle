@@ -1,0 +1,38 @@
+{
+  "id": 137,
+  "name": "Porygon",
+  "name_ja": "ポリゴン",
+  "name_zh": "多边兽",
+  "genus": "Virtual Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Trace",
+    "Download"
+  ],
+  "hidden_ability": "Analytic",
+  "height": 0.8,
+  "weight": 36.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 60,
+    "Defense": 70,
+    "Special Attack": 85,
+    "Special Defense": 75,
+    "Speed": 40
+  },
+  "base_experience": 79,
+  "flavor_text": "A POKéMON that consists entirely of programming code. Capable of moving freely in cyberspace.",
+  "flavor_text_ja": "研究の末　生み出された 人工の　ポケモン。基本的な 動作しか　プログラムされていない。",
+  "generation": "GEN I",
+  "color": "pink",
+  "shape": "legs",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/68/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/137.png",
+  "image_path": "pokemon_data\\images\\0137_porygon.png"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 796,
+  "name": "Xurkitree",
+  "name_ja": "デンジュモク",
+  "name_zh": "电束木",
+  "genus": "Glowing Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Beast Boost"
+  ],
+  "hidden_ability": "",
+  "height": 3.8,
+  "weight": 100.0,
+  "base_stats": {
+    "Hp": 83,
+    "Attack": 89,
+    "Defense": 71,
+    "Special Attack": 173,
+    "Special Defense": 71,
+    "Speed": 83
+  },
+  "base_experience": 257,
+  "flavor_text": "One of the mysterious life-forms known as Ultra Beasts. Astonishing electric shocks emanate from its entire body, according to witnesses.",
+  "flavor_text_ja": "全身から　凄まじい　電撃を ほとばしらせる　光景を　目撃。 謎の　生物　ＵＢの　一種だ。",
+  "generation": "GEN VII",
+  "color": "black",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/417/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/796.png",
+  "image_path": "pokemon_data\\images\\0796_xurkitree.png"
+}

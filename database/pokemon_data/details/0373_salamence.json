@@ -1,0 +1,38 @@
+{
+  "id": 373,
+  "name": "Salamence",
+  "name_ja": "ボーマンダ",
+  "name_zh": "暴飞龙",
+  "genus": "Dragon Pokémon",
+  "types": [
+    "Dragon",
+    "Flying"
+  ],
+  "abilities": [
+    "Intimidate"
+  ],
+  "hidden_ability": "Moxie",
+  "height": 1.5,
+  "weight": 102.6,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 135,
+    "Defense": 80,
+    "Special Attack": 110,
+    "Special Defense": 80,
+    "Speed": 100
+  },
+  "base_experience": 270,
+  "flavor_text": "SALAMENCE came about as a result of a strong, long-held dream of growing wings. It is said that this powerful desire triggered a sudden mutation in this POKéMON’s cells, causing it to sprout its magnificent wings.",
+  "flavor_text_ja": "怒らせると　手が　つけられない。 すべての　ものを　ツメで　切り裂き 炎で　燃やして　破壊する。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/191/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/373.png",
+  "image_path": "pokemon_data\\images\\0373_salamence.png"
+}

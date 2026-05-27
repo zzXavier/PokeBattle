@@ -1,0 +1,38 @@
+{
+  "id": 579,
+  "name": "Reuniclus",
+  "name_ja": "ランクルス",
+  "name_zh": "人造细胞卵",
+  "genus": "Multiplying Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Overcoat",
+    "Magic Guard"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 1.0,
+  "weight": 20.1,
+  "base_stats": {
+    "Hp": 110,
+    "Attack": 65,
+    "Defense": 75,
+    "Special Attack": 125,
+    "Special Defense": 85,
+    "Speed": 30
+  },
+  "base_experience": 221,
+  "flavor_text": "When Reuniclus shake hands, a network forms between their brains, increasing their psychic power.",
+  "flavor_text_ja": "発揮した　サイコパワーを　使い 特殊な　液体で　つくられた 腕を　操り　岩を　砕く。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/294/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/579.png",
+  "image_path": "pokemon_data\\images\\0579_reuniclus.png"
+}

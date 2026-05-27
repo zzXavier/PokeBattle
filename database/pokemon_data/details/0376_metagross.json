@@ -1,0 +1,38 @@
+{
+  "id": 376,
+  "name": "Metagross",
+  "name_ja": "メタグロス",
+  "name_zh": "巨金怪",
+  "genus": "Iron Leg Pokémon",
+  "types": [
+    "Steel",
+    "Psychic"
+  ],
+  "abilities": [
+    "Clear Body"
+  ],
+  "hidden_ability": "Light Metal",
+  "height": 1.6,
+  "weight": 550.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 135,
+    "Defense": 130,
+    "Special Attack": 95,
+    "Special Defense": 90,
+    "Speed": 70
+  },
+  "base_experience": 270,
+  "flavor_text": "METAGROSS has four brains in total. Combined, the four brains can breeze through difficult calculations faster than a supercomputer. This POKéMON can float in the air by tucking in its four legs.",
+  "flavor_text_ja": "４つの　脳みそが　連なり スーパーコンピュータより　すごい 計算で　相手を　分析する。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "heads",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/192/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/376.png",
+  "image_path": "pokemon_data\\images\\0376_metagross.png"
+}

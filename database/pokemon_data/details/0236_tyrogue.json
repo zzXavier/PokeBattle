@@ -1,0 +1,38 @@
+{
+  "id": 236,
+  "name": "Tyrogue",
+  "name_ja": "バルキー",
+  "name_zh": "无畏小子",
+  "genus": "Scuffle Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Guts",
+    "Steadfast"
+  ],
+  "hidden_ability": "Vital Spirit",
+  "height": 0.7,
+  "weight": 21.0,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 35,
+    "Defense": 35,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 35
+  },
+  "base_experience": 42,
+  "flavor_text": "It is always bursting with en­ ergy. To make it­ self stronger, it keeps on fighting even if it loses.",
+  "flavor_text_ja": "いつでも　元気いっぱい。 強くなるため　負けても　負けても 相手に　立ち向かっていく。",
+  "generation": "GEN II",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/47/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/236.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/236.png",
+  "image_path": "pokemon_data\\images\\0236_tyrogue.png"
+}

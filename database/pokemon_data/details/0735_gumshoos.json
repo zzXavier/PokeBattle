@@ -1,0 +1,38 @@
+{
+  "id": 735,
+  "name": "Gumshoos",
+  "name_ja": "デカグース",
+  "name_zh": "猫鼬探长",
+  "genus": "Stakeout Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Stakeout",
+    "Strong Jaw"
+  ],
+  "hidden_ability": "Adaptability",
+  "height": 0.7,
+  "weight": 14.2,
+  "base_stats": {
+    "Hp": 88,
+    "Attack": 110,
+    "Defense": 60,
+    "Special Attack": 55,
+    "Special Defense": 60,
+    "Speed": 45
+  },
+  "base_experience": 146,
+  "flavor_text": "When it finds a trace of its prey, it patiently stakes out the location...but it’s always snoozing by nightfall.",
+  "flavor_text_ja": "獲物の　痕跡を　みつけると 粘り強く　その場に　張り込むが 日暮れには　うつらうつら　している。",
+  "generation": "GEN VII",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/378/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/735.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/735.png",
+  "image_path": "pokemon_data\\images\\0735_gumshoos.png"
+}

@@ -1,0 +1,9 @@
+win+R 输入 cmd 回车
+cd C:\DPW_Project\frontend
+如果你是第一次运行：
+npm install 
+之后有修改都要在frontend中执行
+npm run build
+回到主目录
+cd ../
+python -m uvicorn src.main:app --reload --host 127.0.0.1 --port 8000

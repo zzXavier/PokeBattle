@@ -1,0 +1,38 @@
+{
+  "id": 43,
+  "name": "Oddish",
+  "name_ja": "ナゾノクサ",
+  "name_zh": "走路草",
+  "genus": "Weed Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Run Away",
+  "height": 0.5,
+  "weight": 5.4,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 50,
+    "Defense": 55,
+    "Special Attack": 75,
+    "Special Defense": 65,
+    "Speed": 30
+  },
+  "base_experience": 64,
+  "flavor_text": "During the day, it keeps its face buried in the ground. At night, it wanders around sowing its seeds.",
+  "flavor_text_ja": "昼間は　太陽を　避けるため 冷たい　地面に　潜っている。 月の　光を　浴びて　育つ。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "legs",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/18/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/43.png",
+  "image_path": "pokemon_data\\images\\0043_oddish.png"
+}

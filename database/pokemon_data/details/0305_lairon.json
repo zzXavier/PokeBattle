@@ -1,0 +1,39 @@
+{
+  "id": 305,
+  "name": "Lairon",
+  "name_ja": "コドラ",
+  "name_zh": "可多拉",
+  "genus": "Iron Armor Pokémon",
+  "types": [
+    "Steel",
+    "Rock"
+  ],
+  "abilities": [
+    "Sturdy",
+    "Rock Head"
+  ],
+  "hidden_ability": "Heavy Metal",
+  "height": 0.9,
+  "weight": 120.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 90,
+    "Defense": 140,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 40
+  },
+  "base_experience": 151,
+  "flavor_text": "LAIRON tempers its steel body by drinking highly nutritious mineral springwater until it is bloated. This POKéMON makes its nest close to springs of delicious water.",
+  "flavor_text_ja": "鉄鉱石が　大好物。 鋼の　体を　ぶつけ合って 縄張り　争いを　する。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/151/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/305.png",
+  "image_path": "pokemon_data\\images\\0305_lairon.png"
+}

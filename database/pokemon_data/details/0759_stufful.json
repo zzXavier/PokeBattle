@@ -1,0 +1,39 @@
+{
+  "id": 759,
+  "name": "Stufful",
+  "name_ja": "ヌイコグマ",
+  "name_zh": "童偶熊",
+  "genus": "Flailing Pokémon",
+  "types": [
+    "Normal",
+    "Fighting"
+  ],
+  "abilities": [
+    "Fluffy",
+    "Klutz"
+  ],
+  "hidden_ability": "Cute Charm",
+  "height": 0.5,
+  "weight": 6.8,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 75,
+    "Defense": 50,
+    "Special Attack": 45,
+    "Special Defense": 50,
+    "Speed": 50
+  },
+  "base_experience": 68,
+  "flavor_text": "Despite its adorable appearance, when it gets angry and flails about, its arms and legs could knock a pro wrestler sprawling.",
+  "flavor_text_ja": "愛くるしい　見た目だが　怒って ジタバタする　手足に　ぶつかると プロレスラーでも　吹っ飛ばされる。",
+  "generation": "GEN VII",
+  "color": "pink",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/391/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/759.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/759.png",
+  "image_path": "pokemon_data\\images\\0759_stufful.png"
+}

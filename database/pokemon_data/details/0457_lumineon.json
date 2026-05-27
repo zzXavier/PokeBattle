@@ -1,0 +1,38 @@
+{
+  "id": 457,
+  "name": "Lumineon",
+  "name_ja": "ネオラント",
+  "name_zh": "霓虹鱼",
+  "genus": "Neon Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Storm Drain"
+  ],
+  "hidden_ability": "Water Veil",
+  "height": 1.2,
+  "weight": 24.0,
+  "base_stats": {
+    "Hp": 69,
+    "Attack": 69,
+    "Defense": 76,
+    "Special Attack": 69,
+    "Special Defense": 86,
+    "Speed": 91
+  },
+  "base_experience": 161,
+  "flavor_text": "It lives on the deep-sea floor. It attracts prey by flashing the patterns on its four tail fins.",
+  "flavor_text_ja": "深い　海の　底で　暮らす。 ４枚の　ヒレの　模様を　光らせて 獲物を　おびき寄せる。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/237/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/457.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/457.png",
+  "image_path": "pokemon_data\\images\\0457_lumineon.png"
+}

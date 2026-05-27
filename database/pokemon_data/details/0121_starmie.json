@@ -1,0 +1,39 @@
+{
+  "id": 121,
+  "name": "Starmie",
+  "name_ja": "スターミー",
+  "name_zh": "宝石海星",
+  "genus": "Mysterious Pokémon",
+  "types": [
+    "Water",
+    "Psychic"
+  ],
+  "abilities": [
+    "Illuminate",
+    "Natural Cure"
+  ],
+  "hidden_ability": "Analytic",
+  "height": 1.1,
+  "weight": 80.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 75,
+    "Defense": 85,
+    "Special Attack": 100,
+    "Special Defense": 85,
+    "Speed": 115
+  },
+  "base_experience": 182,
+  "flavor_text": "Its central core glows with the seven colors of the rainbow. Some people value the core as a gem.",
+  "flavor_text_ja": "真ん中の　コアと呼ばれる　部分は 七色に　輝く。これを 宝石にする　人も　いるという。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "blob",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/56/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/121.png",
+  "image_path": "pokemon_data\\images\\0121_starmie.png"
+}

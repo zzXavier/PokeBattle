@@ -1,0 +1,39 @@
+{
+  "id": 448,
+  "name": "Lucario",
+  "name_ja": "ルカリオ",
+  "name_zh": "路卡利欧",
+  "genus": "Aura Pokémon",
+  "types": [
+    "Fighting",
+    "Steel"
+  ],
+  "abilities": [
+    "Steadfast",
+    "Inner Focus"
+  ],
+  "hidden_ability": "Justified",
+  "height": 1.2,
+  "weight": 54.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 110,
+    "Defense": 70,
+    "Special Attack": 115,
+    "Special Defense": 70,
+    "Speed": 90
+  },
+  "base_experience": 184,
+  "flavor_text": "It has the ability to sense the auras of all things. It understands human speech.",
+  "flavor_text_ja": "相手の　発する　波動を キャッチすることで　考えや　動きを 読み取ることが　できる。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/232/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/448.png",
+  "image_path": "pokemon_data\\images\\0448_lucario.png"
+}

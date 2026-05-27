@@ -1,0 +1,39 @@
+{
+  "id": 215,
+  "name": "Sneasel",
+  "name_ja": "ニューラ",
+  "name_zh": "狃拉",
+  "genus": "Sharp Claw Pokémon",
+  "types": [
+    "Dark",
+    "Ice"
+  ],
+  "abilities": [
+    "Inner Focus",
+    "Keen Eye"
+  ],
+  "hidden_ability": "Pickpocket",
+  "height": 0.9,
+  "weight": 28.0,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 95,
+    "Defense": 55,
+    "Special Attack": 35,
+    "Special Defense": 75,
+    "Speed": 115
+  },
+  "base_experience": 86,
+  "flavor_text": "Its paws conceal sharp claws. If attacked, it sud­ denly extends the claws and startles its enemy.",
+  "flavor_text_ja": "住処から　タマゴを　かすめ取り 食べてしまう。鋭い　カギヅメが 相手の　急所を　切り裂く。",
+  "generation": "GEN II",
+  "color": "black",
+  "shape": "upright",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/109/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/215.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/215.png",
+  "image_path": "pokemon_data\\images\\0215_sneasel.png"
+}

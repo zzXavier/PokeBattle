@@ -1,0 +1,37 @@
+{
+  "id": 669,
+  "name": "Flabebe",
+  "name_ja": "フラベベ",
+  "name_zh": "花蓓蓓",
+  "genus": "Single Bloom Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Flower Veil"
+  ],
+  "hidden_ability": "Symbiosis",
+  "height": 0.1,
+  "weight": 0.1,
+  "base_stats": {
+    "Hp": 44,
+    "Attack": 38,
+    "Defense": 39,
+    "Special Attack": 61,
+    "Special Defense": 79,
+    "Speed": 42
+  },
+  "base_experience": 61,
+  "flavor_text": "It draws out and controls the hidden power of flowers. The flower Flabébé holds is most likely part of its body.",
+  "flavor_text_ja": "花の　秘めた　力を　引き出して 自在に　操る。フラベベが　持つ　花は もはや　体の　一部だ。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/344/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/669.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/669.png",
+  "image_path": "pokemon_data\\images\\0669_flabebe.png"
+}

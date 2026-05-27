@@ -1,0 +1,38 @@
+{
+  "id": 381,
+  "name": "Latios",
+  "name_ja": "ラティオス",
+  "name_zh": "拉帝欧斯",
+  "genus": "Eon Pokémon",
+  "types": [
+    "Dragon",
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 2.0,
+  "weight": 60.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 90,
+    "Defense": 80,
+    "Special Attack": 130,
+    "Special Defense": 110,
+    "Speed": 110
+  },
+  "base_experience": 270,
+  "flavor_text": "LATIOS has the ability to make its foe see an image of what it has seen or imagines in its head. This POKéMON is intelligent and understands human speech.",
+  "flavor_text_ja": "高い　知能を　持つ　ポケモン。 腕を　折りたたんで　飛べば ジェット機を　追い越す　スピードだ。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "wings",
+  "habitat": "waters-edge",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/197/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/381.png",
+  "image_path": "pokemon_data\\images\\0381_latios.png"
+}

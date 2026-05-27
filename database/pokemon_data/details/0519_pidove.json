@@ -1,0 +1,39 @@
+{
+  "id": 519,
+  "name": "Pidove",
+  "name_ja": "マメパト",
+  "name_zh": "豆豆鸽",
+  "genus": "Tiny Pigeon Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Big Pecks",
+    "Super Luck"
+  ],
+  "hidden_ability": "Rivalry",
+  "height": 0.3,
+  "weight": 2.1,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 55,
+    "Defense": 50,
+    "Special Attack": 36,
+    "Special Defense": 30,
+    "Speed": 43
+  },
+  "base_experience": 53,
+  "flavor_text": "Each follows its Trainer’s orders as best it can, but they sometimes fail to understand complicated commands.",
+  "flavor_text_ja": "とても　忘れっぽい　ポケモンで トレーナーに　命令　されたのに 新しい　命令を　待っている。",
+  "generation": "GEN V",
+  "color": "gray",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/266/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/519.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/519.png",
+  "image_path": "pokemon_data\\images\\0519_pidove.png"
+}

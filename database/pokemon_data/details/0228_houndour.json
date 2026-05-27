@@ -1,0 +1,39 @@
+{
+  "id": 228,
+  "name": "Houndour",
+  "name_ja": "デルビル",
+  "name_zh": "戴鲁比",
+  "genus": "Dark Pokémon",
+  "types": [
+    "Dark",
+    "Fire"
+  ],
+  "abilities": [
+    "Early Bird",
+    "Flash Fire"
+  ],
+  "hidden_ability": "Unnerve",
+  "height": 0.6,
+  "weight": 10.8,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 60,
+    "Defense": 30,
+    "Special Attack": 80,
+    "Special Defense": 50,
+    "Speed": 65
+  },
+  "base_experience": 66,
+  "flavor_text": "It uses different kinds of cries for communicating with others of its kind and for pursuing its prey.",
+  "flavor_text_ja": "夜明けごろ　あたり一帯に 響きわたる　不気味な　遠ぼえで 自分たちの　縄張りを　アピール。",
+  "generation": "GEN II",
+  "color": "black",
+  "shape": "quadruped",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/118/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/228.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/228.png",
+  "image_path": "pokemon_data\\images\\0228_houndour.png"
+}

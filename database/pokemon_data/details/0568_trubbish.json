@@ -1,0 +1,38 @@
+{
+  "id": 568,
+  "name": "Trubbish",
+  "name_ja": "ヤブクロン",
+  "name_zh": "破破袋",
+  "genus": "Trash Bag Pokémon",
+  "types": [
+    "Poison"
+  ],
+  "abilities": [
+    "Stench",
+    "Sticky Hold"
+  ],
+  "hidden_ability": "Aftermath",
+  "height": 0.6,
+  "weight": 31.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 50,
+    "Defense": 62,
+    "Special Attack": 40,
+    "Special Defense": 62,
+    "Speed": 65
+  },
+  "base_experience": 66,
+  "flavor_text": "Inhaling the gas they belch will make you sleep for a week. They prefer unsanitary places.",
+  "flavor_text_ja": "ゴミ袋が　産業廃棄物と 化学変化を　起こした　ことで ポケモンとして　生まれ変わった。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/290/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/568.png",
+  "image_path": "pokemon_data\\images\\0568_trubbish.png"
+}

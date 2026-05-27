@@ -1,0 +1,38 @@
+{
+  "id": 758,
+  "name": "Salazzle",
+  "name_ja": "エンニュート",
+  "name_zh": "焰后蜥",
+  "genus": "Toxic Lizard Pokémon",
+  "types": [
+    "Poison",
+    "Fire"
+  ],
+  "abilities": [
+    "Corrosion"
+  ],
+  "hidden_ability": "Oblivious",
+  "height": 1.2,
+  "weight": 22.2,
+  "base_stats": {
+    "Hp": 68,
+    "Attack": 64,
+    "Defense": 60,
+    "Special Attack": 111,
+    "Special Defense": 60,
+    "Speed": 117
+  },
+  "base_experience": 168,
+  "flavor_text": "For some reason, only females have been found. It creates a reverse harem of male Salandit that it lives with.",
+  "flavor_text_ja": "なぜか　♀しか　見つかっていない。 ヤトウモリの♂を　引き連れて 逆ハーレムを　作って　暮らす。",
+  "generation": "GEN VII",
+  "color": "black",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/390/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/758.png",
+  "image_path": "pokemon_data\\images\\0758_salazzle.png"
+}

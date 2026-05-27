@@ -1,0 +1,39 @@
+{
+  "id": 747,
+  "name": "Mareanie",
+  "name_ja": "ヒドイデ",
+  "name_zh": "好坏星",
+  "genus": "Brutal Star Pokémon",
+  "types": [
+    "Poison",
+    "Water"
+  ],
+  "abilities": [
+    "Merciless",
+    "Limber"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 0.4,
+  "weight": 8.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 53,
+    "Defense": 62,
+    "Special Attack": 43,
+    "Special Defense": 52,
+    "Speed": 45
+  },
+  "base_experience": 61,
+  "flavor_text": "It plunges the poison spike on its head into its prey. When the prey has weakened, Mareanie deals the finishing blow with its 10 tentacles.",
+  "flavor_text_ja": "頭に　ある　毒トゲで　獲物を ズブリ。　弱ったところを　１０本の 触手で　捕らえ　止めを　刺す。",
+  "generation": "GEN VII",
+  "color": "blue",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/385/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/747.png",
+  "image_path": "pokemon_data\\images\\0747_mareanie.png"
+}

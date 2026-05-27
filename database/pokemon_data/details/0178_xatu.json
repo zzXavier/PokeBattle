@@ -1,0 +1,39 @@
+{
+  "id": 178,
+  "name": "Xatu",
+  "name_ja": "ネイティオ",
+  "name_zh": "天然鸟",
+  "genus": "Mystic Pokémon",
+  "types": [
+    "Psychic",
+    "Flying"
+  ],
+  "abilities": [
+    "Synchronize",
+    "Early Bird"
+  ],
+  "hidden_ability": "Magic Bounce",
+  "height": 1.5,
+  "weight": 15.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 75,
+    "Defense": 70,
+    "Special Attack": 95,
+    "Special Defense": 70,
+    "Speed": 95
+  },
+  "base_experience": 165,
+  "flavor_text": "They say that it stays still and quiet because it is seeing both the past and future at the same time.",
+  "flavor_text_ja": "朝方　昇る　太陽を じっと　見つめ　祈りを　ささげると ほとんど　動かず　１日を終える。",
+  "generation": "GEN II",
+  "color": "green",
+  "shape": "wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/88/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/178.png",
+  "image_path": "pokemon_data\\images\\0178_xatu.png"
+}

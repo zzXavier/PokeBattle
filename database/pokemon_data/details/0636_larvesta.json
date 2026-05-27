@@ -1,0 +1,38 @@
+{
+  "id": 636,
+  "name": "Larvesta",
+  "name_ja": "メラルバ",
+  "name_zh": "燃烧虫",
+  "genus": "Torch Pokémon",
+  "types": [
+    "Bug",
+    "Fire"
+  ],
+  "abilities": [
+    "Flame Body"
+  ],
+  "hidden_ability": "Swarm",
+  "height": 1.1,
+  "weight": 28.8,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 85,
+    "Defense": 55,
+    "Special Attack": 50,
+    "Special Defense": 55,
+    "Speed": 60
+  },
+  "base_experience": 72,
+  "flavor_text": "This Pokémon was believed to have been born from the sun. When it evolves, its entire body is engulfed in flames.",
+  "flavor_text_ja": "太陽から　生まれたと　いわれる。 進化するとき　ツノから　噴き出した 炎で　全身を　包みこむ。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/324/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/636.png",
+  "image_path": "pokemon_data\\images\\0636_larvesta.png"
+}

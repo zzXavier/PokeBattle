@@ -1,0 +1,37 @@
+{
+  "id": 467,
+  "name": "Magmortar",
+  "name_ja": "ブーバーン",
+  "name_zh": "鸭嘴炎兽",
+  "genus": "Blast Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Flame Body"
+  ],
+  "hidden_ability": "Vital Spirit",
+  "height": 1.6,
+  "weight": 68.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 95,
+    "Defense": 67,
+    "Special Attack": 125,
+    "Special Defense": 95,
+    "Speed": 83
+  },
+  "base_experience": 243,
+  "flavor_text": "It blasts fireballs of over 3,600 degrees F from the ends of its arms. It lives in volcanic craters.",
+  "flavor_text_ja": "腕の　先から　摂氏２０００度の 火の玉を　発射する。 火山の　火口を　住処にする。",
+  "generation": "GEN IV",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/61/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/467.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/467.png",
+  "image_path": "pokemon_data\\images\\0467_magmortar.png"
+}

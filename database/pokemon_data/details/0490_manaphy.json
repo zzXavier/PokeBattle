@@ -1,0 +1,37 @@
+{
+  "id": 490,
+  "name": "Manaphy",
+  "name_ja": "マナフィ",
+  "name_zh": "玛纳霏",
+  "genus": "Seafaring Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Hydration"
+  ],
+  "hidden_ability": "",
+  "height": 0.3,
+  "weight": 1.4,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 100,
+    "Defense": 100,
+    "Special Attack": 100,
+    "Special Defense": 100,
+    "Speed": 100
+  },
+  "base_experience": 270,
+  "flavor_text": "Born on a cold seafloor, it will swim great distances to return to its birthplace.",
+  "flavor_text_ja": "生まれたときから　備わっている 不思議な　力を　使うと　どんな ポケモンとも　心が　通い合う。",
+  "generation": "GEN IV",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/250/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/490.png",
+  "image_path": "pokemon_data\\images\\0490_manaphy.png"
+}

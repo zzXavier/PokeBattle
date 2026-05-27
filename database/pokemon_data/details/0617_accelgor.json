@@ -1,0 +1,38 @@
+{
+  "id": 617,
+  "name": "Accelgor",
+  "name_ja": "アギルダー",
+  "name_zh": "敏捷虫",
+  "genus": "Shell Out Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Hydration",
+    "Sticky Hold"
+  ],
+  "hidden_ability": "Unburden",
+  "height": 0.8,
+  "weight": 25.3,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 70,
+    "Defense": 40,
+    "Special Attack": 100,
+    "Special Defense": 60,
+    "Speed": 145
+  },
+  "base_experience": 173,
+  "flavor_text": "When its body dries out, it weakens. So, to prevent dehydration, it wraps itself in many layers of thin membrane.",
+  "flavor_text_ja": "重い　殻を　脱いだために 身軽になった。まるで　忍者のような 身のこなしで　戦う。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/312/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/617.png",
+  "image_path": "pokemon_data\\images\\0617_accelgor.png"
+}

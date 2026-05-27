@@ -1,0 +1,37 @@
+{
+  "id": 486,
+  "name": "Regigigas",
+  "name_ja": "レジギガス",
+  "name_zh": "雷吉奇卡斯",
+  "genus": "Colossal Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Slow Start"
+  ],
+  "hidden_ability": "",
+  "height": 3.7,
+  "weight": 420.0,
+  "base_stats": {
+    "Hp": 110,
+    "Attack": 160,
+    "Defense": 110,
+    "Special Attack": 80,
+    "Special Defense": 110,
+    "Speed": 100
+  },
+  "base_experience": 302,
+  "flavor_text": "There is an enduring legend that states this Pokémon towed continents with ropes.",
+  "flavor_text_ja": "特殊な　氷山や　岩石　マグマから 自分の　姿に　似た　ポケモンを つくったと　言われる。",
+  "generation": "GEN IV",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/247/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/486.png",
+  "image_path": "pokemon_data\\images\\0486_regigigas.png"
+}

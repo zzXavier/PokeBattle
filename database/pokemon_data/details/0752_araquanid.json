@@ -1,0 +1,38 @@
+{
+  "id": 752,
+  "name": "Araquanid",
+  "name_ja": "オニシズクモ",
+  "name_zh": "滴蛛霸",
+  "genus": "Water Bubble Pokémon",
+  "types": [
+    "Water",
+    "Bug"
+  ],
+  "abilities": [
+    "Water Bubble"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 1.8,
+  "weight": 82.0,
+  "base_stats": {
+    "Hp": 68,
+    "Attack": 70,
+    "Defense": 92,
+    "Special Attack": 50,
+    "Special Defense": 132,
+    "Speed": 42
+  },
+  "base_experience": 159,
+  "flavor_text": "It delivers headbutts with the water bubble on its head. Small Pokémon get sucked into the bubble, where they drown.",
+  "flavor_text_ja": "頭部の　水泡で　ヘッドバット。 小さなポケモンで　あれば　そのまま 水泡に　取り込まれ　溺れ死ぬ。",
+  "generation": "GEN VII",
+  "color": "green",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/387/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/752.png",
+  "image_path": "pokemon_data\\images\\0752_araquanid.png"
+}

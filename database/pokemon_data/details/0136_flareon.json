@@ -1,0 +1,37 @@
+{
+  "id": 136,
+  "name": "Flareon",
+  "name_ja": "ブースター",
+  "name_zh": "火伊布",
+  "genus": "Flame Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Flash Fire"
+  ],
+  "hidden_ability": "Guts",
+  "height": 0.9,
+  "weight": 25.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 130,
+    "Defense": 60,
+    "Special Attack": 95,
+    "Special Defense": 110,
+    "Speed": 65
+  },
+  "base_experience": 184,
+  "flavor_text": "When storing thermal energy in its body, its temperature could soar to over 1600 degrees.",
+  "flavor_text_ja": "体内に　炎袋を　持つ。 戦いが　はじまる　直前には 体温が　９００度まで　上がる。",
+  "generation": "GEN I",
+  "color": "red",
+  "shape": "quadruped",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/67/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/136.png",
+  "image_path": "pokemon_data\\images\\0136_flareon.png"
+}

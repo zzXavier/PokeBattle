@@ -1,0 +1,37 @@
+{
+  "id": 200,
+  "name": "Misdreavus",
+  "name_ja": "ムウマ",
+  "name_zh": "梦妖",
+  "genus": "Screech Pokémon",
+  "types": [
+    "Ghost"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 0.7,
+  "weight": 1.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 60,
+    "Defense": 60,
+    "Special Attack": 85,
+    "Special Defense": 85,
+    "Speed": 85
+  },
+  "base_experience": 87,
+  "flavor_text": "It likes playing mischievous tricks such as screaming and wailing to startle people at night.",
+  "flavor_text_ja": "怖がる　心を　赤い　玉で 吸収して　栄養にする。 昼間は　暗がりで　眠っている。",
+  "generation": "GEN II",
+  "color": "gray",
+  "shape": "ball",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/98/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/200.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/200.png",
+  "image_path": "pokemon_data\\images\\0200_misdreavus.png"
+}

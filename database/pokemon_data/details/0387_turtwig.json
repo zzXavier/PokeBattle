@@ -1,0 +1,37 @@
+{
+  "id": 387,
+  "name": "Turtwig",
+  "name_ja": "ナエトル",
+  "name_zh": "草苗龟",
+  "genus": "Tiny Leaf Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Shell Armor",
+  "height": 0.4,
+  "weight": 10.2,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 68,
+    "Defense": 64,
+    "Special Attack": 45,
+    "Special Defense": 55,
+    "Speed": 31
+  },
+  "base_experience": 64,
+  "flavor_text": "Made from soil, the shell on its back hardens when it drinks water. It lives along lakes.",
+  "flavor_text_ja": "太陽の　光を　浴びて 全身で　光合成を　する。 甲羅は　土が　硬くなったもの。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/203/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/387.png",
+  "image_path": "pokemon_data\\images\\0387_turtwig.png"
+}

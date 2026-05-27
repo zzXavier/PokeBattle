@@ -1,0 +1,38 @@
+{
+  "id": 2,
+  "name": "Ivysaur",
+  "name_ja": "フシギソウ",
+  "name_zh": "妙蛙草",
+  "genus": "Seed Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Chlorophyll",
+  "height": 1.0,
+  "weight": 13.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 62,
+    "Defense": 63,
+    "Special Attack": 80,
+    "Special Defense": 80,
+    "Speed": 60
+  },
+  "base_experience": 142,
+  "flavor_text": "When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",
+  "flavor_text_ja": "つぼみが　背中に　ついていて 養分を　吸収していくと 大きな　花が　咲くという。",
+  "generation": "GEN I",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/1/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+  "image_path": "pokemon_data\\images\\0002_ivysaur.png"
+}

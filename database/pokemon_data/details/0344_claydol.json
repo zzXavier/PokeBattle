@@ -1,0 +1,38 @@
+{
+  "id": 344,
+  "name": "Claydol",
+  "name_ja": "ネンドール",
+  "name_zh": "念力土偶",
+  "genus": "Clay Doll Pokémon",
+  "types": [
+    "Ground",
+    "Psychic"
+  ],
+  "abilities": [
+    "Levitate"
+  ],
+  "hidden_ability": "",
+  "height": 1.5,
+  "weight": 108.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 70,
+    "Defense": 105,
+    "Special Attack": 70,
+    "Special Defense": 120,
+    "Speed": 75
+  },
+  "base_experience": 175,
+  "flavor_text": "CLAYDOL are said to be dolls of mud made by primitive humans and brought to life by exposure to a mysterious ray. This POKéMON moves about while levitating.",
+  "flavor_text_ja": "古代の　泥人形が 怪光線を　浴びたことで 命が　宿り　ポケモンとなった。",
+  "generation": "GEN III",
+  "color": "black",
+  "shape": "arms",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/175/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/344.png",
+  "image_path": "pokemon_data\\images\\0344_claydol.png"
+}

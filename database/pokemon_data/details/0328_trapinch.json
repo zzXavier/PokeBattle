@@ -1,0 +1,38 @@
+{
+  "id": 328,
+  "name": "Trapinch",
+  "name_ja": "ナックラー",
+  "name_zh": "大颚蚁",
+  "genus": "Ant Pit Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Arena Trap"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 0.7,
+  "weight": 15.0,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 100,
+    "Defense": 45,
+    "Special Attack": 45,
+    "Special Defense": 45,
+    "Speed": 10
+  },
+  "base_experience": 58,
+  "flavor_text": "TRAPINCH’s nest is a sloped, bowl-like pit dug in sand. This POKéMON patiently waits for prey to tumble down the pit. Its giant jaws have enough strength to crush even boulders.",
+  "flavor_text_ja": "乾燥した　砂漠に　生息。 すり鉢状の　巣穴の　中で 獲物を　じっと　待ち続ける。",
+  "generation": "GEN III",
+  "color": "brown",
+  "shape": "armor",
+  "habitat": "rough-terrain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/166/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/328.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/328.png",
+  "image_path": "pokemon_data\\images\\0328_trapinch.png"
+}

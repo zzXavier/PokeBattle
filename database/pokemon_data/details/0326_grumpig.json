@@ -1,0 +1,38 @@
+{
+  "id": 326,
+  "name": "Grumpig",
+  "name_ja": "ブーピッグ",
+  "name_zh": "噗噗猪",
+  "genus": "Manipulate Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Gluttony",
+  "height": 0.9,
+  "weight": 71.5,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 45,
+    "Defense": 65,
+    "Special Attack": 90,
+    "Special Defense": 110,
+    "Speed": 80
+  },
+  "base_experience": 165,
+  "flavor_text": "GRUMPIG uses the black pearls on its body to amplify its psychic power waves for gaining total control over its foe. When this POKéMON uses its special power, its snorting breath grows labored.",
+  "flavor_text_ja": "黒真珠で　サイコパワーを 強め　奇妙な　ステップで 相手の　心を　操るぞ。",
+  "generation": "GEN III",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/164/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/326.png",
+  "image_path": "pokemon_data\\images\\0326_grumpig.png"
+}

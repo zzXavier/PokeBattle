@@ -1,0 +1,38 @@
+{
+  "id": 71,
+  "name": "Victreebel",
+  "name_ja": "ウツボット",
+  "name_zh": "大食花",
+  "genus": "Flycatcher Pokémon",
+  "types": [
+    "Grass",
+    "Poison"
+  ],
+  "abilities": [
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Gluttony",
+  "height": 1.7,
+  "weight": 15.5,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 105,
+    "Defense": 65,
+    "Special Attack": 100,
+    "Special Defense": 70,
+    "Speed": 70
+  },
+  "base_experience": 221,
+  "flavor_text": "Said to live in huge colonies deep in jungles, although no one has ever returned from there.",
+  "flavor_text_ja": "ジャングルの　奥地に　ウツボット ばかり　いる　地帯が　あって 行ったら　２度と　帰ってこれない。",
+  "generation": "GEN I",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/29/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/71.png",
+  "image_path": "pokemon_data\\images\\0071_victreebel.png"
+}

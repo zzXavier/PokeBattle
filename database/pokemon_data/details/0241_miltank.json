@@ -1,0 +1,38 @@
+{
+  "id": 241,
+  "name": "Miltank",
+  "name_ja": "ミルタンク",
+  "name_zh": "大奶罐",
+  "genus": "Milk Cow Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Scrappy"
+  ],
+  "hidden_ability": "Sap Sipper",
+  "height": 1.2,
+  "weight": 75.5,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 80,
+    "Defense": 105,
+    "Special Attack": 40,
+    "Special Defense": 70,
+    "Speed": 100
+  },
+  "base_experience": 172,
+  "flavor_text": "Its milk is packed with nutrition, making it the ultimate beverage for the sick or weary.",
+  "flavor_text_ja": "子供が　生まれたときに しぼられた　ミルクには　いつもより 栄養が　たっぷり　つまっている。",
+  "generation": "GEN II",
+  "color": "pink",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/122/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/241.png",
+  "image_path": "pokemon_data\\images\\0241_miltank.png"
+}

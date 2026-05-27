@@ -1,0 +1,38 @@
+{
+  "id": 718,
+  "name": "Zygarde-50",
+  "name_ja": "ジガルデ",
+  "name_zh": "基格尔德",
+  "genus": "Order Pokémon",
+  "types": [
+    "Dragon",
+    "Ground"
+  ],
+  "abilities": [
+    "Aura Break"
+  ],
+  "hidden_ability": "",
+  "height": 5.0,
+  "weight": 305.0,
+  "base_stats": {
+    "Hp": 108,
+    "Attack": 100,
+    "Defense": 121,
+    "Special Attack": 81,
+    "Special Defense": 95,
+    "Speed": 95
+  },
+  "base_experience": 270,
+  "flavor_text": "When the Kalos region’s ecosystem falls into disarray, it appears and reveals its secret power.",
+  "flavor_text_ja": "カロス地方の　生態系が　崩れると 姿を　現して 秘めた　力を　発揮するらしい。",
+  "generation": "GEN VI",
+  "color": "green",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/370/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/718.png",
+  "image_path": "pokemon_data\\images\\0718_zygarde-50.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 667,
+  "name": "Litleo",
+  "name_ja": "シシコ",
+  "name_zh": "小狮狮",
+  "genus": "Lion Cub Pokémon",
+  "types": [
+    "Fire",
+    "Normal"
+  ],
+  "abilities": [
+    "Rivalry",
+    "Unnerve"
+  ],
+  "hidden_ability": "Moxie",
+  "height": 0.6,
+  "weight": 13.5,
+  "base_stats": {
+    "Hp": 62,
+    "Attack": 50,
+    "Defense": 58,
+    "Special Attack": 73,
+    "Special Defense": 54,
+    "Speed": 72
+  },
+  "base_experience": 74,
+  "flavor_text": "The stronger the opponent it faces, the more heat surges from its mane and the more power flows through its body.",
+  "flavor_text_ja": "強い　相手に　立ち向かうときほど たてがみが　高温になり 全身に　力が　みなぎるのだ。",
+  "generation": "GEN VI",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/343/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/667.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/667.png",
+  "image_path": "pokemon_data\\images\\0667_litleo.png"
+}

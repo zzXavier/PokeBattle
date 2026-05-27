@@ -1,0 +1,39 @@
+{
+  "id": 95,
+  "name": "Onix",
+  "name_ja": "イワーク",
+  "name_zh": "大岩蛇",
+  "genus": "Rock Snake Pokémon",
+  "types": [
+    "Rock",
+    "Ground"
+  ],
+  "abilities": [
+    "Rock Head",
+    "Sturdy"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 8.8,
+  "weight": 210.0,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 45,
+    "Defense": 160,
+    "Special Attack": 30,
+    "Special Defense": 45,
+    "Speed": 70
+  },
+  "base_experience": 77,
+  "flavor_text": "As it grows, the stone portions of its body harden to become similar to a diamond, but colored black.",
+  "flavor_text_ja": "地中を　ものすごい　勢いで 掘りすすみ　エサを　探す。通った 跡は　ディグダの　住処になる。",
+  "generation": "GEN I",
+  "color": "gray",
+  "shape": "squiggle",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/41/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png",
+  "image_path": "pokemon_data\\images\\0095_onix.png"
+}

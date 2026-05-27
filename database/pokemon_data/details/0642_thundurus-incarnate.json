@@ -1,0 +1,38 @@
+{
+  "id": 642,
+  "name": "Thundurus-incarnate",
+  "name_ja": "ボルトロス",
+  "name_zh": "雷电云",
+  "genus": "Bolt Strike Pokémon",
+  "types": [
+    "Electric",
+    "Flying"
+  ],
+  "abilities": [
+    "Prankster"
+  ],
+  "hidden_ability": "Defiant",
+  "height": 1.5,
+  "weight": 61.0,
+  "base_stats": {
+    "Hp": 79,
+    "Attack": 115,
+    "Defense": 70,
+    "Special Attack": 125,
+    "Special Defense": 80,
+    "Speed": 111
+  },
+  "base_experience": 261,
+  "flavor_text": "Countless charred remains mar the landscape of places through which Thundurus has passed.",
+  "flavor_text_ja": "尻尾の　トゲから　電撃を 撃ち出す。イッシュ地方の　空を 飛び回り　雷を　落とす。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/329/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/642.png",
+  "image_path": "pokemon_data\\images\\0642_thundurus-incarnate.png"
+}

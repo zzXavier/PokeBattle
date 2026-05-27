@@ -1,0 +1,39 @@
+{
+  "id": 131,
+  "name": "Lapras",
+  "name_ja": "ラプラス",
+  "name_zh": "拉普拉斯",
+  "genus": "Transport Pokémon",
+  "types": [
+    "Water",
+    "Ice"
+  ],
+  "abilities": [
+    "Water Absorb",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Hydration",
+  "height": 2.5,
+  "weight": 220.0,
+  "base_stats": {
+    "Hp": 130,
+    "Attack": 85,
+    "Defense": 80,
+    "Special Attack": 85,
+    "Special Defense": 95,
+    "Speed": 60
+  },
+  "base_experience": 187,
+  "flavor_text": "A POKéMON that has been over­ hunted almost to extinction. It can ferry people across the water.",
+  "flavor_text_ja": "優しい　心の　持ち主。 めったに　争わないため　たくさん 捕まえられ　数が　減った。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/65/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/131.png",
+  "image_path": "pokemon_data\\images\\0131_lapras.png"
+}

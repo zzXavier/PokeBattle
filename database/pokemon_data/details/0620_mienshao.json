@@ -1,0 +1,38 @@
+{
+  "id": 620,
+  "name": "Mienshao",
+  "name_ja": "コジョンド",
+  "name_zh": "师父鼬",
+  "genus": "Martial Arts Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Inner Focus",
+    "Regenerator"
+  ],
+  "hidden_ability": "Reckless",
+  "height": 1.4,
+  "weight": 35.5,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 125,
+    "Defense": 60,
+    "Special Attack": 95,
+    "Special Defense": 60,
+    "Speed": 105
+  },
+  "base_experience": 179,
+  "flavor_text": "It wields the fur on its arms like a whip. Its arm attacks come with such rapidity that they cannot even be seen.",
+  "flavor_text_ja": "腕の　体毛を　ムチのように あつかう。両腕の　攻撃は 目にも　止まらぬ　速さ。",
+  "generation": "GEN V",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/314/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/620.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/620.png",
+  "image_path": "pokemon_data\\images\\0620_mienshao.png"
+}

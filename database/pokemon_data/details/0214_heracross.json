@@ -1,0 +1,39 @@
+{
+  "id": 214,
+  "name": "Heracross",
+  "name_ja": "ヘラクロス",
+  "name_zh": "赫拉克罗斯",
+  "genus": "Single Horn Pokémon",
+  "types": [
+    "Bug",
+    "Fighting"
+  ],
+  "abilities": [
+    "Swarm",
+    "Guts"
+  ],
+  "hidden_ability": "Moxie",
+  "height": 1.5,
+  "weight": 54.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 125,
+    "Defense": 75,
+    "Special Attack": 40,
+    "Special Defense": 95,
+    "Speed": 85
+  },
+  "base_experience": 175,
+  "flavor_text": "It is usually docile, but if it is disturbed while sipping honey, it chases off the intruder with its horn.",
+  "flavor_text_ja": "自慢のツノを　相手の　お腹の 下に　ねじこみ　一気に　持ち上げ ぶん投げてしまう　力持ち。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/108/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/214.png",
+  "image_path": "pokemon_data\\images\\0214_heracross.png"
+}

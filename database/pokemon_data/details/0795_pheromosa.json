@@ -1,0 +1,38 @@
+{
+  "id": 795,
+  "name": "Pheromosa",
+  "name_ja": "フェローチェ",
+  "name_zh": "费洛美螂",
+  "genus": "Lissome Pokémon",
+  "types": [
+    "Bug",
+    "Fighting"
+  ],
+  "abilities": [
+    "Beast Boost"
+  ],
+  "hidden_ability": "",
+  "height": 1.8,
+  "weight": 25.0,
+  "base_stats": {
+    "Hp": 71,
+    "Attack": 137,
+    "Defense": 37,
+    "Special Attack": 137,
+    "Special Defense": 37,
+    "Speed": 151
+  },
+  "base_experience": 257,
+  "flavor_text": "One of the dangerous Ultra Beasts, it has been spotted running across the land at terrific speeds.",
+  "flavor_text_ja": "危険なＵＢの　一種。　凄まじい 速度で　大地を　疾走する 姿が　目撃　されている。",
+  "generation": "GEN VII",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/416/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/795.png",
+  "image_path": "pokemon_data\\images\\0795_pheromosa.png"
+}

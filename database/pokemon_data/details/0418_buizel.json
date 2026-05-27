@@ -1,0 +1,37 @@
+{
+  "id": 418,
+  "name": "Buizel",
+  "name_ja": "ブイゼル",
+  "name_zh": "泳圈鼬",
+  "genus": "Sea Weasel Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Swift Swim"
+  ],
+  "hidden_ability": "Water Veil",
+  "height": 0.7,
+  "weight": 29.5,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 65,
+    "Defense": 35,
+    "Special Attack": 60,
+    "Special Defense": 30,
+    "Speed": 85
+  },
+  "base_experience": 66,
+  "flavor_text": "It has a flotation sac that is like an inflatable collar. It floats on water with its head out.",
+  "flavor_text_ja": "２本の　尻尾を スクリューの　ように　回して　泳ぐ。 潜る　ときは　浮き袋が　しぼむ。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/216/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/418.png",
+  "image_path": "pokemon_data\\images\\0418_buizel.png"
+}

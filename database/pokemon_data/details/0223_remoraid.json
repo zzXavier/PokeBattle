@@ -1,0 +1,38 @@
+{
+  "id": 223,
+  "name": "Remoraid",
+  "name_ja": "テッポウオ",
+  "name_zh": "铁炮鱼",
+  "genus": "Jet Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Hustle",
+    "Sniper"
+  ],
+  "hidden_ability": "Moody",
+  "height": 0.6,
+  "weight": 12.0,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 65,
+    "Defense": 35,
+    "Special Attack": 65,
+    "Special Defense": 35,
+    "Speed": 65
+  },
+  "base_experience": 60,
+  "flavor_text": "It has superb ac­ curacy. The water it shoots out can strike even moving prey from more than 300 feet.",
+  "flavor_text_ja": "ねらいは　正確。噴き出す　水は １００メートル先で　動く　獲物に かならず　命中する。",
+  "generation": "GEN II",
+  "color": "gray",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/114/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/223.png",
+  "image_path": "pokemon_data\\images\\0223_remoraid.png"
+}

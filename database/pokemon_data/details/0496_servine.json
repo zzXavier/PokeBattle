@@ -1,0 +1,37 @@
+{
+  "id": 496,
+  "name": "Servine",
+  "name_ja": "ジャノビー",
+  "name_zh": "青藤蛇",
+  "genus": "Grass Snake Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Overgrow"
+  ],
+  "hidden_ability": "Contrary",
+  "height": 0.8,
+  "weight": 16.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 60,
+    "Defense": 75,
+    "Special Attack": 60,
+    "Special Defense": 75,
+    "Speed": 83
+  },
+  "base_experience": 145,
+  "flavor_text": "It moves along the ground as if sliding. Its swift movements befuddle its foes, and it then attacks with a vine whip.",
+  "flavor_text_ja": "地面を　滑るように　走る。 素早い　動きで　敵を　まどわせ つるのムチで　しとめるのだ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/256/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/496.png",
+  "image_path": "pokemon_data\\images\\0496_servine.png"
+}

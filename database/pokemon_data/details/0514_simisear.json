@@ -1,0 +1,37 @@
+{
+  "id": 514,
+  "name": "Simisear",
+  "name_ja": "バオッキー",
+  "name_zh": "爆香猿",
+  "genus": "Ember Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Gluttony"
+  ],
+  "hidden_ability": "Blaze",
+  "height": 1.0,
+  "weight": 28.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 98,
+    "Defense": 63,
+    "Special Attack": 98,
+    "Special Defense": 63,
+    "Speed": 101
+  },
+  "base_experience": 174,
+  "flavor_text": "It loves sweets because they become energy for the fire burning inside its body.",
+  "flavor_text_ja": "体の　中の　炎を　燃やして 頭や　尻尾から　火の粉を まき散らせて　敵を　焦がす。",
+  "generation": "GEN V",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/263/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/514.png",
+  "image_path": "pokemon_data\\images\\0514_simisear.png"
+}

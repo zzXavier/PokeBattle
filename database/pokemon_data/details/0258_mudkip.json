@@ -1,0 +1,37 @@
+{
+  "id": 258,
+  "name": "Mudkip",
+  "name_ja": "ミズゴロウ",
+  "name_zh": "水跃鱼",
+  "genus": "Mud Fish Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Damp",
+  "height": 0.4,
+  "weight": 7.6,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 70,
+    "Defense": 50,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 40
+  },
+  "base_experience": 62,
+  "flavor_text": "The fin on MUDKIP’s head acts as highly sensitive radar. Using this fin to sense movements of water and air, this POKéMON can determine what is taking place around it without using its eyes.",
+  "flavor_text_ja": "大きな　尾びれで　水を　かけば ぐんぐん　スピードが　上がる。 小さい　体でも　力持ち。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/132/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/258.png",
+  "image_path": "pokemon_data\\images\\0258_mudkip.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 249,
+  "name": "Lugia",
+  "name_ja": "ルギア",
+  "name_zh": "洛奇亚",
+  "genus": "Diving Pokémon",
+  "types": [
+    "Psychic",
+    "Flying"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Multiscale",
+  "height": 5.2,
+  "weight": 216.0,
+  "base_stats": {
+    "Hp": 106,
+    "Attack": 90,
+    "Defense": 130,
+    "Special Attack": 90,
+    "Special Defense": 154,
+    "Speed": 110
+  },
+  "base_experience": 306,
+  "flavor_text": "It is said that it quietly spends its time deep at the bottom of the sea because its powers are too strong.",
+  "flavor_text_ja": "深い　海溝の　底で　眠る。 ルギアが　羽ばたくと　４０日 嵐が　続くと　言われている。",
+  "generation": "GEN II",
+  "color": "white",
+  "shape": "wings",
+  "habitat": "rare",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/127/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/249.png",
+  "image_path": "pokemon_data\\images\\0249_lugia.png"
+}

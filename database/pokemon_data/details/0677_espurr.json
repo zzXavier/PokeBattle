@@ -1,0 +1,38 @@
+{
+  "id": 677,
+  "name": "Espurr",
+  "name_ja": "ニャスパー",
+  "name_zh": "妙喵",
+  "genus": "Restraint Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Infiltrator"
+  ],
+  "hidden_ability": "Own Tempo",
+  "height": 0.3,
+  "weight": 3.5,
+  "base_stats": {
+    "Hp": 62,
+    "Attack": 48,
+    "Defense": 54,
+    "Special Attack": 63,
+    "Special Defense": 60,
+    "Speed": 68
+  },
+  "base_experience": 71,
+  "flavor_text": "The organ that emits its intense psychic power is sheltered by its ears to keep power from leaking out.",
+  "flavor_text_ja": "強力な　サイコパワーが 漏れ出さないように　放出する　器官を 耳で　ふさいでいるのだ。",
+  "generation": "GEN VI",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/348/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/677.png",
+  "image_path": "pokemon_data\\images\\0677_espurr.png"
+}

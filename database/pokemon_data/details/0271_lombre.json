@@ -1,0 +1,39 @@
+{
+  "id": 271,
+  "name": "Lombre",
+  "name_ja": "ハスブレロ",
+  "name_zh": "莲帽小童",
+  "genus": "Jolly Pokémon",
+  "types": [
+    "Water",
+    "Grass"
+  ],
+  "abilities": [
+    "Swift Swim",
+    "Rain Dish"
+  ],
+  "hidden_ability": "Own Tempo",
+  "height": 1.2,
+  "weight": 32.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 50,
+    "Defense": 50,
+    "Special Attack": 60,
+    "Special Defense": 70,
+    "Speed": 50
+  },
+  "base_experience": 119,
+  "flavor_text": "It lives at the water’s edge where it is sunny. It sleeps on a bed of water grass by day and becomes active at night.",
+  "flavor_text_ja": "日当たりの　良い　水辺に　住む。 昼間は　水草の　ベッドで　眠り 日が　暮れると　動き出す。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/136/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/271.png",
+  "image_path": "pokemon_data\\images\\0271_lombre.png"
+}

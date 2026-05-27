@@ -1,0 +1,39 @@
+{
+  "id": 195,
+  "name": "Quagsire",
+  "name_ja": "ヌオー",
+  "name_zh": "沼王",
+  "genus": "Water Fish Pokémon",
+  "types": [
+    "Water",
+    "Ground"
+  ],
+  "abilities": [
+    "Damp",
+    "Water Absorb"
+  ],
+  "hidden_ability": "Unaware",
+  "height": 1.4,
+  "weight": 75.0,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 85,
+    "Defense": 85,
+    "Special Attack": 65,
+    "Special Defense": 65,
+    "Speed": 35
+  },
+  "base_experience": 151,
+  "flavor_text": "This carefree POKéMON has an easy-going nature. While swimming, it always bumps into boat hulls.",
+  "flavor_text_ja": "のんびりとした　性格。 川底で　口を　開けて　エサが 飛びこんでくるのを　ひたすら　待つ。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "upright",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/96/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/195.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/195.png",
+  "image_path": "pokemon_data\\images\\0195_quagsire.png"
+}

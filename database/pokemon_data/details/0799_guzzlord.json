@@ -1,0 +1,38 @@
+{
+  "id": 799,
+  "name": "Guzzlord",
+  "name_ja": "アクジキング",
+  "name_zh": "恶食大王",
+  "genus": "Junkivore Pokémon",
+  "types": [
+    "Dark",
+    "Dragon"
+  ],
+  "abilities": [
+    "Beast Boost"
+  ],
+  "hidden_ability": "",
+  "height": 5.5,
+  "weight": 888.0,
+  "base_stats": {
+    "Hp": 223,
+    "Attack": 101,
+    "Defense": 53,
+    "Special Attack": 97,
+    "Special Defense": 53,
+    "Speed": 43
+  },
+  "base_experience": 257,
+  "flavor_text": "It has gobbled mountains and swallowed whole buildings, according to reports. It’s one of the Ultra Beasts.",
+  "flavor_text_ja": "山を　喰らい　削り　ビルを 飲みこむ　姿が　報告　された。 ウルトラビーストの　一種。",
+  "generation": "GEN VII",
+  "color": "black",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/420/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/799.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/799.png",
+  "image_path": "pokemon_data\\images\\0799_guzzlord.png"
+}

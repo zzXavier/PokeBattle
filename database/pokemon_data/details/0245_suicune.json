@@ -1,0 +1,37 @@
+{
+  "id": 245,
+  "name": "Suicune",
+  "name_ja": "スイクン",
+  "name_zh": "水君",
+  "genus": "Aurora Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Pressure"
+  ],
+  "hidden_ability": "Inner Focus",
+  "height": 2.0,
+  "weight": 187.0,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 75,
+    "Defense": 115,
+    "Special Attack": 90,
+    "Special Defense": 115,
+    "Speed": 85
+  },
+  "base_experience": 261,
+  "flavor_text": "It races around the world to purify fouled water. It dashes away with the north wind.",
+  "flavor_text_ja": "世界中を　駆け巡り 汚れた　水を　清めている。 北風と　ともに　走り去る。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/125/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/245.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/245.png",
+  "image_path": "pokemon_data\\images\\0245_suicune.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 749,
+  "name": "Mudbray",
+  "name_ja": "ドロバンコ",
+  "name_zh": "泥驴仔",
+  "genus": "Donkey Pokémon",
+  "types": [
+    "Ground"
+  ],
+  "abilities": [
+    "Own Tempo",
+    "Stamina"
+  ],
+  "hidden_ability": "Inner Focus",
+  "height": 1.0,
+  "weight": 110.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 100,
+    "Defense": 70,
+    "Special Attack": 45,
+    "Special Defense": 55,
+    "Speed": 45
+  },
+  "base_experience": 77,
+  "flavor_text": "The mud stuck to Mudbray’s hooves enhances its grip and its powerful running gait.",
+  "flavor_text_ja": "足に　まとわりついた　泥が グリップに　なり　力強い 走りを　実現しているのだ。",
+  "generation": "GEN VII",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/386/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/749.png",
+  "image_path": "pokemon_data\\images\\0749_mudbray.png"
+}

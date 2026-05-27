@@ -1,0 +1,38 @@
+{
+  "id": 276,
+  "name": "Taillow",
+  "name_ja": "スバメ",
+  "name_zh": "傲骨燕",
+  "genus": "Tiny Swallow Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Guts"
+  ],
+  "hidden_ability": "Scrappy",
+  "height": 0.3,
+  "weight": 2.3,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 55,
+    "Defense": 30,
+    "Special Attack": 30,
+    "Special Defense": 30,
+    "Speed": 85
+  },
+  "base_experience": 54,
+  "flavor_text": "TAILLOW courageously stands its ground against foes, however strong they may be. This gutsy POKéMON will remain defiant even after a loss. On the other hand, it cries loudly if it becomes hungry.",
+  "flavor_text_ja": "強い　相手にも　勇敢に 立ち向かう　根性の　持ち主。 暖かい　土地を　目指して　飛ぶ。",
+  "generation": "GEN III",
+  "color": "blue",
+  "shape": "wings",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/138/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/276.png",
+  "image_path": "pokemon_data\\images\\0276_taillow.png"
+}

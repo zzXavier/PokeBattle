@@ -1,0 +1,39 @@
+{
+  "id": 608,
+  "name": "Lampent",
+  "name_ja": "ランプラー",
+  "name_zh": "灯火幽灵",
+  "genus": "Lamp Pokémon",
+  "types": [
+    "Ghost",
+    "Fire"
+  ],
+  "abilities": [
+    "Flash Fire",
+    "Flame Body"
+  ],
+  "hidden_ability": "Infiltrator",
+  "height": 0.6,
+  "weight": 13.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 40,
+    "Defense": 60,
+    "Special Attack": 95,
+    "Special Defense": 60,
+    "Speed": 55
+  },
+  "base_experience": 130,
+  "flavor_text": "This ominous Pokémon is feared. Through cities it wanders, searching for the spirits of the fallen.",
+  "flavor_text_ja": "魂を　吸いとり　火を灯す。 人が　死ぬのを　待つため 病院を　うろつくようになった。",
+  "generation": "GEN V",
+  "color": "black",
+  "shape": "arms",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/308/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/608.png",
+  "image_path": "pokemon_data\\images\\0608_lampent.png"
+}

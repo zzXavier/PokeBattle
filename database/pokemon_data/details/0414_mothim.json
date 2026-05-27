@@ -1,0 +1,38 @@
+{
+  "id": 414,
+  "name": "Mothim",
+  "name_ja": "ガーメイル",
+  "name_zh": "绅士蛾",
+  "genus": "Moth Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Swarm"
+  ],
+  "hidden_ability": "Tinted Lens",
+  "height": 0.9,
+  "weight": 23.3,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 94,
+    "Defense": 50,
+    "Special Attack": 94,
+    "Special Defense": 50,
+    "Speed": 66
+  },
+  "base_experience": 148,
+  "flavor_text": "It loves the honey of flowers and steals honey collected by COMBEE.",
+  "flavor_text_ja": "花の　ミツが　大好き。 ミツハニーの　集めた　ミツを 横取りして　食べてしまう。",
+  "generation": "GEN IV",
+  "color": "yellow",
+  "shape": "bug-wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/213/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/414.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/414.png",
+  "image_path": "pokemon_data\\images\\0414_mothim.png"
+}

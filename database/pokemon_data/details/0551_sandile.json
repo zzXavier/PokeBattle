@@ -1,0 +1,39 @@
+{
+  "id": 551,
+  "name": "Sandile",
+  "name_ja": "メグロコ",
+  "name_zh": "黑眼鳄",
+  "genus": "Desert Croc Pokémon",
+  "types": [
+    "Ground",
+    "Dark"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Moxie"
+  ],
+  "hidden_ability": "Anger Point",
+  "height": 0.7,
+  "weight": 15.2,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 72,
+    "Defense": 35,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 65
+  },
+  "base_experience": 58,
+  "flavor_text": "They live buried in the sands of the desert. The sun-warmed sands prevent their body temperature from dropping.",
+  "flavor_text_ja": "砂の　中に　潜り　目と　鼻を 外に　出して　移動する。 黒い　膜が　目を　守る。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/281/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/551.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/551.png",
+  "image_path": "pokemon_data\\images\\0551_sandile.png"
+}

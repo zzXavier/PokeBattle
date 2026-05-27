@@ -1,0 +1,37 @@
+{
+  "id": 38,
+  "name": "Ninetales",
+  "name_ja": "キュウコン",
+  "name_zh": "九尾",
+  "genus": "Fox Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Flash Fire"
+  ],
+  "hidden_ability": "Drought",
+  "height": 1.1,
+  "weight": 19.9,
+  "base_stats": {
+    "Hp": 73,
+    "Attack": 76,
+    "Defense": 75,
+    "Special Attack": 81,
+    "Special Defense": 100,
+    "Speed": 100
+  },
+  "base_experience": 177,
+  "flavor_text": "Very smart and very vengeful. Grabbing one of its many tails could result in a 1000-year curse.",
+  "flavor_text_ja": "黄金に　輝く　体毛と ９本の　長い　尻尾を　持つ。 １０００年は　生きると　言われる。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/15/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/38.png",
+  "image_path": "pokemon_data\\images\\0038_ninetales.png"
+}

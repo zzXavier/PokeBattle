@@ -1,0 +1,38 @@
+{
+  "id": 664,
+  "name": "Scatterbug",
+  "name_ja": "コフキムシ",
+  "name_zh": "粉蝶虫",
+  "genus": "Scatterdust Pokémon",
+  "types": [
+    "Bug"
+  ],
+  "abilities": [
+    "Shield Dust",
+    "Compound Eyes"
+  ],
+  "hidden_ability": "Friend Guard",
+  "height": 0.3,
+  "weight": 2.5,
+  "base_stats": {
+    "Hp": 38,
+    "Attack": 35,
+    "Defense": 40,
+    "Special Attack": 27,
+    "Special Defense": 25,
+    "Speed": 35
+  },
+  "base_experience": 40,
+  "flavor_text": "When under attack from bird Pokémon, it spews a poisonous black powder that causes paralysis on contact.",
+  "flavor_text_ja": "とりポケモンに　襲われると 黒い　粉を　まき散らす。 触れると　マヒする　毒の粉だ。",
+  "generation": "GEN VI",
+  "color": "black",
+  "shape": "armor",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/342/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/664.png",
+  "image_path": "pokemon_data\\images\\0664_scatterbug.png"
+}

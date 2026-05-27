@@ -1,0 +1,37 @@
+{
+  "id": 685,
+  "name": "Slurpuff",
+  "name_ja": "ペロリーム",
+  "name_zh": "胖甜妮",
+  "genus": "Meringue Pokémon",
+  "types": [
+    "Fairy"
+  ],
+  "abilities": [
+    "Sweet Veil"
+  ],
+  "hidden_ability": "Unburden",
+  "height": 0.8,
+  "weight": 5.0,
+  "base_stats": {
+    "Hp": 82,
+    "Attack": 80,
+    "Defense": 86,
+    "Special Attack": 85,
+    "Special Defense": 75,
+    "Speed": 72
+  },
+  "base_experience": 168,
+  "flavor_text": "It can distinguish the faintest of scents. It puts its sensitive sense of smell to use by helping pastry chefs in their work.",
+  "flavor_text_ja": "体臭から　心と　体の 調子を　嗅ぎとる。　医療への 応用が　期待されている。",
+  "generation": "GEN VI",
+  "color": "white",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/351/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/685.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/685.png",
+  "image_path": "pokemon_data\\images\\0685_slurpuff.png"
+}

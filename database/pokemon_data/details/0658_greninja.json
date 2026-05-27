@@ -1,0 +1,38 @@
+{
+  "id": 658,
+  "name": "Greninja",
+  "name_ja": "ゲッコウガ",
+  "name_zh": "甲贺忍蛙",
+  "genus": "Ninja Pokémon",
+  "types": [
+    "Water",
+    "Dark"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Protean",
+  "height": 1.5,
+  "weight": 40.0,
+  "base_stats": {
+    "Hp": 72,
+    "Attack": 95,
+    "Defense": 67,
+    "Special Attack": 103,
+    "Special Defense": 71,
+    "Speed": 122
+  },
+  "base_experience": 239,
+  "flavor_text": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+  "flavor_text_ja": "水を　圧縮して　手裏剣を　作り出す。 高速回転させて　飛ばすと 金属も　真っ二つ。",
+  "generation": "GEN VI",
+  "color": "blue",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/339/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/658.png",
+  "image_path": "pokemon_data\\images\\0658_greninja.png"
+}

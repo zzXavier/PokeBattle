@@ -1,0 +1,37 @@
+{
+  "id": 179,
+  "name": "Mareep",
+  "name_ja": "メリープ",
+  "name_zh": "咩利羊",
+  "genus": "Wool Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static"
+  ],
+  "hidden_ability": "Plus",
+  "height": 0.6,
+  "weight": 7.8,
+  "base_stats": {
+    "Hp": 55,
+    "Attack": 40,
+    "Defense": 40,
+    "Special Attack": 65,
+    "Special Defense": 45,
+    "Speed": 35
+  },
+  "base_experience": 56,
+  "flavor_text": "If static elec­ tricity builds in its body, its fleece doubles in volume. Touching it will shock you.",
+  "flavor_text_ja": "ふわふわの　体毛は　静電気が たまると　２倍に　ふくらむ。 触ると　感電してしまう。",
+  "generation": "GEN II",
+  "color": "white",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/89/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/179.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/179.png",
+  "image_path": "pokemon_data\\images\\0179_mareep.png"
+}

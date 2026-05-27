@@ -1,0 +1,38 @@
+{
+  "id": 309,
+  "name": "Electrike",
+  "name_ja": "ラクライ",
+  "name_zh": "落雷兽",
+  "genus": "Lightning Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static",
+    "Lightning Rod"
+  ],
+  "hidden_ability": "Minus",
+  "height": 0.6,
+  "weight": 15.2,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 45,
+    "Defense": 40,
+    "Special Attack": 65,
+    "Special Defense": 40,
+    "Speed": 65
+  },
+  "base_experience": 59,
+  "flavor_text": "ELECTRIKE stores electricity in its long body hair. This POKéMON stimulates its leg muscles with electric charges. These jolts of power give its legs explosive acceleration performance.",
+  "flavor_text_ja": "体毛に　ためた　電気を　使い 筋肉を　刺激することで 瞬発力を　高める。",
+  "generation": "GEN III",
+  "color": "green",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/153/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/309.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/309.png",
+  "image_path": "pokemon_data\\images\\0309_electrike.png"
+}

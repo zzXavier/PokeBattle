@@ -1,0 +1,37 @@
+{
+  "id": 26,
+  "name": "Raichu",
+  "name_ja": "ライチュウ",
+  "name_zh": "雷丘",
+  "genus": "Mouse Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static"
+  ],
+  "hidden_ability": "Lightning Rod",
+  "height": 0.8,
+  "weight": 30.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 90,
+    "Defense": 55,
+    "Special Attack": 90,
+    "Special Defense": 80,
+    "Speed": 110
+  },
+  "base_experience": 218,
+  "flavor_text": "Its long tail serves as a ground to protect itself from its own high-voltage power.",
+  "flavor_text_ja": "電気が　たまってくると 筋肉が　刺激され いつもより　攻撃的に　なってしまう。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/10/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
+  "image_path": "pokemon_data\\images\\0026_raichu.png"
+}

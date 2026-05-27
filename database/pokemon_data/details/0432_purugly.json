@@ -1,0 +1,38 @@
+{
+  "id": 432,
+  "name": "Purugly",
+  "name_ja": "ブニャット",
+  "name_zh": "东施喵",
+  "genus": "Tiger Cat Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Own Tempo"
+  ],
+  "hidden_ability": "Defiant",
+  "height": 1.0,
+  "weight": 43.8,
+  "base_stats": {
+    "Hp": 71,
+    "Attack": 82,
+    "Defense": 64,
+    "Special Attack": 64,
+    "Special Defense": 59,
+    "Speed": 112
+  },
+  "base_experience": 158,
+  "flavor_text": "It is a brazen brute that barges its way into another Pokémon’s nest and claims it as its own.",
+  "flavor_text_ja": "ほかの　ポケモンの　住処でも 居心地が　良ければ　居座って 自分の　住処に　してしまう。",
+  "generation": "GEN IV",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/221/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/432.png",
+  "image_path": "pokemon_data\\images\\0432_purugly.png"
+}

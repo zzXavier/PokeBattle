@@ -1,0 +1,39 @@
+{
+  "id": 629,
+  "name": "Vullaby",
+  "name_ja": "バルチャイ",
+  "name_zh": "秃鹰丫头",
+  "genus": "Diapered Pokémon",
+  "types": [
+    "Dark",
+    "Flying"
+  ],
+  "abilities": [
+    "Big Pecks",
+    "Overcoat"
+  ],
+  "hidden_ability": "Weak Armor",
+  "height": 0.5,
+  "weight": 9.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 55,
+    "Defense": 75,
+    "Special Attack": 45,
+    "Special Defense": 65,
+    "Speed": 60
+  },
+  "base_experience": 74,
+  "flavor_text": "Their wings are too tiny to allow them to fly. They guard their posteriors with bones that were gathered by Mandibuzz.",
+  "flavor_text_ja": "翼が　小さいため　飛べない。 進化の　ときが　近づくと 自分から　ガイコツを　脱ぎ捨てる。",
+  "generation": "GEN V",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/320/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/629.png",
+  "image_path": "pokemon_data\\images\\0629_vullaby.png"
+}

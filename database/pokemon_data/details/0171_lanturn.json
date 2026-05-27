@@ -1,0 +1,39 @@
+{
+  "id": 171,
+  "name": "Lanturn",
+  "name_ja": "ランターン",
+  "name_zh": "电灯怪",
+  "genus": "Light Pokémon",
+  "types": [
+    "Water",
+    "Electric"
+  ],
+  "abilities": [
+    "Volt Absorb",
+    "Illuminate"
+  ],
+  "hidden_ability": "Water Absorb",
+  "height": 1.2,
+  "weight": 22.5,
+  "base_stats": {
+    "Hp": 125,
+    "Attack": 58,
+    "Defense": 58,
+    "Special Attack": 76,
+    "Special Defense": 76,
+    "Speed": 67
+  },
+  "base_experience": 161,
+  "flavor_text": "The light it emits is so bright that it can illuminate the sea's surface from a depth of over three miles.",
+  "flavor_text_ja": "深海を　泳ぐ　ランターンの 明かりは　水面まで　届く。 深海の星　と　呼ばれている。",
+  "generation": "GEN II",
+  "color": "blue",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/86/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/171.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/171.png",
+  "image_path": "pokemon_data\\images\\0171_lanturn.png"
+}

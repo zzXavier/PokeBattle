@@ -1,0 +1,38 @@
+{
+  "id": 638,
+  "name": "Cobalion",
+  "name_ja": "コバルオン",
+  "name_zh": "勾帕路翁",
+  "genus": "Iron Will Pokémon",
+  "types": [
+    "Steel",
+    "Fighting"
+  ],
+  "abilities": [
+    "Justified"
+  ],
+  "hidden_ability": "",
+  "height": 2.1,
+  "weight": 250.0,
+  "base_stats": {
+    "Hp": 91,
+    "Attack": 90,
+    "Defense": 129,
+    "Special Attack": 90,
+    "Special Defense": 72,
+    "Speed": 108
+  },
+  "base_experience": 261,
+  "flavor_text": "This legendary Pokémon battled against humans to protect Pokémon. Its personality is calm and composed.",
+  "flavor_text_ja": "鋼の　体と　心を　持つ。 にらみつけるだけで　凶暴な ポケモンも　従わせてしまう。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": true,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/325/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/638.png",
+  "image_path": "pokemon_data\\images\\0638_cobalion.png"
+}

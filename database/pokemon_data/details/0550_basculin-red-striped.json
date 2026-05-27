@@ -1,0 +1,38 @@
+{
+  "id": 550,
+  "name": "Basculin-red-striped",
+  "name_ja": "バスラオ",
+  "name_zh": "野蛮鲈鱼",
+  "genus": "Hostile Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Reckless",
+    "Adaptability"
+  ],
+  "hidden_ability": "Mold Breaker",
+  "height": 1.0,
+  "weight": 18.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 92,
+    "Defense": 65,
+    "Special Attack": 80,
+    "Special Defense": 55,
+    "Speed": 98
+  },
+  "base_experience": 161,
+  "flavor_text": "Red and blue Basculin get along so poorly, they’ll start fighting instantly. These Pokémon are very hostile.",
+  "flavor_text_ja": "とても　乱暴で　いつも　あかと あおの　バスラオは　争っている。 食べると　意外と　おいしいらしい。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "fish",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/280/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/550.png",
+  "image_path": "pokemon_data\\images\\0550_basculin-red-striped.png"
+}

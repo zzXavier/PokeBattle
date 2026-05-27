@@ -1,0 +1,38 @@
+{
+  "id": 637,
+  "name": "Volcarona",
+  "name_ja": "ウルガモス",
+  "name_zh": "火神蛾",
+  "genus": "Sun Pokémon",
+  "types": [
+    "Bug",
+    "Fire"
+  ],
+  "abilities": [
+    "Flame Body"
+  ],
+  "hidden_ability": "Swarm",
+  "height": 1.6,
+  "weight": 46.0,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 60,
+    "Defense": 65,
+    "Special Attack": 135,
+    "Special Defense": 105,
+    "Speed": 100
+  },
+  "base_experience": 248,
+  "flavor_text": "When volcanic ash darkened the atmosphere, it is said that Volcarona’s fire provided a replacement for the sun.",
+  "flavor_text_ja": "戦いになると　６枚の　羽から 火の粉の　りんぷんを　まき散らして あたり　一面を　火の海にする。",
+  "generation": "GEN V",
+  "color": "white",
+  "shape": "bug-wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/324/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/637.png",
+  "image_path": "pokemon_data\\images\\0637_volcarona.png"
+}

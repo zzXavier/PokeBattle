@@ -1,0 +1,39 @@
+{
+  "id": 72,
+  "name": "Tentacool",
+  "name_ja": "メノクラゲ",
+  "name_zh": "玛瑙水母",
+  "genus": "Jellyfish Pokémon",
+  "types": [
+    "Water",
+    "Poison"
+  ],
+  "abilities": [
+    "Clear Body",
+    "Liquid Ooze"
+  ],
+  "hidden_ability": "Rain Dish",
+  "height": 0.9,
+  "weight": 45.5,
+  "base_stats": {
+    "Hp": 40,
+    "Attack": 40,
+    "Defense": 35,
+    "Special Attack": 50,
+    "Special Defense": 100,
+    "Speed": 70
+  },
+  "base_experience": 67,
+  "flavor_text": "Drifts in shallow seas. Anglers who hook them by accident are often punished by its stinging acid.",
+  "flavor_text_ja": "体の　ほとんどが　水分。 水晶のような　目玉から 不思議な　ビームを　発射する。",
+  "generation": "GEN I",
+  "color": "blue",
+  "shape": "tentacles",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/30/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/72.png",
+  "image_path": "pokemon_data\\images\\0072_tentacool.png"
+}

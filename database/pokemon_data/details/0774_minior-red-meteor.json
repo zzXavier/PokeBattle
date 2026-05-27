@@ -1,0 +1,38 @@
+{
+  "id": 774,
+  "name": "Minior-red-meteor",
+  "name_ja": "メテノ",
+  "name_zh": "小陨星",
+  "genus": "Meteor Pokémon",
+  "types": [
+    "Rock",
+    "Flying"
+  ],
+  "abilities": [
+    "Shields Down"
+  ],
+  "hidden_ability": "",
+  "height": 0.3,
+  "weight": 40.0,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 60,
+    "Defense": 100,
+    "Special Attack": 60,
+    "Special Defense": 100,
+    "Speed": 60
+  },
+  "base_experience": 154,
+  "flavor_text": "Originally making its home in the ozone layer, it hurtles to the ground when the shell enclosing its body grows too heavy.",
+  "flavor_text_ja": "もともと　オゾン層に　棲んでおり 身体の　殻が　重くなると 地上に　向かって　落ちてくる。",
+  "generation": "GEN VII",
+  "color": "brown",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/400/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/774.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/774.png",
+  "image_path": "pokemon_data\\images\\0774_minior-red-meteor.png"
+}

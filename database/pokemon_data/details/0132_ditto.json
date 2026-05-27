@@ -1,0 +1,37 @@
+{
+  "id": 132,
+  "name": "Ditto",
+  "name_ja": "メタモン",
+  "name_zh": "百变怪",
+  "genus": "Transform Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Limber"
+  ],
+  "hidden_ability": "Imposter",
+  "height": 0.3,
+  "weight": 4.0,
+  "base_stats": {
+    "Hp": 48,
+    "Attack": 48,
+    "Defense": 48,
+    "Special Attack": 48,
+    "Special Defense": 48,
+    "Speed": 48
+  },
+  "base_experience": 101,
+  "flavor_text": "Capable of copying an enemy's genetic code to instantly transform itself into a duplicate of the enemy.",
+  "flavor_text_ja": "全身の　細胞を　組み替えて 見たものの　形　そっくりに 変身する　能力を　持つ。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "ball",
+  "habitat": "urban",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/66/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png",
+  "image_path": "pokemon_data\\images\\0132_ditto.png"
+}

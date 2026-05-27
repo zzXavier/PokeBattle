@@ -1,0 +1,38 @@
+{
+  "id": 424,
+  "name": "Ambipom",
+  "name_ja": "エテボース",
+  "name_zh": "双尾怪手",
+  "genus": "Long Tail Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Technician",
+    "Pickup"
+  ],
+  "hidden_ability": "Skill Link",
+  "height": 1.2,
+  "weight": 20.3,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 100,
+    "Defense": 66,
+    "Special Attack": 60,
+    "Special Defense": 66,
+    "Speed": 115
+  },
+  "base_experience": 169,
+  "flavor_text": "To eat, it deftly shucks nuts with its two tails. It rarely uses its arms now.",
+  "flavor_text_ja": "大勢の　群れで　行動する。 尻尾を　つなぎ合わせて　輪っかを 作る。友情の　印らしい。",
+  "generation": "GEN IV",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/93/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/424.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/424.png",
+  "image_path": "pokemon_data\\images\\0424_ambipom.png"
+}

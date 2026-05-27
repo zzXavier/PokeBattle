@@ -1,0 +1,38 @@
+{
+  "id": 257,
+  "name": "Blaziken",
+  "name_ja": "バシャーモ",
+  "name_zh": "火焰鸡",
+  "genus": "Blaze Pokémon",
+  "types": [
+    "Fire",
+    "Fighting"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Speed Boost",
+  "height": 1.9,
+  "weight": 52.0,
+  "base_stats": {
+    "Hp": 80,
+    "Attack": 120,
+    "Defense": 70,
+    "Special Attack": 110,
+    "Special Defense": 70,
+    "Speed": 80
+  },
+  "base_experience": 239,
+  "flavor_text": "In battle, BLAZIKEN blows out intense flames from its wrists and attacks foes courageously. The stronger the foe, the more intensely this POKéMON’s wrists burn.",
+  "flavor_text_ja": "３０階建ての　ビルを　ジャンプで 跳び越す　跳躍力。炎の　パンチが 相手を　焼きつくす。",
+  "generation": "GEN III",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/131/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/257.png",
+  "image_path": "pokemon_data\\images\\0257_blaziken.png"
+}

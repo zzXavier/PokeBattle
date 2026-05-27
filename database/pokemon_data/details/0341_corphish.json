@@ -1,0 +1,38 @@
+{
+  "id": 341,
+  "name": "Corphish",
+  "name_ja": "ヘイガニ",
+  "name_zh": "龙虾小兵",
+  "genus": "Ruffian Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Hyper Cutter",
+    "Shell Armor"
+  ],
+  "hidden_ability": "Adaptability",
+  "height": 0.6,
+  "weight": 11.5,
+  "base_stats": {
+    "Hp": 43,
+    "Attack": 80,
+    "Defense": 65,
+    "Special Attack": 50,
+    "Special Defense": 35,
+    "Speed": 35
+  },
+  "base_experience": 62,
+  "flavor_text": "Its hardy vitality enables it to adapt to any environment. Its pincers will never release prey.",
+  "flavor_text_ja": "どんなに　水が　汚れた 川でも　適応して　増えていく タフな　生命力の　持ち主。",
+  "generation": "GEN III",
+  "color": "red",
+  "shape": "armor",
+  "habitat": "waters-edge",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/174/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/341.png",
+  "image_path": "pokemon_data\\images\\0341_corphish.png"
+}

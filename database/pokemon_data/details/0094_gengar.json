@@ -1,0 +1,38 @@
+{
+  "id": 94,
+  "name": "Gengar",
+  "name_ja": "ゲンガー",
+  "name_zh": "耿鬼",
+  "genus": "Shadow Pokémon",
+  "types": [
+    "Ghost",
+    "Poison"
+  ],
+  "abilities": [
+    "Cursed Body"
+  ],
+  "hidden_ability": "",
+  "height": 1.5,
+  "weight": 40.5,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 65,
+    "Defense": 60,
+    "Special Attack": 130,
+    "Special Defense": 75,
+    "Speed": 110
+  },
+  "base_experience": 225,
+  "flavor_text": "Under a full moon, this POKéMON likes to mimic the shadows of people and laugh at their fright.",
+  "flavor_text_ja": "物陰に　姿を　隠す。 ゲンガーの　潜んでいる　部屋は 温度が　５度　下がるといわれる。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/40/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
+  "image_path": "pokemon_data\\images\\0094_gengar.png"
+}

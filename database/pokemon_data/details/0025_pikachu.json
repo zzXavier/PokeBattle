@@ -1,0 +1,37 @@
+{
+  "id": 25,
+  "name": "Pikachu",
+  "name_ja": "ピカチュウ",
+  "name_zh": "皮卡丘",
+  "genus": "Mouse Pokémon",
+  "types": [
+    "Electric"
+  ],
+  "abilities": [
+    "Static"
+  ],
+  "hidden_ability": "Lightning Rod",
+  "height": 0.4,
+  "weight": 6.0,
+  "base_stats": {
+    "Hp": 35,
+    "Attack": 55,
+    "Defense": 40,
+    "Special Attack": 50,
+    "Special Defense": 50,
+    "Speed": 90
+  },
+  "base_experience": 112,
+  "flavor_text": "When several of these POKéMON gather, their electricity could build and cause lightning storms.",
+  "flavor_text_ja": "尻尾を　立てて　まわりの　様子を 探っていると　ときどき 雷が　尻尾に　落ちてくる。",
+  "generation": "GEN I",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/10/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+  "image_path": "pokemon_data\\images\\0025_pikachu.png"
+}

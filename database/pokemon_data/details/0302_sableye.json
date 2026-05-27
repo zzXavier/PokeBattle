@@ -1,0 +1,39 @@
+{
+  "id": 302,
+  "name": "Sableye",
+  "name_ja": "ヤミラミ",
+  "name_zh": "勾魂眼",
+  "genus": "Darkness Pokémon",
+  "types": [
+    "Dark",
+    "Ghost"
+  ],
+  "abilities": [
+    "Keen Eye",
+    "Stall"
+  ],
+  "hidden_ability": "Prankster",
+  "height": 0.5,
+  "weight": 11.0,
+  "base_stats": {
+    "Hp": 50,
+    "Attack": 75,
+    "Defense": 75,
+    "Special Attack": 65,
+    "Special Defense": 65,
+    "Speed": 50
+  },
+  "base_experience": 133,
+  "flavor_text": "SABLEYE lead quiet lives deep inside caverns. They are feared, however, because these POKéMON are thought to steal the spirits of people when their eyes burn with a sinister glow in the darkness.",
+  "flavor_text_ja": "洞窟の　暗闇に　潜む。 宝石を　食べているうちに 目が　宝石に　なってしまった。",
+  "generation": "GEN III",
+  "color": "purple",
+  "shape": "humanoid",
+  "habitat": "cave",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/149/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/302.png",
+  "image_path": "pokemon_data\\images\\0302_sableye.png"
+}

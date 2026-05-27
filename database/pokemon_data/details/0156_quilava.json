@@ -1,0 +1,37 @@
+{
+  "id": 156,
+  "name": "Quilava",
+  "name_ja": "マグマラシ",
+  "name_zh": "火岩鼠",
+  "genus": "Volcano Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Blaze"
+  ],
+  "hidden_ability": "Flash Fire",
+  "height": 0.9,
+  "weight": 19.0,
+  "base_stats": {
+    "Hp": 58,
+    "Attack": 64,
+    "Defense": 58,
+    "Special Attack": 80,
+    "Special Defense": 65,
+    "Speed": 80
+  },
+  "base_experience": 142,
+  "flavor_text": "Be careful if it turns its back during battle. It means that it will attack with the fire on its back.",
+  "flavor_text_ja": "戦いの前　背中を　向けて 自分の　炎が　どれくらい すごいかを　相手に　見せつける。",
+  "generation": "GEN II",
+  "color": "yellow",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/80/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/156.png",
+  "image_path": "pokemon_data\\images\\0156_quilava.png"
+}

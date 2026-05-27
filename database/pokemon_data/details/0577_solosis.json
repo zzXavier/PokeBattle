@@ -1,0 +1,38 @@
+{
+  "id": 577,
+  "name": "Solosis",
+  "name_ja": "ユニラン",
+  "name_zh": "单卵细胞球",
+  "genus": "Cell Pokémon",
+  "types": [
+    "Psychic"
+  ],
+  "abilities": [
+    "Overcoat",
+    "Magic Guard"
+  ],
+  "hidden_ability": "Regenerator",
+  "height": 0.3,
+  "weight": 1.0,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 30,
+    "Defense": 40,
+    "Special Attack": 105,
+    "Special Defense": 50,
+    "Speed": 20
+  },
+  "base_experience": 58,
+  "flavor_text": "They drive away attackers by unleashing psychic power. They can use telepathy to talk with others.",
+  "flavor_text_ja": "体が　特殊な　液体に 包まれているので　どんな　きびしい 状況でも　平気なのだ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "ball",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/294/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/577.png",
+  "image_path": "pokemon_data\\images\\0577_solosis.png"
+}

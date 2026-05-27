@@ -1,0 +1,39 @@
+{
+  "id": 695,
+  "name": "Heliolisk",
+  "name_ja": "エレザード",
+  "name_zh": "光电伞蜥",
+  "genus": "Generator Pokémon",
+  "types": [
+    "Electric",
+    "Normal"
+  ],
+  "abilities": [
+    "Dry Skin",
+    "Sand Veil"
+  ],
+  "hidden_ability": "Solar Power",
+  "height": 1.0,
+  "weight": 21.0,
+  "base_stats": {
+    "Hp": 62,
+    "Attack": 55,
+    "Defense": 52,
+    "Special Attack": 109,
+    "Special Defense": 94,
+    "Speed": 109
+  },
+  "base_experience": 168,
+  "flavor_text": "They flare their frills and generate energy. A single Heliolisk can generate sufficient electricity to power a skyscraper.",
+  "flavor_text_ja": "エリマキを　広げて　発電する。 エレザード　１匹で　高層ビルで 必要な　電気を　作れるのだ。",
+  "generation": "GEN VI",
+  "color": "yellow",
+  "shape": "upright",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/356/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/695.png",
+  "image_path": "pokemon_data\\images\\0695_heliolisk.png"
+}

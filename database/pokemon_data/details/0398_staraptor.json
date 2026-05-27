@@ -1,0 +1,38 @@
+{
+  "id": 398,
+  "name": "Staraptor",
+  "name_ja": "ムクホーク",
+  "name_zh": "姆克鹰",
+  "genus": "Predator Pokémon",
+  "types": [
+    "Normal",
+    "Flying"
+  ],
+  "abilities": [
+    "Intimidate"
+  ],
+  "hidden_ability": "Reckless",
+  "height": 1.2,
+  "weight": 24.9,
+  "base_stats": {
+    "Hp": 85,
+    "Attack": 120,
+    "Defense": 70,
+    "Special Attack": 50,
+    "Special Defense": 60,
+    "Speed": 100
+  },
+  "base_experience": 218,
+  "flavor_text": "It has a savage nature. It will courageously challenge foes that are much larger.",
+  "flavor_text_ja": "翼と　脚の　筋肉が　強く 小さな　ポケモンを　つかんだまま らくらくと　飛ぶことが　できる。",
+  "generation": "GEN IV",
+  "color": "brown",
+  "shape": "wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/206/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/398.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/398.png",
+  "image_path": "pokemon_data\\images\\0398_staraptor.png"
+}

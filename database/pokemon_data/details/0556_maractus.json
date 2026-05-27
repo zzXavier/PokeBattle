@@ -1,0 +1,38 @@
+{
+  "id": 556,
+  "name": "Maractus",
+  "name_ja": "マラカッチ",
+  "name_zh": "沙铃仙人掌",
+  "genus": "Cactus Pokémon",
+  "types": [
+    "Grass"
+  ],
+  "abilities": [
+    "Water Absorb",
+    "Chlorophyll"
+  ],
+  "hidden_ability": "Storm Drain",
+  "height": 1.0,
+  "weight": 28.0,
+  "base_stats": {
+    "Hp": 75,
+    "Attack": 86,
+    "Defense": 67,
+    "Special Attack": 106,
+    "Special Defense": 67,
+    "Speed": 60
+  },
+  "base_experience": 161,
+  "flavor_text": "It uses an up-tempo song and dance to drive away the bird Pokémon that prey on its flower seeds.",
+  "flavor_text_ja": "アップテンポの　踊りと　音で 花の　タネを　ねらう　天敵の とりポケモンを　追い払うのだ。",
+  "generation": "GEN V",
+  "color": "green",
+  "shape": "blob",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/283/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/556.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/556.png",
+  "image_path": "pokemon_data\\images\\0556_maractus.png"
+}

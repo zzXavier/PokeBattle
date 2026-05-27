@@ -1,0 +1,37 @@
+{
+  "id": 503,
+  "name": "Samurott",
+  "name_ja": "ダイケンキ",
+  "name_zh": "大剑鬼",
+  "genus": "Formidable Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Torrent"
+  ],
+  "hidden_ability": "Shell Armor",
+  "height": 1.5,
+  "weight": 94.6,
+  "base_stats": {
+    "Hp": 95,
+    "Attack": 100,
+    "Defense": 85,
+    "Special Attack": 108,
+    "Special Defense": 70,
+    "Speed": 70
+  },
+  "base_experience": 238,
+  "flavor_text": "One swing of the sword incorporated in its armor can fell an opponent. A simple glare from one of them quiets everybody.",
+  "flavor_text_ja": "敵が　瞬きする　あいだに 前足に　ついた　アシガタナで 相手を　切りつけ　元に戻せる。",
+  "generation": "GEN V",
+  "color": "blue",
+  "shape": "quadruped",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/258/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/503.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/503.png",
+  "image_path": "pokemon_data\\images\\0503_samurott.png"
+}

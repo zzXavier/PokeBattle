@@ -1,0 +1,37 @@
+{
+  "id": 240,
+  "name": "Magby",
+  "name_ja": "ブビィ",
+  "name_zh": "鸭嘴宝宝",
+  "genus": "Live Coal Pokémon",
+  "types": [
+    "Fire"
+  ],
+  "abilities": [
+    "Flame Body"
+  ],
+  "hidden_ability": "Vital Spirit",
+  "height": 0.7,
+  "weight": 21.4,
+  "base_stats": {
+    "Hp": 45,
+    "Attack": 75,
+    "Defense": 37,
+    "Special Attack": 70,
+    "Special Defense": 55,
+    "Speed": 83
+  },
+  "base_experience": 73,
+  "flavor_text": "Each and every time it inhales and exhales, hot embers dribble out of its mouth and nostrils.",
+  "flavor_text_ja": "小柄だが　体温は　６００度。 息を　吸ったり　吐いたりするたび 口と　鼻から　火の粉が　漏れる。",
+  "generation": "GEN II",
+  "color": "red",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/61/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/240.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/240.png",
+  "image_path": "pokemon_data\\images\\0240_magby.png"
+}

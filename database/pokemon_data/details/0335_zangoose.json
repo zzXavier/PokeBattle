@@ -1,0 +1,37 @@
+{
+  "id": 335,
+  "name": "Zangoose",
+  "name_ja": "ザングース",
+  "name_zh": "猫鼬斩",
+  "genus": "Cat Ferret Pokémon",
+  "types": [
+    "Normal"
+  ],
+  "abilities": [
+    "Immunity"
+  ],
+  "hidden_ability": "Toxic Boost",
+  "height": 1.3,
+  "weight": 40.3,
+  "base_stats": {
+    "Hp": 73,
+    "Attack": 115,
+    "Defense": 60,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 90
+  },
+  "base_experience": 160,
+  "flavor_text": "Memories of battling its arch-rival SEVIPER are etched into every cell of ZANGOOSE’s body. This POKéMON adroitly dodges attacks with incredible agility.",
+  "flavor_text_ja": "何世代にも　渡って ハブネークと　戦ってきた。 鋭い　ツメが　最大の　武器。",
+  "generation": "GEN III",
+  "color": "white",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/169/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/335.png",
+  "image_path": "pokemon_data\\images\\0335_zangoose.png"
+}

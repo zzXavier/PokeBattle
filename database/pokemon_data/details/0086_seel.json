@@ -1,0 +1,38 @@
+{
+  "id": 86,
+  "name": "Seel",
+  "name_ja": "パウワウ",
+  "name_zh": "小海狮",
+  "genus": "Sea Lion Pokémon",
+  "types": [
+    "Water"
+  ],
+  "abilities": [
+    "Thick Fat",
+    "Hydration"
+  ],
+  "hidden_ability": "Ice Body",
+  "height": 1.1,
+  "weight": 90.0,
+  "base_stats": {
+    "Hp": 65,
+    "Attack": 45,
+    "Defense": 55,
+    "Special Attack": 45,
+    "Special Defense": 70,
+    "Speed": 45
+  },
+  "base_experience": 65,
+  "flavor_text": "The protruding horn on its head is very hard. It is used for bashing through thick ice.",
+  "flavor_text_ja": "氷山で　暮らす　ポケモン。 頭の　とがった　でっぱりで 氷を　割って　海を　泳ぐ。",
+  "generation": "GEN I",
+  "color": "white",
+  "shape": "fish",
+  "habitat": "sea",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/37/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/86.png",
+  "image_path": "pokemon_data\\images\\0086_seel.png"
+}

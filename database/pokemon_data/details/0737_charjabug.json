@@ -1,0 +1,38 @@
+{
+  "id": 737,
+  "name": "Charjabug",
+  "name_ja": "デンヂムシ",
+  "name_zh": "虫电宝",
+  "genus": "Battery Pokémon",
+  "types": [
+    "Bug",
+    "Electric"
+  ],
+  "abilities": [
+    "Battery"
+  ],
+  "hidden_ability": "",
+  "height": 0.5,
+  "weight": 10.5,
+  "base_stats": {
+    "Hp": 57,
+    "Attack": 82,
+    "Defense": 95,
+    "Special Attack": 55,
+    "Special Defense": 75,
+    "Speed": 36
+  },
+  "base_experience": 140,
+  "flavor_text": "Its body is capable of storing electricity. On camping trips, people are grateful to have one around.",
+  "flavor_text_ja": "体内に　蓄電機能を　持つ。 キャンプの　ときなど　１匹　いると とても　ありがたい　ポケモンだ。",
+  "generation": "GEN VII",
+  "color": "green",
+  "shape": "squiggle",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/379/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/737.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/737.png",
+  "image_path": "pokemon_data\\images\\0737_charjabug.png"
+}

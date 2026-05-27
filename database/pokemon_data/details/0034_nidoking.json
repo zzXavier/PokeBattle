@@ -1,0 +1,39 @@
+{
+  "id": 34,
+  "name": "Nidoking",
+  "name_ja": "ニドキング",
+  "name_zh": "尼多王",
+  "genus": "Drill Pokémon",
+  "types": [
+    "Poison",
+    "Ground"
+  ],
+  "abilities": [
+    "Poison Point",
+    "Rivalry"
+  ],
+  "hidden_ability": "Sheer Force",
+  "height": 1.4,
+  "weight": 62.0,
+  "base_stats": {
+    "Hp": 81,
+    "Attack": 102,
+    "Defense": 77,
+    "Special Attack": 85,
+    "Special Defense": 75,
+    "Speed": 85
+  },
+  "base_experience": 227,
+  "flavor_text": "It uses its powerful tail in battle to smash, constrict, then break the prey's bones.",
+  "flavor_text_ja": "石のように　硬い　皮膚と 長く　伸びた　ツノが　特徴。 ツノには　毒も　あるので　注意。",
+  "generation": "GEN I",
+  "color": "purple",
+  "shape": "upright",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/13/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/34.png",
+  "image_path": "pokemon_data\\images\\0034_nidoking.png"
+}

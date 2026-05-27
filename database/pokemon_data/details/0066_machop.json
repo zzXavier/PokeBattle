@@ -1,0 +1,38 @@
+{
+  "id": 66,
+  "name": "Machop",
+  "name_ja": "ワンリキー",
+  "name_zh": "腕力",
+  "genus": "Superpower Pokémon",
+  "types": [
+    "Fighting"
+  ],
+  "abilities": [
+    "Guts",
+    "No Guard"
+  ],
+  "hidden_ability": "Steadfast",
+  "height": 0.8,
+  "weight": 19.5,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 80,
+    "Defense": 50,
+    "Special Attack": 35,
+    "Special Defense": 35,
+    "Speed": 35
+  },
+  "base_experience": 61,
+  "flavor_text": "Loves to build its muscles. It trains in all styles of martial arts to become even stronger.",
+  "flavor_text_ja": "ゴローンを　何度も　上げ下ろしして 全身の　筋肉を　鍛える。 あらゆる　格闘技を　使う。",
+  "generation": "GEN I",
+  "color": "gray",
+  "shape": "upright",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/28/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png",
+  "image_path": "pokemon_data\\images\\0066_machop.png"
+}

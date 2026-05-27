@@ -1,0 +1,38 @@
+{
+  "id": 267,
+  "name": "Beautifly",
+  "name_ja": "アゲハント",
+  "name_zh": "狩猎凤蝶",
+  "genus": "Butterfly Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Swarm"
+  ],
+  "hidden_ability": "Rivalry",
+  "height": 1.0,
+  "weight": 28.4,
+  "base_stats": {
+    "Hp": 60,
+    "Attack": 70,
+    "Defense": 50,
+    "Special Attack": 100,
+    "Special Defense": 50,
+    "Speed": 65
+  },
+  "base_experience": 178,
+  "flavor_text": "BEAUTIFLY’s favorite food is the sweet pollen of flowers. If you want to see this POKéMON, just leave a potted flower by an open window. BEAUTIFLY is sure to come looking for pollen.",
+  "flavor_text_ja": "色　鮮やかな　羽の　模様が　特徴。 細い　口を　伸ばして 花の　甘い　ミツを　吸い取る。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "bug-wings",
+  "habitat": "forest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/135/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/267.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/267.png",
+  "image_path": "pokemon_data\\images\\0267_beautifly.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 385,
+  "name": "Jirachi",
+  "name_ja": "ジラーチ",
+  "name_zh": "基拉祈",
+  "genus": "Wish Pokémon",
+  "types": [
+    "Steel",
+    "Psychic"
+  ],
+  "abilities": [
+    "Serene Grace"
+  ],
+  "hidden_ability": "",
+  "height": 0.3,
+  "weight": 1.1,
+  "base_stats": {
+    "Hp": 100,
+    "Attack": 100,
+    "Defense": 100,
+    "Special Attack": 100,
+    "Special Defense": 100,
+    "Speed": 100
+  },
+  "base_experience": 270,
+  "flavor_text": "A legend states that JIRACHI will make true any wish that is written on notes attached to its head when it awakens. If this POKéMON senses danger, it will fight without awakening.",
+  "flavor_text_ja": "目覚めた　とき　頭の　短冊に 書かれた　願い事を　かなえると 大昔から　語り継がれてきた。",
+  "generation": "GEN III",
+  "color": "yellow",
+  "shape": "humanoid",
+  "habitat": "mountain",
+  "is_legendary": false,
+  "is_mythical": true,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/201/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/385.png",
+  "image_path": "pokemon_data\\images\\0385_jirachi.png"
+}

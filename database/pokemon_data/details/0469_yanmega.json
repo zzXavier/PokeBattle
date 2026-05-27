@@ -1,0 +1,39 @@
+{
+  "id": 469,
+  "name": "Yanmega",
+  "name_ja": "メガヤンマ",
+  "name_zh": "远古巨蜓",
+  "genus": "Ogre Darner Pokémon",
+  "types": [
+    "Bug",
+    "Flying"
+  ],
+  "abilities": [
+    "Speed Boost",
+    "Tinted Lens"
+  ],
+  "hidden_ability": "Frisk",
+  "height": 1.9,
+  "weight": 51.5,
+  "base_stats": {
+    "Hp": 86,
+    "Attack": 76,
+    "Defense": 86,
+    "Special Attack": 116,
+    "Special Defense": 56,
+    "Speed": 95
+  },
+  "base_experience": 180,
+  "flavor_text": "By churning its wings, it creates shock waves that inflict critical internal injuries to foes.",
+  "flavor_text_ja": "高速で　飛んで　すれ違った 相手の　首を　一瞬で かみちぎる　戦い方を　好む。",
+  "generation": "GEN IV",
+  "color": "green",
+  "shape": "bug-wings",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/95/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/469.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/469.png",
+  "image_path": "pokemon_data\\images\\0469_yanmega.png"
+}

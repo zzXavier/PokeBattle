@@ -1,0 +1,39 @@
+{
+  "id": 701,
+  "name": "Hawlucha",
+  "name_ja": "ルチャブル",
+  "name_zh": "摔角鹰人",
+  "genus": "Wrestling Pokémon",
+  "types": [
+    "Fighting",
+    "Flying"
+  ],
+  "abilities": [
+    "Limber",
+    "Unburden"
+  ],
+  "hidden_ability": "Mold Breaker",
+  "height": 0.8,
+  "weight": 21.5,
+  "base_stats": {
+    "Hp": 78,
+    "Attack": 92,
+    "Defense": 75,
+    "Special Attack": 74,
+    "Special Defense": 63,
+    "Speed": 118
+  },
+  "base_experience": 175,
+  "flavor_text": "Although its body is small, its proficient fighting skills enable it to keep up with big bruisers like Machamp and Hariyama.",
+  "flavor_text_ja": "体格は　小柄だが　カイリキーや ハリテヤマなど　大きな　ポケモンと 互角に　戦う　テクニシャン。",
+  "generation": "GEN VI",
+  "color": "green",
+  "shape": "humanoid",
+  "habitat": "",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/359/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/701.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/701.png",
+  "image_path": "pokemon_data\\images\\0701_hawlucha.png"
+}

@@ -1,0 +1,38 @@
+{
+  "id": 262,
+  "name": "Mightyena",
+  "name_ja": "グラエナ",
+  "name_zh": "大狼犬",
+  "genus": "Bite Pokémon",
+  "types": [
+    "Dark"
+  ],
+  "abilities": [
+    "Intimidate",
+    "Quick Feet"
+  ],
+  "hidden_ability": "Moxie",
+  "height": 1.0,
+  "weight": 37.0,
+  "base_stats": {
+    "Hp": 70,
+    "Attack": 90,
+    "Defense": 70,
+    "Special Attack": 60,
+    "Special Defense": 60,
+    "Speed": 70
+  },
+  "base_experience": 147,
+  "flavor_text": "MIGHTYENA gives obvious signals when it is preparing to attack. It starts to growl deeply and then flattens its body. This POKéMON will bite savagely with its sharply pointed fangs.",
+  "flavor_text_ja": "優れた　トレーナーの　命令には 絶対に　服従。大昔に 群れで　行動していた　名残り。",
+  "generation": "GEN III",
+  "color": "gray",
+  "shape": "quadruped",
+  "habitat": "grassland",
+  "is_legendary": false,
+  "is_mythical": false,
+  "evolution_chain_url": "https://pokeapi.co/api/v2/evolution-chain/133/",
+  "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png",
+  "sprite_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/262.png",
+  "image_path": "pokemon_data\\images\\0262_mightyena.png"
+}
